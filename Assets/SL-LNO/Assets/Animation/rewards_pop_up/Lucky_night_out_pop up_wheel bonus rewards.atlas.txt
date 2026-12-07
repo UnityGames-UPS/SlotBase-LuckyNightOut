@@ -1,0 +1,22 @@
+Lucky_night_out_pop up_wheel bonus rewards.png
+size:1989,1283
+filter:Linear,Linear
+pma:true
+Front_frame
+bounds:1316,215,1066,593
+offsets:1,1,1068,595
+rotate:90
+back_frame
+bounds:2,2,1135,531
+offsets:1,1,1137,533
+collect
+bounds:1139,100,433,129
+offsets:1,1,435,131
+rotate:90
+wheel bonus rewards pop up glow
+bounds:2,535,1312,746
+offsets:16,16,1344,778
+wheel bonus rewards text
+bounds:1911,302,979,76
+offsets:1,1,982,78
+rotate:90

@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 4a302d9443bc1004282a09ac93b64608
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1403360539249858931
+    second: Lucky_night_out_Mainframe_numbers_0
+  - first:
+      213: 8638217522806059572
+    second: Lucky_night_out_Mainframe_numbers_1
+  - first:
+      213: -3601693603647743962
+    second: Lucky_night_out_Mainframe_numbers_2
+  - first:
+      213: 899032144906152972
+    second: Lucky_night_out_Mainframe_numbers_3
+  - first:
+      213: 695005279288093393
+    second: Lucky_night_out_Mainframe_numbers_4
+  - first:
+      213: 2087030434427484219
+    second: Lucky_night_out_Mainframe_numbers_5
+  - first:
+      213: 5711021291049924702
+    second: Lucky_night_out_Mainframe_numbers_6
+  - first:
+      213: -747991585241817327
+    second: Lucky_night_out_Mainframe_numbers_7
+  - first:
+      213: -7003277806430192626
+    second: Lucky_night_out_Mainframe_numbers_8
+  - first:
+      213: -6815872529297751397
+    second: Lucky_night_out_Mainframe_numbers_9
+  - first:
+      213: 4618678633809475554
+    second: Lucky_night_out_Mainframe_numbers_10
+  - first:
+      213: 574586269325469266
+    second: Lucky_night_out_Mainframe_numbers_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 369
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379d9c1a9fcb97310800000000000000
+      internalID: 1403360539249858931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 369
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f86bd11d11e770800000000000000
+      internalID: 8638217522806059572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 369
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62897c400c6340ec0800000000000000
+      internalID: -3601693603647743962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 370
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce9c6f8f00a7c00800000000000000
+      internalID: 899032144906152972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 203
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daecf48e9725a900800000000000000
+      internalID: 695005279288093393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_5
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 201
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38ba7f5f1f96fc10800000000000000
+      internalID: 2087030434427484219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 204
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5839bd1b9f914f40800000000000000
+      internalID: 5711021291049924702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_7
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 200
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f1ea2cd999e95f0800000000000000
+      internalID: -747991585241817327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 35
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cf954a0fb5fce90800000000000000
+      internalID: -7003277806430192626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_9
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 35
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b924dd0fb082961a0800000000000000
+      internalID: -6815872529297751397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_10
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 37
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e776e32fb7d81040800000000000000
+      internalID: 4618678633809475554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_Mainframe_numbers_11
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 20
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25626fbea2759f700800000000000000
+      internalID: 574586269325469266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lucky_night_out_Mainframe_numbers_0: 1403360539249858931
+      Lucky_night_out_Mainframe_numbers_1: 8638217522806059572
+      Lucky_night_out_Mainframe_numbers_10: 4618678633809475554
+      Lucky_night_out_Mainframe_numbers_11: 574586269325469266
+      Lucky_night_out_Mainframe_numbers_2: -3601693603647743962
+      Lucky_night_out_Mainframe_numbers_3: 899032144906152972
+      Lucky_night_out_Mainframe_numbers_4: 695005279288093393
+      Lucky_night_out_Mainframe_numbers_5: 2087030434427484219
+      Lucky_night_out_Mainframe_numbers_6: 5711021291049924702
+      Lucky_night_out_Mainframe_numbers_7: -747991585241817327
+      Lucky_night_out_Mainframe_numbers_8: -7003277806430192626
+      Lucky_night_out_Mainframe_numbers_9: -6815872529297751397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

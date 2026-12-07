@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: a8af2816b0662384dbe98f766447832e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3403888866062018798
+    second: Rich_wild_0
+  - first:
+      213: 6204938624389619262
+    second: Rich_wild_1
+  - first:
+      213: -4946595651809781291
+    second: Rich_wild_2
+  - first:
+      213: -1859052064590004397
+    second: Rich_wild_3
+  - first:
+      213: -7769606691227362218
+    second: Rich_wild_4
+  - first:
+      213: -2566572598215787556
+    second: Rich_wild_5
+  - first:
+      213: 7036755728635125210
+    second: Rich_wild_6
+  - first:
+      213: -8117802125853975109
+    second: Rich_wild_7
+  - first:
+      213: -3669979316162652592
+    second: Rich_wild_8
+  - first:
+      213: 7306987104350590630
+    second: Rich_wild_9
+  - first:
+      213: 6021511901551695040
+    second: Rich_wild_10
+  - first:
+      213: 7411825526094915808
+    second: Rich_wild_11
+  - first:
+      213: -6029042019844559634
+    second: Rich_wild_12
+  - first:
+      213: -2671199624749442822
+    second: Rich_wild_13
+  - first:
+      213: 9117387060434238610
+    second: Rich_wild_14
+  - first:
+      213: 5403684696034542862
+    second: Rich_wild_15
+  - first:
+      213: -2571811475124941423
+    second: Rich_wild_16
+  - first:
+      213: -3143866446569918586
+    second: Rich_wild_17
+  - first:
+      213: 7768357203937075527
+    second: Rich_wild_18
+  - first:
+      213: -8774832933094923337
+    second: Rich_wild_19
+  - first:
+      213: -6435461917866139389
+    second: Rich_wild_20
+  - first:
+      213: 2282865424566818629
+    second: Rich_wild_21
+  - first:
+      213: 1160766328331409660
+    second: Rich_wild_22
+  - first:
+      213: -413188634366159029
+    second: Rich_wild_23
+  - first:
+      213: 163772100829021568
+    second: Rich_wild_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rich_wild_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 835
+        width: 128
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21757736c15f2c0d0800000000000000
+      internalID: -3403888866062018798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 835
+        width: 53
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e18dfbdce5c1650800000000000000
+      internalID: 6204938624389619262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_2
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 833
+        width: 115
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9d26e76792a5bb0800000000000000
+      internalID: -4946595651809781291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_3
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 835
+        width: 127
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ff7273ff15336e0800000000000000
+      internalID: -1859052064590004397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_4
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 761
+        width: 291
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c15e421efcc2490800000000000000
+      internalID: -7769606691227362218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_5
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 743
+        width: 296
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbb819f1d3b16cd0800000000000000
+      internalID: -2566572598215787556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_6
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 743
+        width: 266
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adddd788d0497a160800000000000000
+      internalID: 7036755728635125210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_7
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 732
+        width: 227
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd109bf9f5c75f80800000000000000
+      internalID: -8117802125853975109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_8
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 683
+        width: 351
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056181f914d911dc0800000000000000
+      internalID: -3669979316162652592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_9
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 948
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a65d2dae02a76560800000000000000
+      internalID: 7306987104350590630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_10
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 538
+        width: 133
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c496cecb25b09350800000000000000
+      internalID: 6021511901551695040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 382
+        width: 320
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e86f04eb081cd660800000000000000
+      internalID: 7411825526094915808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_12
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 382
+        width: 379
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eece247e93a845ca0800000000000000
+      internalID: -6029042019844559634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_13
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 376
+        width: 367
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af817aa081efdead0800000000000000
+      internalID: -2671199624749442822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_14
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 374
+        width: 357
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cfce8b937778e70800000000000000
+      internalID: 9117387060434238610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_15
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 349
+        width: 329
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e058a51e99ebdfa40800000000000000
+      internalID: 5403684696034542862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_16
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 538
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d87e3e6171f4cd0800000000000000
+      internalID: -2571811475124941423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_17
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 319
+        width: 237
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f2eeeaf1ebe54d0800000000000000
+      internalID: -3143866446569918586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 380
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741240de7bfbecb60800000000000000
+      internalID: 7768357203937075527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_19
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1
+        width: 374
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b36a7b30f7893680800000000000000
+      internalID: -8774832933094923337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_20
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1
+        width: 361
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301e8047b75a0b6a0800000000000000
+      internalID: -6435461917866139389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_21
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1
+        width: 344
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547935d220e5eaf10800000000000000
+      internalID: 2282865424566818629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_22
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1
+        width: 309
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf89d6b53dedb1010800000000000000
+      internalID: 1160766328331409660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_23
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 155
+        width: 139
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47506f402f044af0800000000000000
+      internalID: -413188634366159029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_wild_24
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 1
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0858806abd5d54200800000000000000
+      internalID: 163772100829021568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rich_wild_0: -3403888866062018798
+      Rich_wild_1: 6204938624389619262
+      Rich_wild_10: 6021511901551695040
+      Rich_wild_11: 7411825526094915808
+      Rich_wild_12: -6029042019844559634
+      Rich_wild_13: -2671199624749442822
+      Rich_wild_14: 9117387060434238610
+      Rich_wild_15: 5403684696034542862
+      Rich_wild_16: -2571811475124941423
+      Rich_wild_17: -3143866446569918586
+      Rich_wild_18: 7768357203937075527
+      Rich_wild_19: -8774832933094923337
+      Rich_wild_2: -4946595651809781291
+      Rich_wild_20: -6435461917866139389
+      Rich_wild_21: 2282865424566818629
+      Rich_wild_22: 1160766328331409660
+      Rich_wild_23: -413188634366159029
+      Rich_wild_24: 163772100829021568
+      Rich_wild_3: -1859052064590004397
+      Rich_wild_4: -7769606691227362218
+      Rich_wild_5: -2566572598215787556
+      Rich_wild_6: 7036755728635125210
+      Rich_wild_7: -8117802125853975109
+      Rich_wild_8: -3669979316162652592
+      Rich_wild_9: 7306987104350590630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

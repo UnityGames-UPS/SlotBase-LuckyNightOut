@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 8322be5b95e947343a0a1646d728125e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5259063945256596269
+    second: Big_Win_0
+  - first:
+      213: -5695988330857996783
+    second: Big_Win_1
+  - first:
+      213: 7202614001324970692
+    second: Big_Win_2
+  - first:
+      213: -6817545164361011192
+    second: Big_Win_3
+  - first:
+      213: 3539612975527261028
+    second: Big_Win_4
+  - first:
+      213: 5588591800539487538
+    second: Big_Win_5
+  - first:
+      213: 267287859992701622
+    second: Big_Win_6
+  - first:
+      213: 3237215948085127740
+    second: Big_Win_7
+  - first:
+      213: 3038244302810292714
+    second: Big_Win_8
+  - first:
+      213: 2712521458707632351
+    second: Big_Win_9
+  - first:
+      213: -2056328627861173543
+    second: Big_Win_10
+  - first:
+      213: 3009904470761868468
+    second: Big_Win_11
+  - first:
+      213: -7346384111111995893
+    second: Big_Win_12
+  - first:
+      213: -4386089859898368630
+    second: Big_Win_13
+  - first:
+      213: 6016911870200507635
+    second: Big_Win_14
+  - first:
+      213: 2585361374466899174
+    second: Big_Win_15
+  - first:
+      213: -5739805575659647234
+    second: Big_Win_16
+  - first:
+      213: 8984621172792323968
+    second: Big_Win_17
+  - first:
+      213: -9062083522568856994
+    second: Big_Win_18
+  - first:
+      213: -6914584630465378696
+    second: Big_Win_19
+  - first:
+      213: 7036172440525478449
+    second: Big_Win_20
+  - first:
+      213: 3398702619686436786
+    second: Big_Win_21
+  - first:
+      213: 3997429892129882932
+    second: Big_Win_22
+  - first:
+      213: -4226399688260404201
+    second: Big_Win_23
+  - first:
+      213: -5764835178576345624
+    second: Big_Win_24
+  - first:
+      213: -1661729716403534545
+    second: Big_Win_25
+  - first:
+      213: -331112324297620488
+    second: Big_Win_26
+  - first:
+      213: 2400590446084163193
+    second: Big_Win_27
+  - first:
+      213: 7023088339315059867
+    second: Big_Win_28
+  - first:
+      213: -823970193175622193
+    second: Big_Win_29
+  - first:
+      213: -3227455855006076262
+    second: Big_Win_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Big_Win_0
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 958
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2375146bc2fbf840800000000000000
+      internalID: 5259063945256596269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1020
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e507eaac8c3f0b0800000000000000
+      internalID: -5695988330857996783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_2
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 953
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2da3be543d4f360800000000000000
+      internalID: 7202614001324970692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_3
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 946
+        width: 911
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800741e3bc63361a0800000000000000
+      internalID: -6817545164361011192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 885
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4637aa06f3b3f1130800000000000000
+      internalID: 3539612975527261028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_5
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 873
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d11d902aaae8d40800000000000000
+      internalID: 5588591800539487538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_6
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 878
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6baa3ab74e895b300800000000000000
+      internalID: 267287859992701622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_7
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 877
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ae7d6d0c6ecec20800000000000000
+      internalID: 3237215948085127740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 795
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1acd998130a2a20800000000000000
+      internalID: 3038244302810292714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_9
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 794
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd094e725efc4a520800000000000000
+      internalID: 2712521458707632351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_10
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 731
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da4ed202047673e0800000000000000
+      internalID: -2056328627861173543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_11
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 804
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc0f934b2455c920800000000000000
+      internalID: 3009904470761868468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_12
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 795
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e7891e2966c0a90800000000000000
+      internalID: -7346384111111995893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_13
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 698
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d90dbc28a7123c0800000000000000
+      internalID: -4386089859898368630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_14
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 712
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fce12c877d508350800000000000000
+      internalID: 6016911870200507635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_15
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 723
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec7d15e87c01e320800000000000000
+      internalID: 2585361374466899174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_16
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 628
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe000f5d3d1850b0800000000000000
+      internalID: -5739805575659647234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 577
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f6db5aa59cfac70800000000000000
+      internalID: 8984621172792323968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_18
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 642
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5adc589c030d3280800000000000000
+      internalID: -9062083522568856994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_19
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 624
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8764cb3e9e57a00a0800000000000000
+      internalID: -6914584630465378696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_20
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 633
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a1aef2e8185a160800000000000000
+      internalID: 7036172440525478449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_21
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 241
+        width: 500
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf7997860e9a2f20800000000000000
+      internalID: 3398702619686436786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_22
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 544
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4330eeebe49b97730800000000000000
+      internalID: 3997429892129882932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_23
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 561
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cba6e30efc855c0800000000000000
+      internalID: -4226399688260404201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_24
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 484
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e50840d2f03fffa0800000000000000
+      internalID: -5764835178576345624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_25
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 1
+        width: 320
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f258e0d80a950f8e0800000000000000
+      internalID: -1661729716403534545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_26
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 484
+        width: 74
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f38c796817a76bf0800000000000000
+      internalID: -331112324297620488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 153
+        width: 632
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9760b06ba4c905120800000000000000
+      internalID: 2400590446084163193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_28
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 748
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cef0b72a5077160800000000000000
+      internalID: 7023088339315059867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_29
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1
+        width: 200
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdc142997ba094f0800000000000000
+      internalID: -823970193175622193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Win_30
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1
+        width: 616
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92bb1aeff5c533d0800000000000000
+      internalID: -3227455855006076262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Big_Win_0: 5259063945256596269
+      Big_Win_1: -5695988330857996783
+      Big_Win_10: -2056328627861173543
+      Big_Win_11: 3009904470761868468
+      Big_Win_12: -7346384111111995893
+      Big_Win_13: -4386089859898368630
+      Big_Win_14: 6016911870200507635
+      Big_Win_15: 2585361374466899174
+      Big_Win_16: -5739805575659647234
+      Big_Win_17: 8984621172792323968
+      Big_Win_18: -9062083522568856994
+      Big_Win_19: -6914584630465378696
+      Big_Win_2: 7202614001324970692
+      Big_Win_20: 7036172440525478449
+      Big_Win_21: 3398702619686436786
+      Big_Win_22: 3997429892129882932
+      Big_Win_23: -4226399688260404201
+      Big_Win_24: -5764835178576345624
+      Big_Win_25: -1661729716403534545
+      Big_Win_26: -331112324297620488
+      Big_Win_27: 2400590446084163193
+      Big_Win_28: 7023088339315059867
+      Big_Win_29: -823970193175622193
+      Big_Win_3: -6817545164361011192
+      Big_Win_30: -3227455855006076262
+      Big_Win_4: 3539612975527261028
+      Big_Win_5: 5588591800539487538
+      Big_Win_6: 267287859992701622
+      Big_Win_7: 3237215948085127740
+      Big_Win_8: 3038244302810292714
+      Big_Win_9: 2712521458707632351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 2d97c7d97d74ca946821ae6afb281874
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3946557972936154235
+    second: Rich_Hits_0
+  - first:
+      213: -4151571706676227142
+    second: Rich_Hits_1
+  - first:
+      213: 8376503531927039482
+    second: Rich_Hits_2
+  - first:
+      213: 8313802180672722130
+    second: Rich_Hits_3
+  - first:
+      213: -402755393689698233
+    second: Rich_Hits_4
+  - first:
+      213: 5072838259645239662
+    second: Rich_Hits_5
+  - first:
+      213: -2212367924379702511
+    second: Rich_Hits_6
+  - first:
+      213: 4584886220084659709
+    second: Rich_Hits_7
+  - first:
+      213: 5448911659324234339
+    second: Rich_Hits_8
+  - first:
+      213: -1654711639272011435
+    second: Rich_Hits_9
+  - first:
+      213: 924296018189685327
+    second: Rich_Hits_10
+  - first:
+      213: -8535473825237185190
+    second: Rich_Hits_11
+  - first:
+      213: 5273859985920494176
+    second: Rich_Hits_12
+  - first:
+      213: -6085163130366981638
+    second: Rich_Hits_13
+  - first:
+      213: 6228463549302376283
+    second: Rich_Hits_14
+  - first:
+      213: -1881301833040510501
+    second: Rich_Hits_15
+  - first:
+      213: 5291852081105487385
+    second: Rich_Hits_16
+  - first:
+      213: 3171768836739948758
+    second: Rich_Hits_17
+  - first:
+      213: 3451369466238391774
+    second: Rich_Hits_18
+  - first:
+      213: -2973828671117162086
+    second: Rich_Hits_19
+  - first:
+      213: -7056720034699722872
+    second: Rich_Hits_20
+  - first:
+      213: -8954107905864400664
+    second: Rich_Hits_21
+  - first:
+      213: 4090060203185184633
+    second: Rich_Hits_22
+  - first:
+      213: -3961460157541222804
+    second: Rich_Hits_23
+  - first:
+      213: 4952378097085264727
+    second: Rich_Hits_24
+  - first:
+      213: 7242667697811416274
+    second: Rich_Hits_25
+  - first:
+      213: -4015261769568946334
+    second: Rich_Hits_26
+  - first:
+      213: -2106374033200163295
+    second: Rich_Hits_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rich_Hits_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 835
+        width: 128
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c585e019df4c630800000000000000
+      internalID: 3946557972936154235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 835
+        width: 53
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3500c5787a266c0800000000000000
+      internalID: -4151571706676227142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_2
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 833
+        width: 115
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afde058e4915f3470800000000000000
+      internalID: 8376503531927039482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_3
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 835
+        width: 127
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d49ddfe80f806370800000000000000
+      internalID: 8313802180672722130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_4
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 761
+        width: 291
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740c0c37a10296af0800000000000000
+      internalID: -402755393689698233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_5
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 743
+        width: 296
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e615a252587566640800000000000000
+      internalID: 5072838259645239662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_6
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 743
+        width: 266
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b21ea28171c41e0800000000000000
+      internalID: -2212367924379702511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_7
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 732
+        width: 227
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5cab3b9b9c0af30800000000000000
+      internalID: 4584886220084659709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_8
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 683
+        width: 351
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a518ad84c6e9b40800000000000000
+      internalID: 5448911659324234339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_9
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 844
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559cc77f7884909e0800000000000000
+      internalID: -1654711639272011435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_10
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 726
+        width: 128
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f421187d452c3dc00800000000000000
+      internalID: 924296018189685327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 382
+        width: 320
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dc71167c7eb8980800000000000000
+      internalID: -8535473825237185190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_12
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 382
+        width: 379
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a00ff07b3803940800000000000000
+      internalID: 5273859985920494176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_13
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 376
+        width: 367
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af90c2e9f582d8ba0800000000000000
+      internalID: -6085163130366981638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_14
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 374
+        width: 357
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5703a82992ff6650800000000000000
+      internalID: 6228463549302376283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_15
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 349
+        width: 329
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1445e43f544e5e0800000000000000
+      internalID: -1881301833040510501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_16
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 538
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916443a2e6f607940800000000000000
+      internalID: 5291852081105487385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_17
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 672
+        width: 128
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0e987c3f2640c20800000000000000
+      internalID: 3171768836739948758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_18
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 319
+        width: 237
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5d4cf4e3ab5ef20800000000000000
+      internalID: 3451369466238391774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_19
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 538
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9980336496dab6d0800000000000000
+      internalID: -2973828671117162086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 380
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f375c348e711e90800000000000000
+      internalID: -7056720034699722872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_21
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1
+        width: 374
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e08f6eec4e9cb380800000000000000
+      internalID: -8954107905864400664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_22
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1
+        width: 361
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f90d0b510d2c830800000000000000
+      internalID: 4090060203185184633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_23
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1
+        width: 344
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6674e5b9f01609c0800000000000000
+      internalID: -3961460157541222804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_24
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1
+        width: 309
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7533136f3a16ab440800000000000000
+      internalID: 4952378097085264727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_25
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 155
+        width: 139
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4ee3ad5ef138460800000000000000
+      internalID: 7242667697811416274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_26
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 1
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267f2a0c1bce648c0800000000000000
+      internalID: -4015261769568946334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rich_Hits_27
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 155
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1265ff21af7a4c2e0800000000000000
+      internalID: -2106374033200163295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rich_Hits_0: 3946557972936154235
+      Rich_Hits_1: -4151571706676227142
+      Rich_Hits_10: 924296018189685327
+      Rich_Hits_11: -8535473825237185190
+      Rich_Hits_12: 5273859985920494176
+      Rich_Hits_13: -6085163130366981638
+      Rich_Hits_14: 6228463549302376283
+      Rich_Hits_15: -1881301833040510501
+      Rich_Hits_16: 5291852081105487385
+      Rich_Hits_17: 3171768836739948758
+      Rich_Hits_18: 3451369466238391774
+      Rich_Hits_19: -2973828671117162086
+      Rich_Hits_2: 8376503531927039482
+      Rich_Hits_20: -7056720034699722872
+      Rich_Hits_21: -8954107905864400664
+      Rich_Hits_22: 4090060203185184633
+      Rich_Hits_23: -3961460157541222804
+      Rich_Hits_24: 4952378097085264727
+      Rich_Hits_25: 7242667697811416274
+      Rich_Hits_26: -4015261769568946334
+      Rich_Hits_27: -2106374033200163295
+      Rich_Hits_3: 8313802180672722130
+      Rich_Hits_4: -402755393689698233
+      Rich_Hits_5: 5072838259645239662
+      Rich_Hits_6: -2212367924379702511
+      Rich_Hits_7: 4584886220084659709
+      Rich_Hits_8: 5448911659324234339
+      Rich_Hits_9: -1654711639272011435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

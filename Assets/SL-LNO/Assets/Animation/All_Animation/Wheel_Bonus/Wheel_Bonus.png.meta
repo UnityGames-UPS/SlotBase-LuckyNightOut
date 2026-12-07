@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 6a0f3f731be93bc46ade0d8b5cd9678d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7069335030735420974
+    second: Wheel_Bonus_0
+  - first:
+      213: 5183673182258113988
+    second: Wheel_Bonus_1
+  - first:
+      213: -229021023758363125
+    second: Wheel_Bonus_2
+  - first:
+      213: -8728687376571242116
+    second: Wheel_Bonus_3
+  - first:
+      213: 6570735363490084388
+    second: Wheel_Bonus_4
+  - first:
+      213: -2336169435799872867
+    second: Wheel_Bonus_5
+  - first:
+      213: -1579260151235049242
+    second: Wheel_Bonus_6
+  - first:
+      213: -8936629139479574169
+    second: Wheel_Bonus_7
+  - first:
+      213: -3823410690981951320
+    second: Wheel_Bonus_8
+  - first:
+      213: 5433342799185288487
+    second: Wheel_Bonus_9
+  - first:
+      213: -3741352181533952377
+    second: Wheel_Bonus_10
+  - first:
+      213: 7996770743157837528
+    second: Wheel_Bonus_11
+  - first:
+      213: 4877928061724956677
+    second: Wheel_Bonus_12
+  - first:
+      213: -6563317692160934206
+    second: Wheel_Bonus_13
+  - first:
+      213: 7310751219239507968
+    second: Wheel_Bonus_14
+  - first:
+      213: 3442493345592836069
+    second: Wheel_Bonus_15
+  - first:
+      213: -6810561687927583283
+    second: Wheel_Bonus_16
+  - first:
+      213: -6573298514613648498
+    second: Wheel_Bonus_17
+  - first:
+      213: -2106185621284910727
+    second: Wheel_Bonus_18
+  - first:
+      213: -3068226136675780829
+    second: Wheel_Bonus_19
+  - first:
+      213: 2900453180225830162
+    second: Wheel_Bonus_20
+  - first:
+      213: -218587536659313972
+    second: Wheel_Bonus_21
+  - first:
+      213: 2748204034445232777
+    second: Wheel_Bonus_22
+  - first:
+      213: -3009123646682665948
+    second: Wheel_Bonus_23
+  - first:
+      213: -5062567228256336710
+    second: Wheel_Bonus_24
+  - first:
+      213: 2772226647377023667
+    second: Wheel_Bonus_25
+  - first:
+      213: 2294312135866061927
+    second: Wheel_Bonus_26
+  - first:
+      213: 8291524626672485913
+    second: Wheel_Bonus_27
+  - first:
+      213: 3270810429682001752
+    second: Wheel_Bonus_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wheel_Bonus_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1136
+        width: 367
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d14ac69e3da4ed90800000000000000
+      internalID: -7069335030735420974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1159
+        width: 348
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cda6348b4b10f740800000000000000
+      internalID: 5183673182258113988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1159
+        width: 92
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0659c0a79a52dcf0800000000000000
+      internalID: -229021023758363125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1397
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79e80cd3197dd680800000000000000
+      internalID: -8728687376571242116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1397
+        width: 27
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4267ce5fff0ff2b50800000000000000
+      internalID: 6570735363490084388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_5
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1397
+        width: 26
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a16049642449fd0800000000000000
+      internalID: -2336169435799872867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_6
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1430
+        width: 130
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e884bd7247551ae0800000000000000
+      internalID: -1579260151235049242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_7
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1211
+        width: 237
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7694aeb5527baf380800000000000000
+      internalID: -8936629139479574169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_8
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1430
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8079ddb3480fac0800000000000000
+      internalID: -3823410690981951320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_9
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1365
+        width: 139
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d9d502d7c176b40800000000000000
+      internalID: 5433342799185288487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_10
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1145
+        width: 227
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7863900730c041cc0800000000000000
+      internalID: -3741352181533952377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_11
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 945
+        width: 275
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dec8284f9c3afe60800000000000000
+      internalID: 7996770743157837528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_12
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1211
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508960f4ab1e1b340800000000000000
+      internalID: 4877928061724956677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 761
+        width: 374
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cef5ba35596ae4a0800000000000000
+      internalID: -6563317692160934206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_14
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 846
+        width: 351
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0085608ff71057560800000000000000
+      internalID: 7310751219239507968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_15
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1046
+        width: 348
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eff4bd657136cf20800000000000000
+      internalID: 3442493345592836069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_16
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 717
+        width: 334
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd013e8a360c71a0800000000000000
+      internalID: -6810561687927583283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_17
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 866
+        width: 327
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83c9d9e3d3f6c4a0800000000000000
+      internalID: -6573298514613648498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_18
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 945
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9790744265355c2e0800000000000000
+      internalID: -2106185621284910727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 382
+        width: 379
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327fed8b5987b65d0800000000000000
+      internalID: -3068226136675780829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_20
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 489
+        width: 358
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d3307dcca704820800000000000000
+      internalID: 2900453180225830162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_21
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 374
+        width: 344
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca08152bcb67fcf0800000000000000
+      internalID: -218587536659313972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_22
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 557
+        width: 318
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a476b3205932620800000000000000
+      internalID: 2748204034445232777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_23
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 289
+        width: 291
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c60428cf17d36d0800000000000000
+      internalID: -3009123646682665948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 380
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab44f34bde52eb9b0800000000000000
+      internalID: -5062567228256336710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_25
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 377
+        width: 381
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b297c9a27de87620800000000000000
+      internalID: 2772226647377023667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_26
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1
+        width: 377
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7641a265bb807df10800000000000000
+      internalID: 2294312135866061927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_27
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1
+        width: 361
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9168733b7b9611370800000000000000
+      internalID: 8291524626672485913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheel_Bonus_28
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1
+        width: 296
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857a6dc91c0446d20800000000000000
+      internalID: 3270810429682001752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wheel_Bonus_0: -7069335030735420974
+      Wheel_Bonus_1: 5183673182258113988
+      Wheel_Bonus_10: -3741352181533952377
+      Wheel_Bonus_11: 7996770743157837528
+      Wheel_Bonus_12: 4877928061724956677
+      Wheel_Bonus_13: -6563317692160934206
+      Wheel_Bonus_14: 7310751219239507968
+      Wheel_Bonus_15: 3442493345592836069
+      Wheel_Bonus_16: -6810561687927583283
+      Wheel_Bonus_17: -6573298514613648498
+      Wheel_Bonus_18: -2106185621284910727
+      Wheel_Bonus_19: -3068226136675780829
+      Wheel_Bonus_2: -229021023758363125
+      Wheel_Bonus_20: 2900453180225830162
+      Wheel_Bonus_21: -218587536659313972
+      Wheel_Bonus_22: 2748204034445232777
+      Wheel_Bonus_23: -3009123646682665948
+      Wheel_Bonus_24: -5062567228256336710
+      Wheel_Bonus_25: 2772226647377023667
+      Wheel_Bonus_26: 2294312135866061927
+      Wheel_Bonus_27: 8291524626672485913
+      Wheel_Bonus_28: 3270810429682001752
+      Wheel_Bonus_3: -8728687376571242116
+      Wheel_Bonus_4: 6570735363490084388
+      Wheel_Bonus_5: -2336169435799872867
+      Wheel_Bonus_6: -1579260151235049242
+      Wheel_Bonus_7: -8936629139479574169
+      Wheel_Bonus_8: -3823410690981951320
+      Wheel_Bonus_9: 5433342799185288487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

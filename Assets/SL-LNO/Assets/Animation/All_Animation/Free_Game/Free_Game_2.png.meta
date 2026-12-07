@@ -1,0 +1,3094 @@
+fileFormatVersion: 2
+guid: cf328c4370610d14baa769e4c34d0fac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2755555039285857810
+    second: Free_Game_2_0
+  - first:
+      213: -7354419472999897812
+    second: Free_Game_2_1
+  - first:
+      213: 1416181109220570295
+    second: Free_Game_2_2
+  - first:
+      213: 2608171682012644326
+    second: Free_Game_2_3
+  - first:
+      213: -923857471507059245
+    second: Free_Game_2_4
+  - first:
+      213: 5012650731481958821
+    second: Free_Game_2_5
+  - first:
+      213: 8697351053788780886
+    second: Free_Game_2_6
+  - first:
+      213: -2160892757412991158
+    second: Free_Game_2_7
+  - first:
+      213: 7352671265557116492
+    second: Free_Game_2_8
+  - first:
+      213: 7672603868375803059
+    second: Free_Game_2_9
+  - first:
+      213: -6891955501974376496
+    second: Free_Game_2_10
+  - first:
+      213: 7197572689044196020
+    second: Free_Game_2_11
+  - first:
+      213: 5843856734440291270
+    second: Free_Game_2_12
+  - first:
+      213: -7904157003796588383
+    second: Free_Game_2_13
+  - first:
+      213: 3312859620691254660
+    second: Free_Game_2_14
+  - first:
+      213: 462071318343836524
+    second: Free_Game_2_15
+  - first:
+      213: -4902177501822235680
+    second: Free_Game_2_16
+  - first:
+      213: -2109884398050497465
+    second: Free_Game_2_17
+  - first:
+      213: 1074735972985658816
+    second: Free_Game_2_18
+  - first:
+      213: 3822015433406369640
+    second: Free_Game_2_19
+  - first:
+      213: 8542332455863799969
+    second: Free_Game_2_20
+  - first:
+      213: -1103723515205456300
+    second: Free_Game_2_21
+  - first:
+      213: 5706905759057679990
+    second: Free_Game_2_22
+  - first:
+      213: 5198665008314221884
+    second: Free_Game_2_23
+  - first:
+      213: -760971560019186423
+    second: Free_Game_2_24
+  - first:
+      213: -197128377347726148
+    second: Free_Game_2_25
+  - first:
+      213: -2906234770175456591
+    second: Free_Game_2_26
+  - first:
+      213: 2925582005058188484
+    second: Free_Game_2_27
+  - first:
+      213: 3872497664027895783
+    second: Free_Game_2_28
+  - first:
+      213: 6603741167230460919
+    second: Free_Game_2_29
+  - first:
+      213: -4906234845307515127
+    second: Free_Game_2_30
+  - first:
+      213: 5597619728059959182
+    second: Free_Game_2_31
+  - first:
+      213: 551147066887595689
+    second: Free_Game_2_32
+  - first:
+      213: -1216208973364703883
+    second: Free_Game_2_33
+  - first:
+      213: -7772444942424380721
+    second: Free_Game_2_34
+  - first:
+      213: 510693376231105398
+    second: Free_Game_2_35
+  - first:
+      213: 8550698648854067048
+    second: Free_Game_2_36
+  - first:
+      213: -8816120117113743491
+    second: Free_Game_2_37
+  - first:
+      213: -3726605638556135457
+    second: Free_Game_2_38
+  - first:
+      213: -2622578017448104072
+    second: Free_Game_2_39
+  - first:
+      213: 3714051026182583950
+    second: Free_Game_2_40
+  - first:
+      213: 4143114900261138987
+    second: Free_Game_2_41
+  - first:
+      213: 1829203038790063457
+    second: Free_Game_2_42
+  - first:
+      213: 7428196162790072491
+    second: Free_Game_2_43
+  - first:
+      213: 1137491832232085612
+    second: Free_Game_2_44
+  - first:
+      213: -9131510765265938435
+    second: Free_Game_2_45
+  - first:
+      213: 3973795346377229055
+    second: Free_Game_2_46
+  - first:
+      213: -9040482993206033120
+    second: Free_Game_2_47
+  - first:
+      213: 5053101476042157653
+    second: Free_Game_2_48
+  - first:
+      213: 7414199026610189018
+    second: Free_Game_2_49
+  - first:
+      213: -1077574910439610791
+    second: Free_Game_2_50
+  - first:
+      213: 8036822586955947982
+    second: Free_Game_2_51
+  - first:
+      213: -2313802458394315523
+    second: Free_Game_2_52
+  - first:
+      213: 4705903665654534295
+    second: Free_Game_2_53
+  - first:
+      213: 6641953994813560936
+    second: Free_Game_2_54
+  - first:
+      213: -1640718139496566746
+    second: Free_Game_2_55
+  - first:
+      213: 6312805790928158795
+    second: Free_Game_2_56
+  - first:
+      213: 1169947212293151525
+    second: Free_Game_2_57
+  - first:
+      213: 215709255784090915
+    second: Free_Game_2_58
+  - first:
+      213: 3036646992562308248
+    second: Free_Game_2_59
+  - first:
+      213: 4523410395582696677
+    second: Free_Game_2_60
+  - first:
+      213: 7815310002104308853
+    second: Free_Game_2_61
+  - first:
+      213: 5132167942586020378
+    second: Free_Game_2_62
+  - first:
+      213: -1739168839507296938
+    second: Free_Game_2_63
+  - first:
+      213: -3864875915693985822
+    second: Free_Game_2_64
+  - first:
+      213: 4180945331533678692
+    second: Free_Game_2_65
+  - first:
+      213: -6082602373394688460
+    second: Free_Game_2_66
+  - first:
+      213: 8926497245144129898
+    second: Free_Game_2_67
+  - first:
+      213: -1284359334508835750
+    second: Free_Game_2_68
+  - first:
+      213: -7127117251806266965
+    second: Free_Game_2_69
+  - first:
+      213: -3628142641979295828
+    second: Free_Game_2_70
+  - first:
+      213: -301386147439644286
+    second: Free_Game_2_71
+  - first:
+      213: 6084883725030616111
+    second: Free_Game_2_72
+  - first:
+      213: 7235611486902165382
+    second: Free_Game_2_73
+  - first:
+      213: 8211750473311512642
+    second: Free_Game_2_74
+  - first:
+      213: -6956942268525246186
+    second: Free_Game_2_75
+  - first:
+      213: 5648226082242866815
+    second: Free_Game_2_76
+  - first:
+      213: -2935840546668446239
+    second: Free_Game_2_77
+  - first:
+      213: 5294530654333149880
+    second: Free_Game_2_78
+  - first:
+      213: -7452234891051075149
+    second: Free_Game_2_79
+  - first:
+      213: 54423738967635354
+    second: Free_Game_2_80
+  - first:
+      213: -391942758640822788
+    second: Free_Game_2_81
+  - first:
+      213: 1646953433088887853
+    second: Free_Game_2_82
+  - first:
+      213: -8197622844389553807
+    second: Free_Game_2_83
+  - first:
+      213: 8111858401008440486
+    second: Free_Game_2_84
+  - first:
+      213: 8468041407178210511
+    second: Free_Game_2_85
+  - first:
+      213: -7462093710246625123
+    second: Free_Game_2_86
+  - first:
+      213: 7793613492010356854
+    second: Free_Game_2_87
+  - first:
+      213: 7048669686227065371
+    second: Free_Game_2_88
+  - first:
+      213: 1243951561669102066
+    second: Free_Game_2_89
+  - first:
+      213: 4689751272174863166
+    second: Free_Game_2_90
+  - first:
+      213: -6422679600291484610
+    second: Free_Game_2_91
+  - first:
+      213: -9149858238868921032
+    second: Free_Game_2_92
+  - first:
+      213: -1801796771998023562
+    second: Free_Game_2_93
+  - first:
+      213: 4659936391503861749
+    second: Free_Game_2_94
+  - first:
+      213: -8085299965574400362
+    second: Free_Game_2_95
+  - first:
+      213: -9136620565933327182
+    second: Free_Game_2_96
+  - first:
+      213: -2323495156205942370
+    second: Free_Game_2_97
+  - first:
+      213: 4828125718716099543
+    second: Free_Game_2_98
+  - first:
+      213: -5877283619848793390
+    second: Free_Game_2_99
+  - first:
+      213: 4666725457557488953
+    second: Free_Game_2_100
+  - first:
+      213: -883341606958498118
+    second: Free_Game_2_101
+  - first:
+      213: -6024006325669322358
+    second: Free_Game_2_102
+  - first:
+      213: 1442895641839465259
+    second: Free_Game_2_103
+  - first:
+      213: 2032472540408322425
+    second: Free_Game_2_104
+  - first:
+      213: 1284428515292714842
+    second: Free_Game_2_105
+  - first:
+      213: 7057039619548250675
+    second: Free_Game_2_106
+  - first:
+      213: 9166642618583669779
+    second: Free_Game_2_107
+  - first:
+      213: -1064976938454492211
+    second: Free_Game_2_108
+  - first:
+      213: -9097245403188187149
+    second: Free_Game_2_109
+  - first:
+      213: -6108311805288300550
+    second: Free_Game_2_110
+  - first:
+      213: -6380417478649776212
+    second: Free_Game_2_111
+  - first:
+      213: 99836530578441446
+    second: Free_Game_2_112
+  - first:
+      213: 654112972195942228
+    second: Free_Game_2_113
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free_Game_2_0
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1219
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee134549a4d42c9d0800000000000000
+      internalID: -2755555039285857810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_1
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1205
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2520a6647adfe990800000000000000
+      internalID: -7354419472999897812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_2
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1203
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4f5b0373947a310800000000000000
+      internalID: 1416181109220570295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1156
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3c89b7356123420800000000000000
+      internalID: 2608171682012644326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1151
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2bb3468ccd23f0800000000000000
+      internalID: -923857471507059245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_5
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1119
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a985193843809540800000000000000
+      internalID: 5012650731481958821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_6
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1111
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65913ffe3b233b870800000000000000
+      internalID: 8697351053788780886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_7
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f2fac6c77f202e0800000000000000
+      internalID: -2160892757412991158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_8
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1102
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46f0c55f8fe90660800000000000000
+      internalID: 7352671265557116492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1092
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4e3dc21909a7a60800000000000000
+      internalID: 7672603868375803059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_10
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1087
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfa4017cfada50a0800000000000000
+      internalID: -6891955501974376496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1043
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba488fe93ae2e360800000000000000
+      internalID: 7197572689044196020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_12
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1030
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb7696ecbc891150800000000000000
+      internalID: 5843856734440291270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_13
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1043
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8d9c3451bce4290800000000000000
+      internalID: -7904157003796588383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_14
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1019
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d9902d544a9fd20800000000000000
+      internalID: 3312859620691254660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_15
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1017
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63e7c67a6b996600800000000000000
+      internalID: 462071318343836524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1005
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb49f1f887f7fbb0800000000000000
+      internalID: -4902177501822235680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_17
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 1010
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74caf01915f28b2e0800000000000000
+      internalID: -2109884398050497465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_18
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1003
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdd4295caa3aee00800000000000000
+      internalID: 1074735972985658816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_19
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 997
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f4f3a69c68a0530800000000000000
+      internalID: 3822015433406369640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_20
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 956
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a05d010c167c8670800000000000000
+      internalID: 8542332455863799969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_21
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 944
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45eeee98f49cea0f0800000000000000
+      internalID: -1103723515205456300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_22
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 967
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67693472d80033f40800000000000000
+      internalID: 5706905759057679990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 936
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3582d6084e552840800000000000000
+      internalID: 5198665008314221884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_24
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 934
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90da1e0e56c7075f0800000000000000
+      internalID: -760971560019186423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_25
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 936
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb42a0509c8a34df0800000000000000
+      internalID: -197128377347726148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_26
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 921
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba8dc9dfdafaa7d0800000000000000
+      internalID: -2906234770175456591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_27
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 941
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4b4cc4551c99820800000000000000
+      internalID: 2925582005058188484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_28
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 908
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7a9e9ab10edb530800000000000000
+      internalID: 3872497664027895783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_29
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 912
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3256d7a9335ab50800000000000000
+      internalID: 6603741167230460919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_30
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 919
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f4dcc076d89ebb0800000000000000
+      internalID: -4906234845307515127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_31
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 918
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e878bb63c7dbead40800000000000000
+      internalID: 5597619728059959182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_32
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 879
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a665d4565116a700800000000000000
+      internalID: 551147066887595689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_33
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 880
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d44f9e1682f1fe0800000000000000
+      internalID: -1216208973364703883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_34
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 868
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca638a418ab22490800000000000000
+      internalID: -7772444942424380721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_35
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 859
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673666f7be8561700800000000000000
+      internalID: 510693376231105398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_36
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 829
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867fb5a1e1f2aa670800000000000000
+      internalID: 8550698648854067048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_37
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 851
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77924a9679d6a580800000000000000
+      internalID: -8816120117113743491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_38
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 807
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfc4e78aef684cc0800000000000000
+      internalID: -3726605638556135457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_39
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 795
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fe14a203bba9bd0800000000000000
+      internalID: -2622578017448104072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_40
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 771
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86b94dfab5fa8330800000000000000
+      internalID: 3714051026182583950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_41
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 777
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2271b5fc0d4f7930800000000000000
+      internalID: 4143114900261138987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_42
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 730
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1659525e872a26910800000000000000
+      internalID: 1829203038790063457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_43
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 736
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0a505cd01461760800000000000000
+      internalID: 7428196162790072491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_44
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 732
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c680a137bce29cf00800000000000000
+      internalID: 1137491832232085612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_45
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 713
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df71badf65b564180800000000000000
+      internalID: -9131510765265938435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_46
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 701
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff24aee30d1c52730800000000000000
+      internalID: 3973795346377229055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_47
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 668
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0258effbd90c98280800000000000000
+      internalID: -9040482993206033120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_48
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 685
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eae7d1509302640800000000000000
+      internalID: 5053101476042157653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_49
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 676
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2b52b8bb684e660800000000000000
+      internalID: 7414199026610189018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_50
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 652
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956af54045fab01f0800000000000000
+      internalID: -1077574910439610791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_51
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 644
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf585adf87888f60800000000000000
+      internalID: 8036822586955947982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_52
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 662
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df43bf25ce8b3efd0800000000000000
+      internalID: -2313802458394315523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_53
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 609
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7901c82737abe4140800000000000000
+      internalID: 4705903665654534295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_54
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 598
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868595bb7f5fc2c50800000000000000
+      internalID: 6641953994813560936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_55
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 586
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62074c68b8ffa39e0800000000000000
+      internalID: -1640718139496566746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_56
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 541
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b404d409b679b9750800000000000000
+      internalID: 6312805790928158795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_57
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 504
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b11ba7acc7c3010800000000000000
+      internalID: 1169947212293151525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_58
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 479
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d46cddc6a5ef200800000000000000
+      internalID: 215709255784090915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_59
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 477
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8944fe3d956542a20800000000000000
+      internalID: 3036646992562308248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_60
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 471
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec040ae9c166ce30800000000000000
+      internalID: 4523410395582696677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_61
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 427
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5741cf42a0f857c60800000000000000
+      internalID: 7815310002104308853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_62
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 451
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12bc796d8f193740800000000000000
+      internalID: 5132167942586020378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_63
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 439
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d3dbca72b3dd7e0800000000000000
+      internalID: -1739168839507296938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_64
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 454
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efe818e4d33d5ac0800000000000000
+      internalID: -3864875915693985822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_65
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 435
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468846f90a3b50a30800000000000000
+      internalID: 4180945331533678692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_66
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 418
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4369cdf4e51469ba0800000000000000
+      internalID: -6082602373394688460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_67
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 393
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61a15923f941eb70800000000000000
+      internalID: 8926497245144129898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_68
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 404
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cc4a67df90d2ee0800000000000000
+      internalID: -1284359334508835750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_69
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 419
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9778dde94671d90800000000000000
+      internalID: -7127117251806266965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_70
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 397
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca770666d7f36adc0800000000000000
+      internalID: -3628142641979295828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_71
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 369
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281f2ad45e241dbf0800000000000000
+      internalID: -301386147439644286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_72
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 375
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c61024289d17450800000000000000
+      internalID: 6084883725030616111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_73
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 378
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f1a89bf4e0a6460800000000000000
+      internalID: 7235611486902165382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_74
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 365
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248e0e93c8ff5f170800000000000000
+      internalID: 8211750473311512642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_75
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 363
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61907a1cdd9f37f90800000000000000
+      internalID: -6956942268525246186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_76
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 374
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eae2b32b7826e40800000000000000
+      internalID: 5648226082242866815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_77
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 347
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed73aad39cc147d0800000000000000
+      internalID: -2935840546668446239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_78
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 361
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2a1f71493f97940800000000000000
+      internalID: 5294530654333149880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_79
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 367
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9f028a9d7549890800000000000000
+      internalID: -7452234891051075149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_80
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 352
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95b38c2a1a51c000800000000000000
+      internalID: 54423738967635354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_81
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 343
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf55dea332a8f8af0800000000000000
+      internalID: -391942758640822788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_82
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 335
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c8fd4eb672bd610800000000000000
+      internalID: 1646953433088887853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_83
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1798885b4713c3e80800000000000000
+      internalID: -8197622844389553807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_84
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 340
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4506cbc3c139070800000000000000
+      internalID: 8111858401008440486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_85
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 313
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccf7225bc6848570800000000000000
+      internalID: 8468041407178210511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_86
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 331
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90c2107e41517890800000000000000
+      internalID: -7462093710246625123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_87
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 319
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67018fbbd2a782c60800000000000000
+      internalID: 7793613492010356854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_88
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 331
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ad0a2fbb7e1d160800000000000000
+      internalID: 7048669686227065371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_89
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 312
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f94417ca57634110800000000000000
+      internalID: 1243951561669102066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_90
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 306
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e334be64fe7551140800000000000000
+      internalID: 4689751272174863166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_91
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 300
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c6a7eaeee0ed6a0800000000000000
+      internalID: -6422679600291484610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_92
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8356907e86c250180800000000000000
+      internalID: -9149858238868921032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_93
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 308
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670cc97d16bbef6e0800000000000000
+      internalID: -1801796771998023562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_94
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 265
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7d08b657b6ba040800000000000000
+      internalID: 4659936391503861749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_95
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 266
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696b571e48e3bcf80800000000000000
+      internalID: -8085299965574400362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_96
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 251
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcf300d004343180800000000000000
+      internalID: -9136620565933327182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_97
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 256
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e990101477941cfd0800000000000000
+      internalID: -2323495156205942370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_98
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 242
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db200bb2c2f00340800000000000000
+      internalID: 4828125718716099543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_99
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 249
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2d0badfa1bf6ea0800000000000000
+      internalID: -5877283619848793390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_100
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 245
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358cf9041a83c040800000000000000
+      internalID: 4666725457557488953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_101
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 232
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe7ae51d7dbdb3f0800000000000000
+      internalID: -883341606958498118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_102
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 226
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8126c1d92e666ca0800000000000000
+      internalID: -6024006325669322358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_103
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 237
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23fcc301f1360410800000000000000
+      internalID: 1442895641839465259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_104
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 224
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97916cac10bc43c10800000000000000
+      internalID: 2032472540408322425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_105
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 209
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a579761fde433d110800000000000000
+      internalID: 1284428515292714842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_106
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 165
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3320809e424afe160800000000000000
+      internalID: 7057039619548250675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_107
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 159
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cd2a705e4763f70800000000000000
+      internalID: 9166642618583669779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_108
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 154
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbdf61fd117831f0800000000000000
+      internalID: -1064976938454492211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_109
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 146
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffa96c418710c180800000000000000
+      internalID: -9097245403188187149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_110
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff377cb6caea3ba0800000000000000
+      internalID: -6108311805288300550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_111
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7f26aab143477a0800000000000000
+      internalID: -6380417478649776212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_112
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e44cbcabc0b26100800000000000000
+      internalID: 99836530578441446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Game_2_113
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 1
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fc6b65840e31900800000000000000
+      internalID: 654112972195942228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Free_Game_2_0: -2755555039285857810
+      Free_Game_2_1: -7354419472999897812
+      Free_Game_2_10: -6891955501974376496
+      Free_Game_2_100: 4666725457557488953
+      Free_Game_2_101: -883341606958498118
+      Free_Game_2_102: -6024006325669322358
+      Free_Game_2_103: 1442895641839465259
+      Free_Game_2_104: 2032472540408322425
+      Free_Game_2_105: 1284428515292714842
+      Free_Game_2_106: 7057039619548250675
+      Free_Game_2_107: 9166642618583669779
+      Free_Game_2_108: -1064976938454492211
+      Free_Game_2_109: -9097245403188187149
+      Free_Game_2_11: 7197572689044196020
+      Free_Game_2_110: -6108311805288300550
+      Free_Game_2_111: -6380417478649776212
+      Free_Game_2_112: 99836530578441446
+      Free_Game_2_113: 654112972195942228
+      Free_Game_2_12: 5843856734440291270
+      Free_Game_2_13: -7904157003796588383
+      Free_Game_2_14: 3312859620691254660
+      Free_Game_2_15: 462071318343836524
+      Free_Game_2_16: -4902177501822235680
+      Free_Game_2_17: -2109884398050497465
+      Free_Game_2_18: 1074735972985658816
+      Free_Game_2_19: 3822015433406369640
+      Free_Game_2_2: 1416181109220570295
+      Free_Game_2_20: 8542332455863799969
+      Free_Game_2_21: -1103723515205456300
+      Free_Game_2_22: 5706905759057679990
+      Free_Game_2_23: 5198665008314221884
+      Free_Game_2_24: -760971560019186423
+      Free_Game_2_25: -197128377347726148
+      Free_Game_2_26: -2906234770175456591
+      Free_Game_2_27: 2925582005058188484
+      Free_Game_2_28: 3872497664027895783
+      Free_Game_2_29: 6603741167230460919
+      Free_Game_2_3: 2608171682012644326
+      Free_Game_2_30: -4906234845307515127
+      Free_Game_2_31: 5597619728059959182
+      Free_Game_2_32: 551147066887595689
+      Free_Game_2_33: -1216208973364703883
+      Free_Game_2_34: -7772444942424380721
+      Free_Game_2_35: 510693376231105398
+      Free_Game_2_36: 8550698648854067048
+      Free_Game_2_37: -8816120117113743491
+      Free_Game_2_38: -3726605638556135457
+      Free_Game_2_39: -2622578017448104072
+      Free_Game_2_4: -923857471507059245
+      Free_Game_2_40: 3714051026182583950
+      Free_Game_2_41: 4143114900261138987
+      Free_Game_2_42: 1829203038790063457
+      Free_Game_2_43: 7428196162790072491
+      Free_Game_2_44: 1137491832232085612
+      Free_Game_2_45: -9131510765265938435
+      Free_Game_2_46: 3973795346377229055
+      Free_Game_2_47: -9040482993206033120
+      Free_Game_2_48: 5053101476042157653
+      Free_Game_2_49: 7414199026610189018
+      Free_Game_2_5: 5012650731481958821
+      Free_Game_2_50: -1077574910439610791
+      Free_Game_2_51: 8036822586955947982
+      Free_Game_2_52: -2313802458394315523
+      Free_Game_2_53: 4705903665654534295
+      Free_Game_2_54: 6641953994813560936
+      Free_Game_2_55: -1640718139496566746
+      Free_Game_2_56: 6312805790928158795
+      Free_Game_2_57: 1169947212293151525
+      Free_Game_2_58: 215709255784090915
+      Free_Game_2_59: 3036646992562308248
+      Free_Game_2_6: 8697351053788780886
+      Free_Game_2_60: 4523410395582696677
+      Free_Game_2_61: 7815310002104308853
+      Free_Game_2_62: 5132167942586020378
+      Free_Game_2_63: -1739168839507296938
+      Free_Game_2_64: -3864875915693985822
+      Free_Game_2_65: 4180945331533678692
+      Free_Game_2_66: -6082602373394688460
+      Free_Game_2_67: 8926497245144129898
+      Free_Game_2_68: -1284359334508835750
+      Free_Game_2_69: -7127117251806266965
+      Free_Game_2_7: -2160892757412991158
+      Free_Game_2_70: -3628142641979295828
+      Free_Game_2_71: -301386147439644286
+      Free_Game_2_72: 6084883725030616111
+      Free_Game_2_73: 7235611486902165382
+      Free_Game_2_74: 8211750473311512642
+      Free_Game_2_75: -6956942268525246186
+      Free_Game_2_76: 5648226082242866815
+      Free_Game_2_77: -2935840546668446239
+      Free_Game_2_78: 5294530654333149880
+      Free_Game_2_79: -7452234891051075149
+      Free_Game_2_8: 7352671265557116492
+      Free_Game_2_80: 54423738967635354
+      Free_Game_2_81: -391942758640822788
+      Free_Game_2_82: 1646953433088887853
+      Free_Game_2_83: -8197622844389553807
+      Free_Game_2_84: 8111858401008440486
+      Free_Game_2_85: 8468041407178210511
+      Free_Game_2_86: -7462093710246625123
+      Free_Game_2_87: 7793613492010356854
+      Free_Game_2_88: 7048669686227065371
+      Free_Game_2_89: 1243951561669102066
+      Free_Game_2_9: 7672603868375803059
+      Free_Game_2_90: 4689751272174863166
+      Free_Game_2_91: -6422679600291484610
+      Free_Game_2_92: -9149858238868921032
+      Free_Game_2_93: -1801796771998023562
+      Free_Game_2_94: 4659936391503861749
+      Free_Game_2_95: -8085299965574400362
+      Free_Game_2_96: -9136620565933327182
+      Free_Game_2_97: -2323495156205942370
+      Free_Game_2_98: 4828125718716099543
+      Free_Game_2_99: -5877283619848793390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

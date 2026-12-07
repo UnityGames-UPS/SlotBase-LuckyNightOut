@@ -1,0 +1,3094 @@
+fileFormatVersion: 2
+guid: 6e3a17a575e1b124ca5286074e374ec5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5825622502735054326
+    second: Red_Wild_2_0
+  - first:
+      213: -2597720629427764161
+    second: Red_Wild_2_1
+  - first:
+      213: -1240045292692059834
+    second: Red_Wild_2_2
+  - first:
+      213: 2793699272295826584
+    second: Red_Wild_2_3
+  - first:
+      213: -3660227448789298889
+    second: Red_Wild_2_4
+  - first:
+      213: 38035733032813013
+    second: Red_Wild_2_5
+  - first:
+      213: -1860256226937157535
+    second: Red_Wild_2_6
+  - first:
+      213: 7517782114683823009
+    second: Red_Wild_2_7
+  - first:
+      213: -791605588891658710
+    second: Red_Wild_2_8
+  - first:
+      213: 7433144657367951630
+    second: Red_Wild_2_9
+  - first:
+      213: 8822042489945773717
+    second: Red_Wild_2_10
+  - first:
+      213: -8897401965381010531
+    second: Red_Wild_2_11
+  - first:
+      213: -7722499990620168241
+    second: Red_Wild_2_12
+  - first:
+      213: -6732874469692718823
+    second: Red_Wild_2_13
+  - first:
+      213: -8445624892857641777
+    second: Red_Wild_2_14
+  - first:
+      213: -3997012880733004272
+    second: Red_Wild_2_15
+  - first:
+      213: -8280524333720290745
+    second: Red_Wild_2_16
+  - first:
+      213: 7000840432606956287
+    second: Red_Wild_2_17
+  - first:
+      213: 6566709435833460556
+    second: Red_Wild_2_18
+  - first:
+      213: -2369716971476058329
+    second: Red_Wild_2_19
+  - first:
+      213: 802852658317781097
+    second: Red_Wild_2_20
+  - first:
+      213: -3987855994410595411
+    second: Red_Wild_2_21
+  - first:
+      213: 514633497626735343
+    second: Red_Wild_2_22
+  - first:
+      213: 3751828490992185034
+    second: Red_Wild_2_23
+  - first:
+      213: -4071392647268507296
+    second: Red_Wild_2_24
+  - first:
+      213: 5401991223537156967
+    second: Red_Wild_2_25
+  - first:
+      213: -473145978093189869
+    second: Red_Wild_2_26
+  - first:
+      213: 4724534353284590048
+    second: Red_Wild_2_27
+  - first:
+      213: 798268316969750202
+    second: Red_Wild_2_28
+  - first:
+      213: -745520769707825074
+    second: Red_Wild_2_29
+  - first:
+      213: 2214846185750257217
+    second: Red_Wild_2_30
+  - first:
+      213: -2771905579174607264
+    second: Red_Wild_2_31
+  - first:
+      213: 7842100915625285557
+    second: Red_Wild_2_32
+  - first:
+      213: -2878735922236784464
+    second: Red_Wild_2_33
+  - first:
+      213: -7759491051791524120
+    second: Red_Wild_2_34
+  - first:
+      213: 3977916168494540135
+    second: Red_Wild_2_35
+  - first:
+      213: -815663086840377254
+    second: Red_Wild_2_36
+  - first:
+      213: 3871756250861925314
+    second: Red_Wild_2_37
+  - first:
+      213: 5225669989264405067
+    second: Red_Wild_2_38
+  - first:
+      213: -1807295592106014275
+    second: Red_Wild_2_39
+  - first:
+      213: 4857002412311119064
+    second: Red_Wild_2_40
+  - first:
+      213: -98598284099827231
+    second: Red_Wild_2_41
+  - first:
+      213: 8312014199199483548
+    second: Red_Wild_2_42
+  - first:
+      213: -8389084045088074844
+    second: Red_Wild_2_43
+  - first:
+      213: 6314694525670436432
+    second: Red_Wild_2_44
+  - first:
+      213: 4349678723392051819
+    second: Red_Wild_2_45
+  - first:
+      213: 5881780697710678391
+    second: Red_Wild_2_46
+  - first:
+      213: 2366414951520376224
+    second: Red_Wild_2_47
+  - first:
+      213: -4200092304508575549
+    second: Red_Wild_2_48
+  - first:
+      213: 3165667248640495004
+    second: Red_Wild_2_49
+  - first:
+      213: -6474968789842426174
+    second: Red_Wild_2_50
+  - first:
+      213: 3375353152714693265
+    second: Red_Wild_2_51
+  - first:
+      213: 4496774839574214704
+    second: Red_Wild_2_52
+  - first:
+      213: 6401332582809509656
+    second: Red_Wild_2_53
+  - first:
+      213: -5758217306519954894
+    second: Red_Wild_2_54
+  - first:
+      213: 4728122463844499160
+    second: Red_Wild_2_55
+  - first:
+      213: -1292592853013787267
+    second: Red_Wild_2_56
+  - first:
+      213: -1337806088472565721
+    second: Red_Wild_2_57
+  - first:
+      213: -7154865755585300542
+    second: Red_Wild_2_58
+  - first:
+      213: 2014630500519935404
+    second: Red_Wild_2_59
+  - first:
+      213: 3589267230479825870
+    second: Red_Wild_2_60
+  - first:
+      213: -6126272025066092475
+    second: Red_Wild_2_61
+  - first:
+      213: 7722976133976569745
+    second: Red_Wild_2_62
+  - first:
+      213: 3687862674185418728
+    second: Red_Wild_2_63
+  - first:
+      213: 6181652000889543853
+    second: Red_Wild_2_64
+  - first:
+      213: -6617417048094994651
+    second: Red_Wild_2_65
+  - first:
+      213: -5119960712014841970
+    second: Red_Wild_2_66
+  - first:
+      213: -6622569447958052175
+    second: Red_Wild_2_67
+  - first:
+      213: 5627718126772274689
+    second: Red_Wild_2_68
+  - first:
+      213: 3173702356936680881
+    second: Red_Wild_2_69
+  - first:
+      213: 4115426101554429748
+    second: Red_Wild_2_70
+  - first:
+      213: -1467296043693923147
+    second: Red_Wild_2_71
+  - first:
+      213: -8509805262648697822
+    second: Red_Wild_2_72
+  - first:
+      213: -334301962331746958
+    second: Red_Wild_2_73
+  - first:
+      213: 1933076361405193466
+    second: Red_Wild_2_74
+  - first:
+      213: -3082069670377878427
+    second: Red_Wild_2_75
+  - first:
+      213: -1948501327881843445
+    second: Red_Wild_2_76
+  - first:
+      213: -5085650148679032769
+    second: Red_Wild_2_77
+  - first:
+      213: -3826844756207853649
+    second: Red_Wild_2_78
+  - first:
+      213: -9057234540784524001
+    second: Red_Wild_2_79
+  - first:
+      213: 7924363525405182880
+    second: Red_Wild_2_80
+  - first:
+      213: 6543781896483247890
+    second: Red_Wild_2_81
+  - first:
+      213: -4271576604016581384
+    second: Red_Wild_2_82
+  - first:
+      213: 5796576929706316631
+    second: Red_Wild_2_83
+  - first:
+      213: 6595090958983891952
+    second: Red_Wild_2_84
+  - first:
+      213: 3503824202428672049
+    second: Red_Wild_2_85
+  - first:
+      213: 2023811707894945222
+    second: Red_Wild_2_86
+  - first:
+      213: -2548454878518505921
+    second: Red_Wild_2_87
+  - first:
+      213: 7636640682194381881
+    second: Red_Wild_2_88
+  - first:
+      213: 9196005367715255484
+    second: Red_Wild_2_89
+  - first:
+      213: 4203778381585519973
+    second: Red_Wild_2_90
+  - first:
+      213: -1176826243937935727
+    second: Red_Wild_2_91
+  - first:
+      213: 6442867335447529398
+    second: Red_Wild_2_92
+  - first:
+      213: -5014545484967421371
+    second: Red_Wild_2_93
+  - first:
+      213: 208208568337062762
+    second: Red_Wild_2_94
+  - first:
+      213: 7076499710018502518
+    second: Red_Wild_2_95
+  - first:
+      213: -3715008170010571296
+    second: Red_Wild_2_96
+  - first:
+      213: 6078580510010705513
+    second: Red_Wild_2_97
+  - first:
+      213: -3694525246793657510
+    second: Red_Wild_2_98
+  - first:
+      213: 5372214535037743276
+    second: Red_Wild_2_99
+  - first:
+      213: 6452272246209711321
+    second: Red_Wild_2_100
+  - first:
+      213: 5428975021895686227
+    second: Red_Wild_2_101
+  - first:
+      213: 690788655613933412
+    second: Red_Wild_2_102
+  - first:
+      213: -149750239049665603
+    second: Red_Wild_2_103
+  - first:
+      213: 1293749728463174743
+    second: Red_Wild_2_104
+  - first:
+      213: -6985698791013576894
+    second: Red_Wild_2_105
+  - first:
+      213: 2811869332013293718
+    second: Red_Wild_2_106
+  - first:
+      213: -5977356386853568004
+    second: Red_Wild_2_107
+  - first:
+      213: -8010355347907656128
+    second: Red_Wild_2_108
+  - first:
+      213: 7495034873153064736
+    second: Red_Wild_2_109
+  - first:
+      213: 4894066105638414314
+    second: Red_Wild_2_110
+  - first:
+      213: 3098383867432775649
+    second: Red_Wild_2_111
+  - first:
+      213: -531770402986657271
+    second: Red_Wild_2_112
+  - first:
+      213: 2888388828257237546
+    second: Red_Wild_2_113
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red_Wild_2_0
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1219
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f58b0ffcc4c8d050800000000000000
+      internalID: 5825622502735054326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_1
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1205
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f340141d9da03fbd0800000000000000
+      internalID: -2597720629427764161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_2
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1203
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649c1b750697acee0800000000000000
+      internalID: -1240045292692059834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1156
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894c57ebfa635c620800000000000000
+      internalID: 2793699272295826584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1151
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73197cd2782443dc0800000000000000
+      internalID: -3660227448789298889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_5
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1119
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d141343c41278000800000000000000
+      internalID: 38035733032813013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_6
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1111
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168c33251da0f26e0800000000000000
+      internalID: -1860256226937157535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_7
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3a38c9007845860800000000000000
+      internalID: 7517782114683823009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_8
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1102
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2616e739e6a305f0800000000000000
+      internalID: -791605588891658710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1092
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e096282fea5d72760800000000000000
+      internalID: 7433144657367951630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_10
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1087
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596de9647e03e6a70800000000000000
+      internalID: 8822042489945773717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1043
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b3a9d8d04168480800000000000000
+      internalID: -8897401965381010531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_12
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1030
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf90219c2b24d490800000000000000
+      internalID: -7722499990620168241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_13
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1043
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9114ba497560092a0800000000000000
+      internalID: -6732874469692718823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_14
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1019
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4160328ec1bca80800000000000000
+      internalID: -8445624892857641777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_15
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1017
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e9f3946f1c788c0800000000000000
+      internalID: -3997012880733004272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1005
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74abf969dfaa51d80800000000000000
+      internalID: -8280524333720290745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_17
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 1010
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffacaba084bf72160800000000000000
+      internalID: 7000840432606956287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_18
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1003
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c472f02a073a12b50800000000000000
+      internalID: 6566709435833460556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_19
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 997
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f74f048f21d1fd0800000000000000
+      internalID: -2369716971476058329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_20
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 956
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96862023d3e442b00800000000000000
+      internalID: 802852658317781097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_21
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 944
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab8eb50a1a48a8c0800000000000000
+      internalID: -3987855994410595411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_22
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 967
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2fe8f7078542700800000000000000
+      internalID: 514633497626735343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 936
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace67cf622c211430800000000000000
+      internalID: 3751828490992185034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_24
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 934
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0616c6e55f18f77c0800000000000000
+      internalID: -4071392647268507296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_25
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 936
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763c5b6956ab7fa40800000000000000
+      internalID: 5401991223537156967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_26
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 921
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315c9d06d3c0f69f0800000000000000
+      internalID: -473145978093189869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_27
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 941
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e968a076fae09140800000000000000
+      internalID: 4724534353284590048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_28
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 908
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe4e6c0ec4041b00800000000000000
+      internalID: 798268316969750202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_29
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 912
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48a3e45fc067a5f0800000000000000
+      internalID: -745520769707825074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_30
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 919
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ed5c50fd6bcbe10800000000000000
+      internalID: 2214846185750257217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_31
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 918
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066cf5adf863889d0800000000000000
+      internalID: -2771905579174607264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_32
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 879
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b75c98cb3db4dc60800000000000000
+      internalID: 7842100915625285557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_33
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 880
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b08be05eecac08d0800000000000000
+      internalID: -2878735922236784464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_34
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 868
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eed42cffffb05490800000000000000
+      internalID: -7759491051791524120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_35
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 859
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7656669eda5643730800000000000000
+      internalID: 3977916168494540135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_36
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 829
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501b7c7ebe2ea4f0800000000000000
+      internalID: -815663086840377254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_37
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 851
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3f585fbcd3bb530800000000000000
+      internalID: 3871756250861925314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_38
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 807
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42368f1b2f458840800000000000000
+      internalID: 5225669989264405067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_39
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 795
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db944640c323be6e0800000000000000
+      internalID: -1807295592106014275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_40
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 771
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d40503e5f9876340800000000000000
+      internalID: 4857002412311119064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_41
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 777
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e944cc0265b1aef0800000000000000
+      internalID: -98598284099827231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_42
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 730
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96c94f00e43a5370800000000000000
+      internalID: 8312014199199483548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_43
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 736
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3d0ad128cf39b80800000000000000
+      internalID: -8389084045088074844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_44
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 732
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ea0b3e63d42a750800000000000000
+      internalID: 6314694525670436432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_45
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 713
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a9bdad0c92d5c30800000000000000
+      internalID: 4349678723392051819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_46
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 701
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7715bcda16840a150800000000000000
+      internalID: 5881780697710678391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_47
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 668
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a59b805cd137d020800000000000000
+      internalID: 2366414951520376224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_48
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 685
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c02ae55d4646b5c0800000000000000
+      internalID: -4200092304508575549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_49
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 676
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d0e481795beeb20800000000000000
+      internalID: 3165667248640495004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_50
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 652
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c683b5013a4426a0800000000000000
+      internalID: -6474968789842426174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_51
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 644
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19add0b1fc9a7de20800000000000000
+      internalID: 3375353152714693265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_52
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 662
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0383cb344e0c76e30800000000000000
+      internalID: 4496774839574214704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_53
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 609
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9e7f711a16d850800000000000000
+      internalID: 6401332582809509656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_54
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 598
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a1f593ed3b610b0800000000000000
+      internalID: -5758217306519954894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_55
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 586
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8defef7845aad9140800000000000000
+      internalID: 4728122463844499160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_56
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 541
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d87ec06a9cf0ee0800000000000000
+      internalID: -1292592853013787267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_57
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 504
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728ec3653782f6de0800000000000000
+      internalID: -1337806088472565721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_58
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 479
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c73bbed08fc4bc90800000000000000
+      internalID: -7154865755585300542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_59
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 477
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad782924c765fb10800000000000000
+      internalID: 2014630500519935404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_60
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 471
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb33b48783afc130800000000000000
+      internalID: 3589267230479825870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_61
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 427
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548c5843d0c1bfaa0800000000000000
+      internalID: -6126272025066092475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_62
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 451
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1973e7230e58d2b60800000000000000
+      internalID: 7722976133976569745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_63
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 439
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e77e33209bed2330800000000000000
+      internalID: 3687862674185418728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_64
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 454
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac9a163eb3a9c550800000000000000
+      internalID: 6181652000889543853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_65
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 435
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f0fad51463a24a0800000000000000
+      internalID: -6617417048094994651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_66
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 418
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e873660fbde32f8b0800000000000000
+      internalID: -5119960712014841970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_67
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 393
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b20b1acc28e714a0800000000000000
+      internalID: -6622569447958052175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_68
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 404
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106c942c1dba91e40800000000000000
+      internalID: 5627718126772274689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_69
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 419
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e7088a714b0c20800000000000000
+      internalID: 3173702356936680881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_70
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 397
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fb5822c3eec1930800000000000000
+      internalID: 4115426101554429748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_71
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 369
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4a947b50e13abe0800000000000000
+      internalID: -1467296043693923147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_72
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 375
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c1314533917e980800000000000000
+      internalID: -8509805262648697822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_73
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 378
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d008fe2225c5bf0800000000000000
+      internalID: -334301962331746958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_74
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 365
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcd24575baa3da10800000000000000
+      internalID: 1933076361405193466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_75
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 363
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c0f1cd6f94a35d0800000000000000
+      internalID: -3082069670377878427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_76
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 374
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dc93bad5885f4e0800000000000000
+      internalID: -1948501327881843445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_77
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 347
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e21c72242c69b0800000000000000
+      internalID: -5085650148679032769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_78
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 361
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf1aaf38f054eac0800000000000000
+      internalID: -3826844756207853649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_79
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 367
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15e3252c2d3e4280800000000000000
+      internalID: -9057234540784524001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_80
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 352
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab86da24aef8fd60800000000000000
+      internalID: 7924363525405182880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_81
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 343
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2171483e6fe20da50800000000000000
+      internalID: 6543781896483247890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_82
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 335
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4e8bed5bf48b4c0800000000000000
+      internalID: -4271576604016581384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_83
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7539e588104917050800000000000000
+      internalID: 5796576929706316631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_84
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 340
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb00afe848768b50800000000000000
+      internalID: 6595090958983891952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_85
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 313
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1386d2d4c8510a030800000000000000
+      internalID: 3503824202428672049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_86
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 331
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5da559606061c10800000000000000
+      internalID: 2023811707894945222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_87
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 319
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e0bcf4ac112acd0800000000000000
+      internalID: -2548454878518505921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_88
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 331
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c2e736d3ccaf960800000000000000
+      internalID: 7636640682194381881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_89
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 312
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4d04fc826ce9f70800000000000000
+      internalID: 9196005367715255484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_90
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 306
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5651fdc5a22d65a30800000000000000
+      internalID: 4203778381585519973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_91
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 300
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ed8b724c21bafe0800000000000000
+      internalID: -1176826243937935727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_92
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b74150b4b9a96950800000000000000
+      internalID: 6442867335447529398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_93
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 308
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a5a7a1371c86ab0800000000000000
+      internalID: -5014545484967421371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_94
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 265
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b5ceaf694b3e200800000000000000
+      internalID: 208208568337062762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_95
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 266
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fbecc4ef6c43260800000000000000
+      internalID: 7076499710018502518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_96
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 251
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed88d890c3a17cc0800000000000000
+      internalID: -3715008170010571296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_97
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 256
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9660dc5a4c47b5450800000000000000
+      internalID: 6078580510010705513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_98
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 242
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53d62bccd86abcc0800000000000000
+      internalID: -3694525246793657510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_99
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 249
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca07d1a08a0fd8a40800000000000000
+      internalID: 5372214535037743276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_100
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 245
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc017d1c631b8950800000000000000
+      internalID: 6452272246209711321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_101
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 232
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3589f8ab408975b40800000000000000
+      internalID: 5428975021895686227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_102
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 226
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467fcb05f9c269900800000000000000
+      internalID: 690788655613933412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_103
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 237
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db33a6473fafbedf0800000000000000
+      internalID: -149750239049665603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_104
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 224
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c3e41068254f110800000000000000
+      internalID: 1293749728463174743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_105
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 209
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f82cd16ffcd0f90800000000000000
+      internalID: -6985698791013576894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_106
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 165
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690a7717244c50720800000000000000
+      internalID: 2811869332013293718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_107
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 159
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf14ea9190a2c0da0800000000000000
+      internalID: -5977356386853568004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_108
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 154
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0464053704085d090800000000000000
+      internalID: -8010355347907656128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_109
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 146
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f0479b186b30860800000000000000
+      internalID: 7495034873153064736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_110
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae76bd571373be340800000000000000
+      internalID: 4894066105638414314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_111
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efa12426bbaffa20800000000000000
+      internalID: 3098383867432775649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_112
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90af9ebc2a5ce98f0800000000000000
+      internalID: -531770402986657271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Wild_2_113
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 1
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aba71065e951820800000000000000
+      internalID: 2888388828257237546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Red_Wild_2_0: 5825622502735054326
+      Red_Wild_2_1: -2597720629427764161
+      Red_Wild_2_10: 8822042489945773717
+      Red_Wild_2_100: 6452272246209711321
+      Red_Wild_2_101: 5428975021895686227
+      Red_Wild_2_102: 690788655613933412
+      Red_Wild_2_103: -149750239049665603
+      Red_Wild_2_104: 1293749728463174743
+      Red_Wild_2_105: -6985698791013576894
+      Red_Wild_2_106: 2811869332013293718
+      Red_Wild_2_107: -5977356386853568004
+      Red_Wild_2_108: -8010355347907656128
+      Red_Wild_2_109: 7495034873153064736
+      Red_Wild_2_11: -8897401965381010531
+      Red_Wild_2_110: 4894066105638414314
+      Red_Wild_2_111: 3098383867432775649
+      Red_Wild_2_112: -531770402986657271
+      Red_Wild_2_113: 2888388828257237546
+      Red_Wild_2_12: -7722499990620168241
+      Red_Wild_2_13: -6732874469692718823
+      Red_Wild_2_14: -8445624892857641777
+      Red_Wild_2_15: -3997012880733004272
+      Red_Wild_2_16: -8280524333720290745
+      Red_Wild_2_17: 7000840432606956287
+      Red_Wild_2_18: 6566709435833460556
+      Red_Wild_2_19: -2369716971476058329
+      Red_Wild_2_2: -1240045292692059834
+      Red_Wild_2_20: 802852658317781097
+      Red_Wild_2_21: -3987855994410595411
+      Red_Wild_2_22: 514633497626735343
+      Red_Wild_2_23: 3751828490992185034
+      Red_Wild_2_24: -4071392647268507296
+      Red_Wild_2_25: 5401991223537156967
+      Red_Wild_2_26: -473145978093189869
+      Red_Wild_2_27: 4724534353284590048
+      Red_Wild_2_28: 798268316969750202
+      Red_Wild_2_29: -745520769707825074
+      Red_Wild_2_3: 2793699272295826584
+      Red_Wild_2_30: 2214846185750257217
+      Red_Wild_2_31: -2771905579174607264
+      Red_Wild_2_32: 7842100915625285557
+      Red_Wild_2_33: -2878735922236784464
+      Red_Wild_2_34: -7759491051791524120
+      Red_Wild_2_35: 3977916168494540135
+      Red_Wild_2_36: -815663086840377254
+      Red_Wild_2_37: 3871756250861925314
+      Red_Wild_2_38: 5225669989264405067
+      Red_Wild_2_39: -1807295592106014275
+      Red_Wild_2_4: -3660227448789298889
+      Red_Wild_2_40: 4857002412311119064
+      Red_Wild_2_41: -98598284099827231
+      Red_Wild_2_42: 8312014199199483548
+      Red_Wild_2_43: -8389084045088074844
+      Red_Wild_2_44: 6314694525670436432
+      Red_Wild_2_45: 4349678723392051819
+      Red_Wild_2_46: 5881780697710678391
+      Red_Wild_2_47: 2366414951520376224
+      Red_Wild_2_48: -4200092304508575549
+      Red_Wild_2_49: 3165667248640495004
+      Red_Wild_2_5: 38035733032813013
+      Red_Wild_2_50: -6474968789842426174
+      Red_Wild_2_51: 3375353152714693265
+      Red_Wild_2_52: 4496774839574214704
+      Red_Wild_2_53: 6401332582809509656
+      Red_Wild_2_54: -5758217306519954894
+      Red_Wild_2_55: 4728122463844499160
+      Red_Wild_2_56: -1292592853013787267
+      Red_Wild_2_57: -1337806088472565721
+      Red_Wild_2_58: -7154865755585300542
+      Red_Wild_2_59: 2014630500519935404
+      Red_Wild_2_6: -1860256226937157535
+      Red_Wild_2_60: 3589267230479825870
+      Red_Wild_2_61: -6126272025066092475
+      Red_Wild_2_62: 7722976133976569745
+      Red_Wild_2_63: 3687862674185418728
+      Red_Wild_2_64: 6181652000889543853
+      Red_Wild_2_65: -6617417048094994651
+      Red_Wild_2_66: -5119960712014841970
+      Red_Wild_2_67: -6622569447958052175
+      Red_Wild_2_68: 5627718126772274689
+      Red_Wild_2_69: 3173702356936680881
+      Red_Wild_2_7: 7517782114683823009
+      Red_Wild_2_70: 4115426101554429748
+      Red_Wild_2_71: -1467296043693923147
+      Red_Wild_2_72: -8509805262648697822
+      Red_Wild_2_73: -334301962331746958
+      Red_Wild_2_74: 1933076361405193466
+      Red_Wild_2_75: -3082069670377878427
+      Red_Wild_2_76: -1948501327881843445
+      Red_Wild_2_77: -5085650148679032769
+      Red_Wild_2_78: -3826844756207853649
+      Red_Wild_2_79: -9057234540784524001
+      Red_Wild_2_8: -791605588891658710
+      Red_Wild_2_80: 7924363525405182880
+      Red_Wild_2_81: 6543781896483247890
+      Red_Wild_2_82: -4271576604016581384
+      Red_Wild_2_83: 5796576929706316631
+      Red_Wild_2_84: 6595090958983891952
+      Red_Wild_2_85: 3503824202428672049
+      Red_Wild_2_86: 2023811707894945222
+      Red_Wild_2_87: -2548454878518505921
+      Red_Wild_2_88: 7636640682194381881
+      Red_Wild_2_89: 9196005367715255484
+      Red_Wild_2_9: 7433144657367951630
+      Red_Wild_2_90: 4203778381585519973
+      Red_Wild_2_91: -1176826243937935727
+      Red_Wild_2_92: 6442867335447529398
+      Red_Wild_2_93: -5014545484967421371
+      Red_Wild_2_94: 208208568337062762
+      Red_Wild_2_95: 7076499710018502518
+      Red_Wild_2_96: -3715008170010571296
+      Red_Wild_2_97: 6078580510010705513
+      Red_Wild_2_98: -3694525246793657510
+      Red_Wild_2_99: 5372214535037743276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

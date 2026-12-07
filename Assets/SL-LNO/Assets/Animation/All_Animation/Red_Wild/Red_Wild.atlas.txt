@@ -1,0 +1,133 @@
+Red_Wild.png
+size:2038,1801
+filter:Linear,Linear
+pma:true
+Frame
+bounds:1436,1553,325,246
+offsets:3,3,331,250
+Light
+bounds:907,1268,400,304
+offsets:1,7,402,318
+Partical _Fx/Big_Win_00060
+bounds:762,491,498,380
+offsets:191,201,960,700
+Partical _Fx/Big_Win_00061
+bounds:1262,437,521,393
+offsets:179,195,960,700
+Partical _Fx/Big_Win_00062
+bounds:2,119,544,406
+offsets:168,188,960,700
+Partical _Fx/Big_Win_00063
+bounds:548,70,566,419
+offsets:157,181,960,700
+Partical _Fx/Big_Win_00064
+bounds:1116,2,590,433
+offsets:145,174,960,700
+Red
+bounds:81,1713,176,86
+offsets:1,1,178,88
+Star_Fx/0000_00000
+bounds:2,1798,1,1
+Star_Fx/0000_00001
+bounds:2,1798,1,1
+Star_Fx/0000_00020
+bounds:2,1798,1,1
+Star_Fx/0000_00002
+bounds:5,1726,73,74
+offsets:150,157,400,400
+rotate:90
+Star_Fx/0000_00003
+bounds:512,1662,137,137
+offsets:115,121,400,400
+Star_Fx/0000_00004
+bounds:651,1659,140,140
+offsets:112,118,400,400
+Star_Fx/0000_00005
+bounds:2,1426,266,289
+offsets:52,51,400,400
+rotate:90
+Star_Fx/0000_00006
+bounds:1309,1240,311,349
+offsets:28,5,400,400
+rotate:90
+Star_Fx/0000_00007
+bounds:708,907,359,371
+offsets:13,0,400,400
+rotate:90
+Star_Fx/0000_00008
+bounds:381,527,378,379
+offsets:13,0,400,400
+rotate:90
+Star_Fx/0000_00009
+bounds:2,602,377,377
+offsets:15,0,400,400
+Star_Fx/0000_00010
+bounds:1448,832,372,373
+offsets:19,0,400,400
+rotate:90
+Star_Fx/0000_00011
+bounds:1081,873,365,365
+offsets:23,2,400,400
+Star_Fx/0000_00012
+bounds:350,981,356,355
+offsets:28,5,400,400
+Star_Fx/0000_00013
+bounds:2,1030,346,342
+offsets:34,10,400,400
+Star_Fx/0000_00014
+bounds:1660,1206,332,327
+offsets:42,16,400,400
+Star_Fx/0000_00015
+bounds:589,1338,316,307
+offsets:51,25,400,400
+Star_Fx/0000_00016
+bounds:293,1374,294,286
+offsets:64,33,400,400
+Star_Fx/0000_00017
+bounds:1763,1535,264,273
+offsets:82,31,400,400
+rotate:90
+Star_Fx/0000_00018
+bounds:1184,1574,225,250
+offsets:93,31,400,400
+rotate:90
+Star_Fx/0000_00019
+bounds:947,1582,217,235
+offsets:97,32,400,400
+rotate:90
+Wild
+bounds:259,1694,251,105
+offsets:1,1,253,107
+ray
+bounds:793,1647,152,152
+offsets:18,18,188,188
+
+Red_Wild_2.png
+size:1930,1234
+filter:Linear,Linear
+pma:true
+Partical _Fx/Big_Win_00065
+bounds:1472,619,613,445
+offsets:134,168,960,700
+rotate:90
+Partical _Fx/Big_Win_00066
+bounds:1292,113,636,458
+offsets:122,161,960,700
+Partical _Fx/Big_Win_00067
+bounds:1007,573,659,463
+offsets:111,162,960,700
+rotate:90
+Partical _Fx/Big_Win_00068
+bounds:522,550,682,483
+offsets:99,148,960,700
+rotate:90
+Partical _Fx/Big_Win_00069
+bounds:2,2,705,501
+offsets:88,135,960,700
+Partical _Fx/Big_Win_00070
+bounds:2,505,727,518
+offsets:78,122,960,700
+rotate:90
+Partical _Fx/Big_Win_00071
+bounds:709,17,581,531
+offsets:235,108,960,700

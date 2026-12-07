@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 986d6907f78cdd84a91231c389cc2c44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4221770595169714303
+    second: Lucky_night_out_big win_0
+  - first:
+      213: -4400547695022619360
+    second: Lucky_night_out_big win_1
+  - first:
+      213: -2207360622196237718
+    second: Lucky_night_out_big win_2
+  - first:
+      213: -3054009068654664011
+    second: Lucky_night_out_big win_3
+  - first:
+      213: -2519122297434523455
+    second: Lucky_night_out_big win_4
+  - first:
+      213: 8313216261204957288
+    second: Lucky_night_out_big win_5
+  - first:
+      213: 2201669743676934833
+    second: Lucky_night_out_big win_6
+  - first:
+      213: 7179797382370585214
+    second: Lucky_night_out_big win_7
+  - first:
+      213: -1685269036829573735
+    second: Lucky_night_out_big win_8
+  - first:
+      213: 2481338590643501629
+    second: Lucky_night_out_big win_9
+  - first:
+      213: -6950288376575035382
+    second: Lucky_night_out_big win_10
+  - first:
+      213: 7166860507792010148
+    second: Lucky_night_out_big win_11
+  - first:
+      213: -5895893469966386958
+    second: Lucky_night_out_big win_12
+  - first:
+      213: 2734695249535400020
+    second: Lucky_night_out_big win_13
+  - first:
+      213: -2172999688612643619
+    second: Lucky_night_out_big win_14
+  - first:
+      213: -406734845217779931
+    second: Lucky_night_out_big win_15
+  - first:
+      213: -8840085913850593926
+    second: Lucky_night_out_big win_16
+  - first:
+      213: 5382061788492948848
+    second: Lucky_night_out_big win_17
+  - first:
+      213: -1426104824505028999
+    second: Lucky_night_out_big win_18
+  - first:
+      213: 4826510210243974392
+    second: Lucky_night_out_big win_19
+  - first:
+      213: 8580623017704617277
+    second: Lucky_night_out_big win_20
+  - first:
+      213: -5449148559064940974
+    second: Lucky_night_out_big win_21
+  - first:
+      213: 3974969734265329841
+    second: Lucky_night_out_big win_22
+  - first:
+      213: -7794044854208927165
+    second: Lucky_night_out_big win_23
+  - first:
+      213: 4710066352728990937
+    second: Lucky_night_out_big win_24
+  - first:
+      213: 3997829481296690011
+    second: Lucky_night_out_big win_25
+  - first:
+      213: 7553186578866925881
+    second: Lucky_night_out_big win_26
+  - first:
+      213: -1581114604032373217
+    second: Lucky_night_out_big win_27
+  - first:
+      213: -1163059609907468654
+    second: Lucky_night_out_big win_28
+  - first:
+      213: -2777784296665707052
+    second: Lucky_night_out_big win_29
+  - first:
+      213: 5358743832128661687
+    second: Lucky_night_out_big win_30
+  - first:
+      213: 57271132511082746
+    second: Lucky_night_out_big win_31
+  - first:
+      213: 6853651846073850079
+    second: Lucky_night_out_big win_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_0
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1656
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c7480dfdb69a30800000000000000
+      internalID: 4221770595169714303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_1
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1718
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025430dbf2d1ee2c0800000000000000
+      internalID: -4400547695022619360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_2
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1651
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6adece8531ed51e0800000000000000
+      internalID: -2207360622196237718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1050
+        width: 790
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b66402deeafd95d0800000000000000
+      internalID: -3054009068654664011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_4
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1583
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c836ab0e974a0dd0800000000000000
+      internalID: -2519122297434523455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_5
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1571
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8685f1ee42a7e5370800000000000000
+      internalID: 8313216261204957288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_6
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1493
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bac69887f6ed8e10800000000000000
+      internalID: 2201669743676934833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_7
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1492
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a6a77dda3c3a360800000000000000
+      internalID: 7179797382370585214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_8
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1396
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dfecc6db8bc98e0800000000000000
+      internalID: -1685269036829573735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_9
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1340
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a36ce2d4c7f6220800000000000000
+      internalID: 2481338590643501629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_10
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1410
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08f7b3bb8d9b8f90800000000000000
+      internalID: -6950288376575035382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_11
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1326
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abe7b109adc57360800000000000000
+      internalID: 7166860507792010148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_12
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1275
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8bb1970249d2ea0800000000000000
+      internalID: -5895893469966386958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_13
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1133
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458718527d693f520800000000000000
+      internalID: 2734695249535400020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_14
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1207
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc7537db44f7d1e0800000000000000
+      internalID: -2172999688612643619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_15
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1206
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f450130dcfa5af0800000000000000
+      internalID: -406734845217779931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_16
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1060
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d3009b2b4b15580800000000000000
+      internalID: -8840085913850593926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_17
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 1124
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07563566eace0ba40800000000000000
+      internalID: 5382061788492948848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_18
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1052
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e28eac735753ce0800000000000000
+      internalID: -1426104824505028999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 627
+        width: 875
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4536ad6753bf240800000000000000
+      internalID: 4826510210243974392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_20
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 953
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35f2d92c2f741770800000000000000
+      internalID: 8580623017704617277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_21
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 890
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e3a90a14cb064b0800000000000000
+      internalID: -5449148559064940974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_22
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 962
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b850dbb9ede92730800000000000000
+      internalID: 3974969734265329841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_23
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 873
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a6a6def7df5d390800000000000000
+      internalID: -7794044854208927165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_24
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 813
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d46eee84648d5140800000000000000
+      internalID: 4710066352728990937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_25
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 813
+        width: 74
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bf5495bb42b7730800000000000000
+      internalID: 3997829481296690011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 153
+        width: 483
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317c9bcc2f42d860800000000000000
+      internalID: 7553186578866925881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_27
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 241
+        width: 802
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ec77d05a0ce0ae0800000000000000
+      internalID: -1581114604032373217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_28
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 283
+        width: 721
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2966cda627bfbdfe0800000000000000
+      internalID: -1163059609907468654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_29
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 1
+        width: 310
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd059646e35379d0800000000000000
+      internalID: -2777784296665707052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 748
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8285c9f151e5a40800000000000000
+      internalID: 5358743832128661687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_31
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1
+        width: 200
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af81535aac77bc000800000000000000
+      internalID: 57271132511082746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_big win_32
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1
+        width: 616
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd89e63ba001d1f50800000000000000
+      internalID: 6853651846073850079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lucky_night_out_big win_0: 4221770595169714303
+      Lucky_night_out_big win_1: -4400547695022619360
+      Lucky_night_out_big win_10: -6950288376575035382
+      Lucky_night_out_big win_11: 7166860507792010148
+      Lucky_night_out_big win_12: -5895893469966386958
+      Lucky_night_out_big win_13: 2734695249535400020
+      Lucky_night_out_big win_14: -2172999688612643619
+      Lucky_night_out_big win_15: -406734845217779931
+      Lucky_night_out_big win_16: -8840085913850593926
+      Lucky_night_out_big win_17: 5382061788492948848
+      Lucky_night_out_big win_18: -1426104824505028999
+      Lucky_night_out_big win_19: 4826510210243974392
+      Lucky_night_out_big win_2: -2207360622196237718
+      Lucky_night_out_big win_20: 8580623017704617277
+      Lucky_night_out_big win_21: -5449148559064940974
+      Lucky_night_out_big win_22: 3974969734265329841
+      Lucky_night_out_big win_23: -7794044854208927165
+      Lucky_night_out_big win_24: 4710066352728990937
+      Lucky_night_out_big win_25: 3997829481296690011
+      Lucky_night_out_big win_26: 7553186578866925881
+      Lucky_night_out_big win_27: -1581114604032373217
+      Lucky_night_out_big win_28: -1163059609907468654
+      Lucky_night_out_big win_29: -2777784296665707052
+      Lucky_night_out_big win_3: -3054009068654664011
+      Lucky_night_out_big win_30: 5358743832128661687
+      Lucky_night_out_big win_31: 57271132511082746
+      Lucky_night_out_big win_32: 6853651846073850079
+      Lucky_night_out_big win_4: -2519122297434523455
+      Lucky_night_out_big win_5: 8313216261204957288
+      Lucky_night_out_big win_6: 2201669743676934833
+      Lucky_night_out_big win_7: 7179797382370585214
+      Lucky_night_out_big win_8: -1685269036829573735
+      Lucky_night_out_big win_9: 2481338590643501629
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

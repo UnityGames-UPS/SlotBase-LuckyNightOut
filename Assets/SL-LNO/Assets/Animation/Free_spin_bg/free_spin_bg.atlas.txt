@@ -1,0 +1,10 @@
+free_spin_bg.png
+size:1924,1213
+filter:Linear,Linear
+pma:true
+Rectangle
+bounds:2,2,127,127
+offsets:2,2,131,131
+free spin bg
+bounds:2,131,1920,1080
+offsets:1,1,1922,1082

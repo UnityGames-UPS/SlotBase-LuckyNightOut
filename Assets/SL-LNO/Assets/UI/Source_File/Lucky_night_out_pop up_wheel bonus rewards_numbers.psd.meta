@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 3166934983bbbb24f8d08a1d9699a97d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2626473702322315043
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_0
+  - first:
+      213: -1598349649474350174
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_1
+  - first:
+      213: -937749525569712284
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_2
+  - first:
+      213: -9151987242377230268
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_3
+  - first:
+      213: -8250916357492164067
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_4
+  - first:
+      213: -4448538551747448342
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_5
+  - first:
+      213: -1877727646609243368
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_6
+  - first:
+      213: -7514453369457088006
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_7
+  - first:
+      213: 6441800217017231339
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_8
+  - first:
+      213: 6675512706287770008
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_9
+  - first:
+      213: -3966701273086570008
+    second: Lucky_night_out_pop up_wheel bonus rewards_numbers_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_0
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1420
+        width: 149
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd06c295514ec8bd0800000000000000
+      internalID: -2626473702322315043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_1
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1417
+        width: 219
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31634567581d9e0800000000000000
+      internalID: -1598349649474350174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_2
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1413
+        width: 226
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f402066c17cf2f0800000000000000
+      internalID: -937749525569712284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_3
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 1422
+        width: 217
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448c235a71c9df080800000000000000
+      internalID: -9151987242377230268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 793
+        width: 221
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a3830c94bde7d80800000000000000
+      internalID: -8250916357492164067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_5
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 791
+        width: 225
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1767da1cd9342c0800000000000000
+      internalID: -4448538551747448342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_6
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 800
+        width: 212
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130dee67a8f0f5e0800000000000000
+      internalID: -1877727646609243368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_7
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 796
+        width: 241
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9e548497c47b790800000000000000
+      internalID: -7514453369457088006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_8
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 127
+        width: 228
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7a851da2fd56950800000000000000
+      internalID: 6441800217017231339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_9
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 123
+        width: 246
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89993ef107f24ac50800000000000000
+      internalID: 6675512706287770008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lucky_night_out_pop up_wheel bonus rewards_numbers_10
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 133
+        width: 86
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1d597653273f8c0800000000000000
+      internalID: -3966701273086570008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_0: -2626473702322315043
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_1: -1598349649474350174
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_10: -3966701273086570008
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_2: -937749525569712284
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_3: -9151987242377230268
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_4: -8250916357492164067
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_5: -4448538551747448342
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_6: -1877727646609243368
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_7: -7514453369457088006
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_8: 6441800217017231339
+      Lucky_night_out_pop up_wheel bonus rewards_numbers_9: 6675512706287770008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
