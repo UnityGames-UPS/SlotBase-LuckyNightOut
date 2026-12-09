@@ -139,23 +139,44 @@ public class SymbolInfoCard : MonoBehaviour
 
         string symbolNameLower = symbolInfo != null ? (symbolInfo.name ?? "").ToLower() : "";
 
-        int wildId = gameManager?.gameConfig != null ? gameManager.gameConfig.wildSymbolId : 0;
-        int scatterId = gameManager?.gameConfig != null ? gameManager.gameConfig.scatterSymbolId : 1;
+        int wildId = gameManager?.gameConfig != null ? gameManager.gameConfig.wildSymbolId : 1;
+        int freeGamesId = gameManager?.gameConfig != null ? gameManager.gameConfig.freeGamesSymbolId : 9;
+        int wheelBonusId = gameManager?.gameConfig != null ? gameManager.gameConfig.wheelBonusSymbolId : 10;
+        int richHitsId = gameManager?.gameConfig != null ? gameManager.gameConfig.richHitsSymbolId : 11;
+
         bool isWild = symbolId == wildId || (symbolInfo != null && symbolInfo.isWild) || symbolNameLower.Contains("wild");
-        bool isScatter = symbolId == scatterId || (symbolInfo != null && symbolInfo.isScatter) || symbolNameLower.Contains("scatter");
+        bool isFreeGames = symbolId == freeGamesId || symbolNameLower.Contains("free_games");
+        bool isWheelBonus = symbolId == wheelBonusId || symbolNameLower.Contains("wheel_bonus");
+        bool isRichHits = symbolId == richHitsId || symbolNameLower.Contains("rich_hits");
+        bool isScatter = isFreeGames || isWheelBonus || isRichHits || (symbolInfo != null && symbolInfo.isScatter) || symbolNameLower.Contains("scatter");
 
         if (isWild || isScatter)
         {
             infoText.alignment = TextAlignmentOptions.Center;
             infoText.enableWordWrapping = true;
 
-            if (isScatter)
+            if (isWheelBonus)
             {
-                infoText.text = "3 or more Scatter Symbols Activate Free Games";
+                infoText.text = "Wheel Bonus on reels 2, 3, and 4 activates the Bonus Wheel";
+            }
+            else if (isRichHits)
+            {
+                infoText.text = "3 to 9 Rich Hits anywhere awards the Rich Hits Jackpot";
+            }
+            else if (isFreeGames)
+            {
+                int spinsCount = gameManager?.gameConfig != null && gameManager.gameConfig.initialFreeSpins > 0
+                    ? gameManager.gameConfig.initialFreeSpins
+                    : 15;
+                infoText.text = $"Free Games on reels 1, 3, and 5 activates {spinsCount} Free Games";
+            }
+            else if (isScatter)
+            {
+                infoText.text = "3 Scatter Symbols Activate Feature";
             }
             else
             {
-                infoText.text = "SUBSTITUTES FOR ALL SYMBOLS EXCEPT SCATTER";
+                infoText.text = "SUBSTITUTES FOR ALL SYMBOLS EXCEPT SCATTERS";
             }
         }
         else

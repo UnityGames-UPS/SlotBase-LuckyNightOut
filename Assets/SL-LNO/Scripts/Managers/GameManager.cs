@@ -235,13 +235,7 @@ public class GameManager : MonoBehaviour
         {
             if (currentSpinSpeed == SpinSpeed.QuickSpin)
             {
-                slotView.QuickStop(lastResult.resultMatrix);
-
-                // Wait for the snap animation to settle before processing result
-                float quickStopWaitTime = 0.5f;
-                yield return new WaitForSeconds(quickStopWaitTime);
-
-                OnReelsStoppedComplete();
+                slotView.QuickStop(lastResult.resultMatrix, OnReelsStoppedComplete);
             }
             else if (stopRequested)
             {
@@ -271,19 +265,25 @@ public class GameManager : MonoBehaviour
             };
         }
 
-        if (lastResult != null && lastResult.winAmount > 0 && lastResult.winLines != null && lastResult.winLines.Count > 0)
+        bool hasLineWins = lastResult != null && lastResult.winLines != null && lastResult.winLines.Count > 0;
+        bool hasRichHits = lastResult != null && lastResult.richHitsData != null && lastResult.richHitsData.triggered;
+        bool hasWheelBonus = lastResult != null && lastResult.wheelBonusData != null && lastResult.wheelBonusData.triggered;
+        bool hasVisualWin = hasLineWins || hasRichHits;
+
+        if (lastResult != null && (lastResult.winAmount > 0 || hasVisualWin))
         {
             double totalPay = GetTotalPay();
             double multiplier = totalPay > 0 ? (lastResult.winAmount / totalPay) : 0;
             bool isFreeSpinTrigger = lastResult.freeSpinData != null && lastResult.freeSpinData.isTriggered;
+            List<WinLine> displayWinLines = BuildDisplayWinLines(lastResult);
 
             // A mid-spin BigWin pauses normal play, autoplay, and individual
-            // free games. Free-game trigger/End presentation remains separate.
-            if (multiplier >= bigWinMultiplierThreshold && !isFreeSpinTrigger)
+            // free games. Free-game trigger/wheel presentation remains separate.
+            if (multiplier >= bigWinMultiplierThreshold && !isFreeSpinTrigger && !hasWheelBonus)
             {
                 uiManager.DisableControlsDuringWinAnimation();
                 currentState = GameState.Idle;
-                slotView.ShowWinLineAnimation(lastResult.winLines, OnWinAnimationComplete);
+                slotView.ShowWinLineAnimation(displayWinLines, OnWinAnimationComplete);
                 StartCoroutine(TriggerWinPopupWithDelay(1.5f, lastResult));
             }
             else
@@ -293,11 +293,19 @@ public class GameManager : MonoBehaviour
                 uiManager.EnableControlsAfterWinAnimation();
                 uiManager.OnSpinCompleted(lastResult);
                 currentState = GameState.Idle;
-                if (!isFreeSpinTrigger)
+                if (!isFreeSpinTrigger && !hasWheelBonus)
                 {
                     AudioManager.Instance?.PlayNormalWin();
                 }
-                slotView.ShowWinLineAnimation(lastResult.winLines, OnWinAnimationComplete);
+
+                if (displayWinLines.Count > 0)
+                {
+                    slotView.ShowWinLineAnimation(displayWinLines, OnWinAnimationComplete);
+                }
+                else
+                {
+                    OnWinAnimationComplete();
+                }
             }
         }
         else
@@ -359,6 +367,26 @@ public class GameManager : MonoBehaviour
         while (waitingForSpecialWin || uiManager.IsSpecialWinActive)
         {
             yield return null;
+        }
+
+        if (lastResult != null && lastResult.wheelBonusData != null && lastResult.wheelBonusData.triggered)
+        {
+            if (slotView != null)
+            {
+                int wheelSymbolId = gameConfig != null ? gameConfig.wheelBonusSymbolId : 10;
+                slotView.AnimateSymbolsById(wheelSymbolId, 2);
+                yield return new WaitForSeconds(2f);
+            }
+
+            bool wheelCompleted = false;
+            if (uiManager != null)
+            {
+                uiManager.TriggerWheelBonus(lastResult.wheelBonusData, () => wheelCompleted = true);
+                while (!wheelCompleted)
+                {
+                    yield return null;
+                }
+            }
         }
 
         if (lastResult != null && lastResult.freeSpinData != null && lastResult.freeSpinData.isTriggered)
@@ -445,7 +473,14 @@ public class GameManager : MonoBehaviour
 
             freeSpinsRemaining = result.serverSpinsRemaining;
             freeSpinsUsed = Mathf.Max(0, totalFreeSpinsAwarded - freeSpinsRemaining);
-            totalFreeSpinWin += result.winAmount;
+            if (result.freeSpinData != null && (result.freeSpinData.totalWinCash > 0 || result.freeSpinData.isCompleted))
+            {
+                totalFreeSpinWin = result.freeSpinData.totalWinCash;
+            }
+            else
+            {
+                totalFreeSpinWin += result.winAmount;
+            }
 
             // Keep the old remaining value on screen while the retrigger Start
             // panel is waiting. UI applies the server's new total after Start.
@@ -532,7 +567,9 @@ public class GameManager : MonoBehaviour
         }
         else if (isInFreeSpins)
         {
-            if (freeSpinsRemaining <= 0)
+            bool isFreeGamesCompleted = freeSpinsRemaining <= 0 ||
+                (lastResult != null && lastResult.freeSpinData != null && lastResult.freeSpinData.isCompleted);
+            if (isFreeGamesCompleted)
             {
                 EndFreeSpins(totalFreeSpinWin, freeSpinsUsed);
             }
@@ -738,11 +775,40 @@ public class GameManager : MonoBehaviour
 
     #region Helper Methods
 
+    private List<WinLine> BuildDisplayWinLines(SpinResult result)
+    {
+        var displayLines = new List<WinLine>();
+        if (result == null) return displayLines;
+
+        if (result.winLines != null)
+        {
+            displayLines.AddRange(result.winLines);
+        }
+
+        if (result.richHitsData != null &&
+            result.richHitsData.triggered &&
+            result.richHitsData.positions != null &&
+            result.richHitsData.positions.Count > 0)
+        {
+            displayLines.Add(new WinLine
+            {
+                lineId = -1,
+                symbolId = gameConfig != null ? gameConfig.richHitsSymbolId : 11,
+                positions = result.richHitsData.positions,
+                winAmount = result.richHitsData.winInCash,
+                winType = "RICH_HITS",
+                matchLength = result.richHitsData.count
+            });
+        }
+
+        return displayLines;
+    }
+
     internal double GetTotalPay()
     {
         int activeLines = gameConfig != null && gameConfig.paylineCount > 0
             ? gameConfig.paylineCount
-            : 15;
+            : 30;
         return currentBetAmount * activeLines;
     }
 
@@ -759,13 +825,13 @@ public class GameManager : MonoBehaviour
 
     /// <summary>
     /// Returns true if at least one scatter symbol appears anywhere in the result matrix.
-    /// Uses the server-configured scatterSymbolId (default 12) as the reference ID.
+    /// Uses the server-configured Free Games scatter symbol ID (default 9 for sl-lno).
     /// </summary>
     private bool ResultMatrixHasScatter(List<List<int>> matrix)
     {
         if (matrix == null) return false;
 
-        int scatterId = gameConfig != null ? gameConfig.scatterSymbolId : 1;
+        int scatterId = gameConfig != null ? gameConfig.freeGamesSymbolId : 9;
 
         foreach (var col in matrix)
         {
