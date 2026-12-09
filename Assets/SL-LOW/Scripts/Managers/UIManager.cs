@@ -174,9 +174,9 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TMP_Text ruleSymbol8Text;
     [SerializeField] private TMP_Text ruleSymbol9Text;
 
-    // Multiplier blocks appear in this order on the Info page. Entries that
-    // show two icons use the first icon because both symbols share a paytable.
-    private static readonly int[] InfoPageMultiplierSymbolIds = { 3, 4, 6, 8, 9, 11, 12, 1 };
+    // sl-lno paying line symbol IDs: Red_Wild (1), Triple_Seven (2), Double_Seven (3),
+    // Single_Seven (4), B5R (5), Bar (6), Bells (7), Cherries (8).
+    private static readonly int[] InfoPageMultiplierSymbolIds = { 1, 2, 3, 4, 5, 6, 7, 8 };
 
     [Header("Free Games Feature Panel")]
     [SerializeField] private GameObject freeGamesFeaturePanel;
@@ -2146,9 +2146,15 @@ public class UIManager : MonoBehaviour
 
     #region Bonus Game
 
-    internal void TriggerUSpinBonus(USpinResultData resultData, System.Action onComplete)
+    internal void TriggerWheelBonus(WheelBonusResultData resultData, System.Action onComplete)
     {
-        StartCoroutine(USpinBonusSequence(resultData, onComplete));
+        if (resultData == null || !resultData.triggered)
+        {
+            onComplete?.Invoke();
+            return;
+        }
+
+        StartCoroutine(WheelBonusSequence(resultData, onComplete));
     }
 
     private bool wheelSpinTriggered = false;
@@ -2173,8 +2179,20 @@ public class UIManager : MonoBehaviour
         SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
     }
 
-    private IEnumerator USpinBonusSequence(USpinResultData resultData, System.Action onComplete)
+    private IEnumerator WheelBonusSequence(WheelBonusResultData resultData, System.Action onComplete)
     {
+        if (wheelScreen == null)
+        {
+            bool fallbackTakePressed = false;
+            ShowUniversalWinPopup(WinPopupType.WheelBonus, resultData.winInCash, 0, () =>
+            {
+                fallbackTakePressed = true;
+            });
+            yield return new WaitUntil(() => fallbackTakePressed);
+            onComplete?.Invoke();
+            yield break;
+        }
+
         // 1. Fade in back film
         if (transitionBackFilm != null)
         {
@@ -2183,13 +2201,12 @@ public class UIManager : MonoBehaviour
             yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
             yield return new WaitForSeconds(0.5f);
         }
-        
+
         // 2. Open spin wheel screen
         wheelSpinTriggered = false;
-        if (wheelScreen) wheelScreen.SetActive(true);
+        wheelScreen.SetActive(true);
         StartWheelBonusEffects();
-        
-        // Hide normal spin/stop buttons, show wheel spin button
+
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
         SetButtonActive(spinButton, spinButtonPortrait, false);
         SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
@@ -2207,124 +2224,40 @@ public class UIManager : MonoBehaviour
 
         // 4. Wait for user to click wheel spin
         yield return new WaitUntil(() => wheelSpinTriggered);
-
-        // No controller-driven wheel animation is used here.
         yield return new WaitForSeconds(0.5f);
 
-        // 6. Handle the two possibilities
-        if (resultData.type == "FREE_GAMES")
+        // 5. Show Wheel Bonus reward popup (sl-lno backend already includes winInCash in balance & totalWinCash)
+        bool takePressed = false;
+        ShowUniversalWinPopup(WinPopupType.WheelBonus, resultData.winInCash, 0, () =>
         {
-            // Show freespin trigger popup BEFORE backfilm transition
-            bool takePressed = false;
-            ShowUniversalWinPopup(WinPopupType.FreeSpinTrigger, 0, resultData.freeGamesAwarded, () =>
-            {
-                takePressed = true;
-            });
-            yield return new WaitUntil(() => takePressed);
+            takePressed = true;
+        });
+        yield return new WaitUntil(() => takePressed);
 
-            // Blackfilm transition fade in to cover the screen
-            if (transitionBackFilm != null)
-            {
-                transitionBackFilm.gameObject.SetActive(true);
-                transitionBackFilm.alpha = 0f;
-                yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
-                yield return new WaitForSeconds(0.5f);
-            }
-            
-            // Turn off wheel screen behind blackfilm
-            StopWheelBonusEffects();
-            if (wheelScreen) wheelScreen.SetActive(false);
-            
-            // Setup free spin mode/UI behind blackfilm
-            if (gameManager != null)
-            {
-                if (gameManager.isInFreeSpins)
-                {
-                    gameManager.freeSpinsRemaining += resultData.freeGamesAwarded;
-                    int updatedTotalSpins = totalFreeSpinsAwarded + resultData.freeGamesAwarded;
-                    UpdateFreeSpinCount(gameManager.freeSpinsUsed, updatedTotalSpins);
-                }
-                else
-                {
-                    if (gameManager.isAutoPlaying)
-                    {
-                        int prevTotal = gameManager.autoPlayTotalRounds;
-                        int prevRemaining = gameManager.autoPlayRemainingRounds;
-                        gameManager.StopAutoPlay();
-                        gameManager.wasAutoPlayingBeforeFreeSpins = true;
-                        gameManager.savedAutoPlayTotalRounds = prevTotal;
-                        gameManager.savedAutoPlayRemainingRounds = (prevTotal != -1) ? (prevRemaining - 1) : -1;
-                    }
-
-                    gameManager.isInFreeSpins = true;
-                    gameManager.freeSpinsRemaining = resultData.freeGamesAwarded;
-                    gameManager.freeSpinsUsed = 0;
-                    initialFreeSpins = resultData.freeGamesAwarded;
-                    totalFreeSpinsAwarded = resultData.freeGamesAwarded;
-                    
-                    UpdateFreeSpinCount(0, resultData.freeGamesAwarded);
-                    UpdateWinDisplay(0);
-                    
-                    SetSpinStopButtonStates(isSpinningState: true, isInteractable: false);
-                    SetBetControlsEnabled(false);
-                    SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
-
-                    if (gameManager.lastResult != null && gameManager.lastResult.freeSpinData != null)
-                    {
-                        gameManager.lastResult.freeSpinData.isTriggered = false;
-                    }
-                }
-            }
-
-            // Blackfilm transition fade out revealing free spin setup
-            if (transitionBackFilm != null)
-            {
-                yield return transitionBackFilm.DOFade(0f, 0.5f).WaitForCompletion();
-                transitionBackFilm.gameObject.SetActive(false);
-            }
+        if (gameManager != null && gameManager.lastResult != null)
+        {
+            double targetWin = gameManager.isInFreeSpins
+                ? GetRunningFreeGamesWin()
+                : gameManager.lastResult.winAmount;
+            AnimateWinUpdate(targetWin);
+            UpdateBalanceDisplay();
         }
-        else // MULTIPLIER / CREDITS
+
+        if (transitionBackFilm != null)
         {
-            if (gameManager != null && gameManager.isInFreeSpins)
-            {
-                freeGamesFeatureWin += System.Math.Max(0, resultData.winInCash);
-            }
+            transitionBackFilm.gameObject.SetActive(true);
+            transitionBackFilm.alpha = 0f;
+            yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
+            yield return new WaitForSeconds(0.5f);
+        }
 
-            bool takePressed = false;
-            ShowUniversalWinPopup(WinPopupType.RegularWin, resultData.winInCash, 0, () =>
-            {
-                takePressed = true;
-            });
-            yield return new WaitUntil(() => takePressed);
+        StopWheelBonusEffects();
+        wheelScreen.SetActive(false);
 
-            if (gameManager != null && gameManager.lastResult != null)
-            {
-                double prevBalance = gameManager.playerData.balance;
-                gameManager.playerData.balance += resultData.winInCash;
-
-                double targetWin = gameManager.isInFreeSpins
-                    ? GetRunningFreeGamesWin()
-                    : gameManager.lastResult.winAmount + resultData.winInCash;
-                AnimateWinUpdate(targetWin);
-                AnimateBalanceUpdate(gameManager.playerData.balance, prevBalance);
-            }
-            
-            if (transitionBackFilm != null)
-            {
-                transitionBackFilm.gameObject.SetActive(true);
-                transitionBackFilm.alpha = 0f;
-                yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
-                yield return new WaitForSeconds(0.5f);
-            }
-            
-            StopWheelBonusEffects();
-            if (wheelScreen) wheelScreen.SetActive(false);
-            
-            if (transitionBackFilm != null)
-            {
-                yield return transitionBackFilm.DOFade(0f, 0.5f).WaitForCompletion();
-                transitionBackFilm.gameObject.SetActive(false);
-            }
+        if (transitionBackFilm != null)
+        {
+            yield return transitionBackFilm.DOFade(0f, 0.5f).WaitForCompletion();
+            transitionBackFilm.gameObject.SetActive(false);
         }
 
         SetButtonActive(wheelSpinButton, wheelSpinButtonPortrait, false);
@@ -2411,7 +2344,8 @@ public class UIManager : MonoBehaviour
                 }
                 break;
 
-            case WinPopupType.MoneyBagCollect:
+            case WinPopupType.WheelBonus:
+            case WinPopupType.RichHitsWin:
                 if (uwpCongratulationsTitle) uwpCongratulationsTitle.SetActive(true);
                 if (uwpYouWonSubtitle) uwpYouWonSubtitle.SetActive(true);
                 if (uwpWinAmountText)
