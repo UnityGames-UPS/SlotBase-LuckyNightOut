@@ -1,0 +1,65 @@
+77.png
+size:2045,1895
+filter:Linear,Linear
+pma:true
+7
+bounds:1544,1492,401,442
+offsets:1,1,403,444
+rotate:90
+B_7
+bounds:102,1515,378,417
+offsets:1,1,380,419
+rotate:90
+B_Shadow
+bounds:548,1081,430,471
+offsets:2,1,434,473
+rotate:90
+F_Shadow
+bounds:1589,995,454,495
+offsets:1,2,457,498
+Partical _Fx/Big_Win_00060
+bounds:521,1513,498,380
+offsets:191,201,960,700
+Partical _Fx/Big_Win_00061
+bounds:1021,1500,521,393
+offsets:179,195,960,700
+Partical _Fx/Big_Win_00062
+bounds:2,1105,544,406
+offsets:168,188,960,700
+Partical _Fx/Big_Win_00063
+bounds:1021,1071,566,419
+offsets:157,181,960,700
+Partical _Fx/Big_Win_00064
+bounds:2,646,590,433
+offsets:145,174,960,700
+Partical _Fx/Big_Win_00065
+bounds:594,624,613,445
+offsets:134,168,960,700
+Partical _Fx/Big_Win_00066
+bounds:1209,535,636,458
+offsets:122,161,960,700
+Partical _Fx/Big_Win_00067
+bounds:2,159,659,463
+offsets:111,162,960,700
+Partical _Fx/Big_Win_00068
+bounds:663,50,682,483
+offsets:99,148,960,700
+Partical _Fx/Big_Win_00071
+bounds:1347,2,581,531
+offsets:235,108,960,700
+glow_new
+bounds:2,1795,98,98
+offsets:1,1,100,103
+
+77_2.png
+size:1025,731
+filter:Linear,Linear
+pma:true
+Partical _Fx/Big_Win_00069
+bounds:522,24,705,501
+offsets:88,135,960,700
+rotate:90
+Partical _Fx/Big_Win_00070
+bounds:2,2,727,518
+offsets:78,122,960,700
+rotate:90
