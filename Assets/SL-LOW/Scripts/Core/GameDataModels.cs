@@ -83,8 +83,8 @@ public class WheelBonusFeature
 public class WheelSliceConfig
 {
     public string type; // "CREDIT" or "RICH_HITS"
-    public int value;   // Used when type == "CREDIT"
-    public int count;   // Used when type == "RICH_HITS"
+    public double value; // Used when type == "CREDIT" (multiplier on init, bet-scaled cash on result)
+    public int count;    // Used when type == "RICH_HITS"
 }
 
 [Serializable]
@@ -217,6 +217,15 @@ public class ServerRichHitsWin
 public class ServerWheelBonusPayload
 {
     public bool triggered;
+    public int totalChances;
+    public List<WheelSliceConfig> wheelSlices;
+    public List<ServerWheelSpinStep> spins;
+    public double winInCash;
+}
+
+[Serializable]
+public class ServerWheelSpinStep
+{
     public int sliceIndex;
     public WheelSliceConfig slice;
     public double winInCash;
@@ -357,9 +366,18 @@ public class FreeSpinData
 public class WheelBonusResultData
 {
     public bool triggered;
+    public int totalChances;
+    public List<WheelSliceConfig> wheelSlices;
+    public List<WheelSpinStepData> spins;
+    public double winInCash;
+}
+
+[Serializable]
+public class WheelSpinStepData
+{
     public int sliceIndex;
     public string sliceType;     // "CREDIT" or "RICH_HITS"
-    public int creditValue;
+    public double creditValue;
     public int richHitsCount;
     public double winInCash;
 }
@@ -531,8 +549,9 @@ public static class InitDataConverter
         }
 
         ServerPayload payload = serverResponse.payload;
-        double winAmount = payload.grandTotalWin > 0 ? payload.grandTotalWin : payload.winAmount;
-        double newBalance = serverResponse.player?.balance ?? CalculateNewBalance(currentBalance, winAmount);
+        double winAmount = payload.winAmount;
+        double grandTotalWin = payload.grandTotalWin > 0 ? payload.grandTotalWin : winAmount;
+        double newBalance = serverResponse.player?.balance ?? CalculateNewBalance(currentBalance, grandTotalWin);
         List<List<int>> resultMatrix = ConvertMatrix(serverResponse.matrix, gameConfig);
         List<WinLine> winLines = ConvertWinningLines(payload.lineWins, gameConfig);
 
@@ -717,20 +736,36 @@ public static class InitDataConverter
     {
         if (wheelBonus == null || !wheelBonus.triggered) return null;
 
+        var convertedSpins = new List<WheelSpinStepData>();
+        if (wheelBonus.spins != null)
+        {
+            foreach (var step in wheelBonus.spins)
+            {
+                if (step == null) continue;
+                convertedSpins.Add(new WheelSpinStepData
+                {
+                    sliceIndex = step.sliceIndex,
+                    sliceType = step.slice?.type ?? string.Empty,
+                    creditValue = step.slice?.value ?? 0d,
+                    richHitsCount = step.slice?.count ?? 0,
+                    winInCash = step.winInCash
+                });
+            }
+        }
+
         return new WheelBonusResultData
         {
             triggered = true,
-            sliceIndex = wheelBonus.sliceIndex,
-            sliceType = wheelBonus.slice?.type ?? string.Empty,
-            creditValue = wheelBonus.slice?.value ?? 0,
-            richHitsCount = wheelBonus.slice?.count ?? 0,
+            totalChances = wheelBonus.totalChances,
+            wheelSlices = wheelBonus.wheelSlices,
+            spins = convertedSpins,
             winInCash = wheelBonus.winInCash
         };
     }
 
     private static RichHitsResultData ConvertRichHitsWin(ServerRichHitsWin richHitsWin, GameConfig gameConfig)
     {
-        if (richHitsWin == null || richHitsWin.count <= 0) return null;
+        if (richHitsWin == null || richHitsWin.count < 3) return null;
 
         int reelCount = gameConfig?.reelCount ?? 5;
         var flatPositions = new List<int>();

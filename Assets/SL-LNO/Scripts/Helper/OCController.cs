@@ -9,6 +9,7 @@ public class OCController : MonoBehaviour
     [SerializeField] private OrientationChange orientationChange;
     [SerializeField] private CanvasScaler canvasScaler;
     [SerializeField] private Transform slotObject;
+    [SerializeField] private Transform wheelBonusObject;
     [SerializeField] private List<RectTransform> resizedObjects = new List<RectTransform>();
     [SerializeField] private List<RectTransform> squareResizedObjects = new List<RectTransform>();
 
@@ -39,6 +40,12 @@ public class OCController : MonoBehaviour
     [SerializeField] private Vector3 portraitSlotScale = new Vector3(0.73f, 0.73f, 0.73f);
     [SerializeField] private Vector3 landscapeSlotPosition = Vector3.zero;
     [SerializeField] private Vector3 portraitSlotPosition = new Vector3(0f, -150f, 0f);
+
+    [Header("Wheel Bonus Object Settings")]
+    [SerializeField] private Vector3 landscapeWheelBonusScale = Vector3.one;
+    [SerializeField] private Vector3 portraitWheelBonusScale = Vector3.one;
+    [SerializeField] private Vector3 landscapeWheelBonusPosition = Vector3.zero;
+    [SerializeField] private Vector3 portraitWheelBonusPosition = Vector3.zero;
 
     [Header("Info Page & Guide Settings")]
     [SerializeField] private RectTransform infoPageScrollObject;
@@ -102,11 +109,11 @@ public class OCController : MonoBehaviour
         // 2. Toggle Landscape vs Portrait Background Objects
         if (landscapeBackground != null)
         {
-            landscapeBackground.SetActive(!isMobilePortrait);
+            // landscapeBackground.SetActive(!isMobilePortrait);
         }
         if (portraitBackground != null)
         {
-            portraitBackground.SetActive(isMobilePortrait);
+            // portraitBackground.SetActive(isMobilePortrait);
         }
 
         // Toggle Wheel Landscape vs Portrait Background Objects
@@ -168,56 +175,63 @@ public class OCController : MonoBehaviour
             }
         }
 
-        // 5. Update Slot Object Scale and Position
-        if (slotObject != null)
-        {
-            Vector3 targetScale = isMobilePortrait ? portraitSlotScale : landscapeSlotScale;
-            Vector3 targetPosition = isMobilePortrait ? portraitSlotPosition : landscapeSlotPosition;
+        // 5. Update Slot Object & Wheel Bonus Object Scale and Position
+        ApplyTransformSettings(
+            slotObject,
+            isMobilePortrait ? portraitSlotScale : landscapeSlotScale,
+            isMobilePortrait ? portraitSlotPosition : landscapeSlotPosition);
 
-            if (transitionDuration > 0)
-            {
-                Tween scaleTween = slotObject.DOScale(targetScale, transitionDuration).SetEase(Ease.OutCubic);
-                Tween posTween = slotObject.DOLocalMove(targetPosition, transitionDuration).SetEase(Ease.OutCubic);
-                activeTweens.Add(scaleTween);
-                activeTweens.Add(posTween);
-            }
-            else
-            {
-                slotObject.localScale = targetScale;
-                slotObject.localPosition = targetPosition;
-            }
+        ApplyTransformSettings(
+            wheelBonusObject,
+            isMobilePortrait ? portraitWheelBonusScale : landscapeWheelBonusScale,
+            isMobilePortrait ? portraitWheelBonusPosition : landscapeWheelBonusPosition);
+
+        // // 6. Update Info Page Scroll Object Height (1080 for Landscape, 1920 for Mobile Portrait)
+        // if (infoPageScrollObject != null)
+        // {
+        //     float targetHeight = isMobilePortrait ? 1920f : 1080f;
+        //     Vector2 targetScrollSize = new Vector2(infoPageScrollObject.sizeDelta.x, targetHeight);
+        //     if (transitionDuration > 0)
+        //     {
+        //         Tween scrollTween = infoPageScrollObject.DOSizeDelta(targetScrollSize, transitionDuration).SetEase(Ease.OutCubic);
+        //         activeTweens.Add(scrollTween);
+        //     }
+        //     else
+        //     {
+        //         infoPageScrollObject.sizeDelta = targetScrollSize;
+        //     }
+        // }
+
+        // // 7. Update Guide Scroll Object Height (1080 for Landscape, 1920 for Mobile Portrait)
+        // if (guideScrollObject != null)
+        // {
+        //     float targetHeight = isMobilePortrait ? 1920f : 1080f;
+        //     Vector2 targetScrollSize = new Vector2(guideScrollObject.sizeDelta.x, targetHeight);
+        //     if (transitionDuration > 0)
+        //     {
+        //         Tween scrollTween = guideScrollObject.DOSizeDelta(targetScrollSize, transitionDuration).SetEase(Ease.OutCubic);
+        //         activeTweens.Add(scrollTween);
+        //     }
+        //     else
+        //     {
+        //         guideScrollObject.sizeDelta = targetScrollSize;
+        //     }
+        // }
+    }
+
+    private void ApplyTransformSettings(Transform target, Vector3 targetScale, Vector3 targetPosition)
+    {
+        if (target == null) return;
+
+        if (transitionDuration > 0)
+        {
+            activeTweens.Add(target.DOScale(targetScale, transitionDuration).SetEase(Ease.OutCubic));
+            activeTweens.Add(target.DOLocalMove(targetPosition, transitionDuration).SetEase(Ease.OutCubic));
         }
-
-        // 6. Update Info Page Scroll Object Height (1080 for Landscape, 1920 for Mobile Portrait)
-        if (infoPageScrollObject != null)
+        else
         {
-            float targetHeight = isMobilePortrait ? 1920f : 1080f;
-            Vector2 targetScrollSize = new Vector2(infoPageScrollObject.sizeDelta.x, targetHeight);
-            if (transitionDuration > 0)
-            {
-                Tween scrollTween = infoPageScrollObject.DOSizeDelta(targetScrollSize, transitionDuration).SetEase(Ease.OutCubic);
-                activeTweens.Add(scrollTween);
-            }
-            else
-            {
-                infoPageScrollObject.sizeDelta = targetScrollSize;
-            }
-        }
-
-        // 7. Update Guide Scroll Object Height (1080 for Landscape, 1920 for Mobile Portrait)
-        if (guideScrollObject != null)
-        {
-            float targetHeight = isMobilePortrait ? 1920f : 1080f;
-            Vector2 targetScrollSize = new Vector2(guideScrollObject.sizeDelta.x, targetHeight);
-            if (transitionDuration > 0)
-            {
-                Tween scrollTween = guideScrollObject.DOSizeDelta(targetScrollSize, transitionDuration).SetEase(Ease.OutCubic);
-                activeTweens.Add(scrollTween);
-            }
-            else
-            {
-                guideScrollObject.sizeDelta = targetScrollSize;
-            }
+            target.localScale = targetScale;
+            target.localPosition = targetPosition;
         }
     }
 

@@ -41,25 +41,16 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject goodLuckObjectPortrait;
 
     [Header("Bonus Wheel")]
-    [SerializeField] private GameObject wheelScreen;
-    [SerializeField] private Button wheelSpinButton;
-    [SerializeField] private Button wheelSpinButton2;
-    [SerializeField] private Transform wheelTitleTransform;
-    [SerializeField] private List<Transform> wheelTitleObjects = new List<Transform>();
+    [SerializeField] private WheelBonusController wheelBonusController;
     [SerializeField] private CanvasGroup transitionBackFilm;
-    [SerializeField] private StarFountain wheelCoinFountain;
-    [SerializeField] private Transform wheelAnticlockwiseRotatingObject;
-    [SerializeField] private float wheelRotationDuration = 8f;
-    private Tween wheelAnticlockwiseRotationTween;
-    private List<Tween> wheelTitleTweens = new List<Tween>();
-    private Dictionary<Transform, Vector3> wheelTitleInitialScales = new Dictionary<Transform, Vector3>();
-    [Header("Bonus Wheel - Portrait")]
-    [SerializeField] private Button wheelSpinButtonPortrait;
-    [SerializeField] private Button wheelSpinButtonPortrait2;
-    [SerializeField] private Transform wheelTitleTransformPortrait;
+    [SerializeField] private GameObject wheelRewardPopup;
+    [SerializeField] private SpineAnimController wheelRewardSpineAnim;
+    [SerializeField] private TMP_Text wheelRewardAmountText;
+    [SerializeField] private Button wheelRewardCollectButton;
     
     [Header("Universal Win Popup")]
     [SerializeField] private GameObject bigWinObject;
+    [SerializeField] private TMP_Text bigWinAmountText;
     [SerializeField] private GameObject universalWinPopup;
     [SerializeField] private RectTransform universalWinPopupRect;
     [SerializeField] private GameObject uwpCongratulationsTitle;
@@ -197,6 +188,21 @@ public class UIManager : MonoBehaviour
     [SerializeField] private float freeGamesAmountCountDuration = 1.5f;
     [SerializeField] private float freeGamesStartDisplayDuration = 3f;
 
+    [Header("Free Games Fixed Popups (SL-LNO)")]
+    [SerializeField] private GameObject freeGamesBgObject;
+    [SerializeField] private GameObject freeGamesCounterRoot;
+    [SerializeField] private TMP_Text freeGamesCounterText;
+    [SerializeField] private GameObject freeGamesStartPopup;
+    [SerializeField] private CanvasGroup freeGamesStartCanvasGroup;
+    [SerializeField] private SpineAnimController freeGamesStartSpineAnim;
+    [SerializeField] private TMP_Text freeGamesStartCountText;
+    [SerializeField] private Button freeGamesStartPopupButton;
+    [SerializeField] private GameObject freeGamesEndPopup;
+    [SerializeField] private CanvasGroup freeGamesEndCanvasGroup;
+    [SerializeField] private SpineAnimController freeGamesEndSpineAnim;
+    [SerializeField] private TMP_Text freeGamesEndAmountText;
+    [SerializeField] private Button freeGamesEndCollectButton;
+
     [Header("Ping Display")]
     [SerializeField] private TMP_Text pingText;
     [SerializeField] private TMP_Text pingTextPortrait;
@@ -272,8 +278,15 @@ public class UIManager : MonoBehaviour
     internal bool IsSpecialWinActive => isSpecialWinActive;
     public System.Action OnSpecialWinComplete;
     private ImageAnimation activeBigWinAnimation;
+    private SpineAnimController activeBigWinSpine;
+    private Coroutine bigWinSpineCoroutine;
     private System.Action<int> bigWinLoopCompleteHandler;
     private System.Action bigWinCompletionCallback;
+    private Tween bigWinAmountTween;
+    private Sequence bigWinTextScaleSequence;
+    private bool freeGamesStartClicked;
+    private bool freeGamesEndCollectClicked;
+    private Tween freeGamesEndAmountTween;
 
     // Universal Win Popup state
     private System.Action universalWinPopupCallback;
@@ -304,7 +317,8 @@ public class UIManager : MonoBehaviour
 
     private void Start()
     {
-        InitializeFreeGamesFeaturePanel();
+        // [TEMP DISABLED] Free Games UI reference validation
+        // InitializeFreeGamesFeaturePanel();
         SetupButtons();
         SetupAutoPlayPanel();
         SetupSettingsPanel();
@@ -332,7 +346,6 @@ public class UIManager : MonoBehaviour
 
     private void HandleOrientationChangedForWheelButtons(OrientationChange.OrientationMode mode, int width, int height)
     {
-        UpdateNewWheelSpinButtonsVisibility();
         UpdateFreeGamesActionButtonsVisibility();
 
         if (isFreeGamesFeatureActive && freeGamesFeaturePanel != null)
@@ -347,17 +360,6 @@ public class UIManager : MonoBehaviour
                 freeGamesMidPanel != null && freeGamesMidPanel.activeSelf,
                 freeGamesEndPanel != null && freeGamesEndPanel.activeSelf);
         }
-    }
-
-    private void UpdateNewWheelSpinButtonsVisibility()
-    {
-        if (wheelScreen == null || !wheelScreen.activeInHierarchy || wheelSpinTriggered) return;
-
-        var oc = Object.FindFirstObjectByType<OrientationChange>();
-        bool isPortraitMode = (oc != null && oc.CurrentMode == OrientationChange.OrientationMode.MobilePortrait);
-
-        if (wheelSpinButton2) wheelSpinButton2.gameObject.SetActive(!isPortraitMode);
-        if (wheelSpinButtonPortrait2) wheelSpinButtonPortrait2.gameObject.SetActive(isPortraitMode);
     }
 
     private bool IsPortraitMode()
@@ -411,10 +413,6 @@ public class UIManager : MonoBehaviour
         if (universalWinPopup) universalWinPopup.SetActive(false);
 
         SetFreeGamesPanelState(false, false, false, false);
-        StopWheelBonusEffects();
-        if (wheelScreen) wheelScreen.SetActive(false);
-        SetButtonActive(wheelSpinButton, wheelSpinButtonPortrait, false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         if (transitionBackFilm) transitionBackFilm.gameObject.SetActive(false);
         UpdatePingDisplay("-- ms");
     }
@@ -601,13 +599,16 @@ public class UIManager : MonoBehaviour
         // Take button for universal win popup
         if (uwpTakeButton) uwpTakeButton.onClick.AddListener(OnUniversalWinTakeButtonClicked);
         if (uwpTakeButtonPortrait) uwpTakeButtonPortrait.onClick.AddListener(OnUniversalWinTakeButtonClicked);
+        if (wheelRewardPopup) wheelRewardPopup.SetActive(false);
+        if (wheelRewardCollectButton) wheelRewardCollectButton.onClick.AddListener(OnWheelRewardCollectClicked);
 
-        // These existing wheel Start buttons are also the orientation-specific
-        // Start controls for the Free Games feature.
-        if (freeGamesStartButtonLandscape) freeGamesStartButtonLandscape.onClick.AddListener(OnWheelOrFreeGamesStartButtonClicked);
-        if (freeGamesStartButtonPortrait) freeGamesStartButtonPortrait.onClick.AddListener(OnWheelOrFreeGamesStartButtonClicked);
-        if (wheelSpinButton2) wheelSpinButton2.onClick.AddListener(OnWheelSpinClicked);
-        if (wheelSpinButtonPortrait2) wheelSpinButtonPortrait2.onClick.AddListener(OnWheelSpinClicked);
+        if (freeGamesStartButtonLandscape) freeGamesStartButtonLandscape.onClick.AddListener(OnFreeGamesStartButtonClicked);
+        if (freeGamesStartButtonPortrait) freeGamesStartButtonPortrait.onClick.AddListener(OnFreeGamesStartButtonClicked);
+        if (freeGamesStartPopupButton) freeGamesStartPopupButton.onClick.AddListener(OnFreeGamesStartButtonClicked);
+        if (freeGamesStartPopup) freeGamesStartPopup.SetActive(false);
+        if (freeGamesEndPopup) freeGamesEndPopup.SetActive(false);
+        if (freeGamesCounterRoot) freeGamesCounterRoot.SetActive(false);
+        if (freeGamesEndCollectButton) freeGamesEndCollectButton.onClick.AddListener(OnFreeGamesEndCollectClicked);
 
         // Speed buttons setup (Three-layer Toggle)
         if (normalSpeedButton) normalSpeedButton.onClick.AddListener(() => { AudioManager.Instance?.PlayButton(); SetSpeedMode(SpinSpeed.Turbo); });
@@ -720,6 +721,7 @@ public class UIManager : MonoBehaviour
 
     internal void OnSpinStarted()
     {
+        wheelBonusCompletedForSpin = false;
         AudioManager.Instance?.PlaySpinStart();
 
         if (gameManager.isInFreeSpins)
@@ -741,7 +743,7 @@ public class UIManager : MonoBehaviour
 
     internal void OnSpinResultReceived()
     {
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             SetSpinStopButtonStates(isSpinningState: true, isInteractable: true);
         }
@@ -762,7 +764,16 @@ public class UIManager : MonoBehaviour
 
     internal void OnSpinStopping(SpinResult result = null)
     {
-        UpdateBalanceDisplay();
+        bool hasPendingWheelBonus =
+            result?.wheelBonusData != null &&
+            result.wheelBonusData.triggered &&
+            !wheelBonusCompletedForSpin;
+
+        if (!hasPendingWheelBonus)
+        {
+            UpdateBalanceDisplay();
+        }
+
         if (result != null)
         {
             if (gameManager != null && gameManager.isInFreeSpins)
@@ -774,9 +785,17 @@ public class UIManager : MonoBehaviour
                     AnimateWinUpdate(GetRunningFreeGamesWin());
                 }
             }
+            else if (hasPendingWheelBonus)
+            {
+                if (result.winAmount > 0)
+                {
+                    AnimateWinUpdate(result.winAmount);
+                }
+            }
             else
             {
-                AnimateWinUpdate(result.winAmount);
+                double finalWin = result.grandTotalWin > 0 ? result.grandTotalWin : result.winAmount;
+                AnimateWinUpdate(finalWin);
             }
         }
     }
@@ -787,7 +806,7 @@ public class UIManager : MonoBehaviour
         // snap that tween to its final value when this event follows it.
         UpdateBalanceDisplay();
 
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             SetSpinStopButtonStates(isSpinningState: true, isInteractable: true);
         }
@@ -797,13 +816,14 @@ public class UIManager : MonoBehaviour
         }
         else
         {
-            bool hasConfirmedFreeSpinTrigger = result?.freeSpinData != null &&
-                result.freeSpinData.isTriggered;
+            bool hasConfirmedSpecialFeatureTrigger =
+                (result?.freeSpinData != null && result.freeSpinData.isTriggered) ||
+                (result?.wheelBonusData != null && result.wheelBonusData.triggered && !wheelBonusCompletedForSpin);
             SetSpinStopButtonStates(
                 isSpinningState: false,
-                isInteractable: !hasConfirmedFreeSpinTrigger);
+                isInteractable: !hasConfirmedSpecialFeatureTrigger);
 
-            SetBetControlsEnabled(true);
+            SetBetControlsEnabled(!hasConfirmedSpecialFeatureTrigger);
             SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
         }
     }
@@ -819,7 +839,10 @@ public class UIManager : MonoBehaviour
         }
 
         activeBigWinAnimation = bigWinObject.GetComponent<ImageAnimation>();
-        if (activeBigWinAnimation == null || !activeBigWinAnimation.HasAnimationFrames())
+        activeBigWinSpine = bigWinObject.GetComponent<SpineAnimController>();
+        bool hasImageAnim = activeBigWinAnimation != null && activeBigWinAnimation.HasAnimationFrames();
+
+        if (!hasImageAnim && activeBigWinSpine == null)
         {
             onComplete?.Invoke();
             return;
@@ -827,24 +850,102 @@ public class UIManager : MonoBehaviour
 
         isSpecialWinActive = true;
         bigWinCompletionCallback = onComplete;
-        bigWinLoopCompleteHandler = completedLoops =>
+
+        if (hasImageAnim)
         {
-            if (completedLoops >= 2)
+            bigWinLoopCompleteHandler = completedLoops =>
             {
-                ClearMidSpinBigWinState(true);
-            }
-        };
-        activeBigWinAnimation.onLoopComplete += bigWinLoopCompleteHandler;
+                if (completedLoops >= 2)
+                {
+                    ClearMidSpinBigWinState(true);
+                }
+            };
+            activeBigWinAnimation.onLoopComplete += bigWinLoopCompleteHandler;
+        }
 
         // Toggling restarts the sprite animation from frame zero. The game flow
         // remains paused until ImageAnimation reports that two loops completed.
         AudioManager.Instance?.PlayBigWin();
         bigWinObject.SetActive(false);
         bigWinObject.SetActive(true);
+
+        if (!hasImageAnim && activeBigWinSpine != null)
+        {
+            activeBigWinSpine.Stop();
+            activeBigWinSpine.Play(false);
+            float waitDuration = Mathf.Max(2.5f, activeBigWinSpine.GetAnimationDuration());
+            bigWinSpineCoroutine = StartCoroutine(CompleteSpineBigWinAfterDelay(waitDuration));
+        }
+
+        if (bigWinAmountText != null && result != null)
+        {
+            double targetWin = result.grandTotalWin > 0 ? result.grandTotalWin : result.winAmount;
+            bigWinAmountTween?.Kill();
+            bigWinTextScaleSequence?.Kill();
+
+            RectTransform textRect = bigWinAmountText.rectTransform;
+            textRect.DOKill();
+            textRect.localScale = Vector3.zero;
+            SetFormattedAmountText(bigWinAmountText, 0);
+
+            float totalDuration = (!hasImageAnim && activeBigWinSpine != null)
+                ? Mathf.Max(2.5f, activeBigWinSpine.GetAnimationDuration())
+                : 3.0f;
+
+            // Sync with Spine "panel" bone: hidden 0..0.6s, pop 0.6..1.0s, shrink out at end
+            float holdDuration = Mathf.Max(0.5f, totalDuration - 1.4f);
+            bigWinTextScaleSequence = DOTween.Sequence();
+            bigWinTextScaleSequence.AppendInterval(0.6f);
+            bigWinTextScaleSequence.Append(textRect.DOScale(1.1f, 0.13f).SetEase(Ease.OutQuad));
+            bigWinTextScaleSequence.Append(textRect.DOScale(1.0f, 0.27f).SetEase(Ease.InOutSine));
+            bigWinTextScaleSequence.AppendInterval(holdDuration);
+            bigWinTextScaleSequence.Append(textRect.DOScale(Vector3.zero, 0.2f).SetEase(Ease.InBack));
+
+            if (targetWin > 0)
+            {
+                bigWinAmountTween = DOVirtual.Float(0f, (float)targetWin, 1.4f, val =>
+                {
+                    if (bigWinAmountText != null)
+                        SetFormattedAmountText(bigWinAmountText, val);
+                }).SetDelay(0.6f).SetEase(Ease.OutCubic).OnComplete(() =>
+                {
+                    if (bigWinAmountText != null)
+                        SetFormattedAmountText(bigWinAmountText, targetWin);
+                    bigWinAmountTween = null;
+                });
+            }
+        }
+    }
+
+    private IEnumerator CompleteSpineBigWinAfterDelay(float duration)
+    {
+        yield return new WaitForSeconds(duration);
+        bigWinSpineCoroutine = null;
+        ClearMidSpinBigWinState(true);
     }
 
     private void ClearMidSpinBigWinState(bool invokeCompletion)
     {
+        if (bigWinSpineCoroutine != null)
+        {
+            StopCoroutine(bigWinSpineCoroutine);
+            bigWinSpineCoroutine = null;
+        }
+        if (activeBigWinSpine != null)
+        {
+            activeBigWinSpine.Stop();
+            activeBigWinSpine = null;
+        }
+        if (bigWinAmountTween != null)
+        {
+            bigWinAmountTween.Kill();
+            bigWinAmountTween = null;
+        }
+        if (bigWinTextScaleSequence != null)
+        {
+            bigWinTextScaleSequence.Kill();
+            bigWinTextScaleSequence = null;
+        }
         if (activeBigWinAnimation != null && bigWinLoopCompleteHandler != null)
         {
             activeBigWinAnimation.onLoopComplete -= bigWinLoopCompleteHandler;
@@ -877,7 +978,7 @@ public class UIManager : MonoBehaviour
     {
         if (isSpecialWinActive) return;
 
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             SetSpinStopButtonStates(isSpinningState: true, isInteractable: true);
         }
@@ -899,7 +1000,13 @@ public class UIManager : MonoBehaviour
 
     public void OnSpinButtonPressed()
     {
-        if (gameManager.isAutoPlaying)
+        if (isWheelBonusActive)
+        {
+            OnWheelSpinClicked();
+            return;
+        }
+
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             AudioManager.Instance?.PlayAutoplayStop();
             gameManager.StopAutoPlay();
@@ -914,7 +1021,7 @@ public class UIManager : MonoBehaviour
 
     private void OnStopButtonPressed()
     {
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             AudioManager.Instance?.PlayAutoplayStop();
             gameManager.StopAutoPlay();
@@ -941,7 +1048,7 @@ public class UIManager : MonoBehaviour
             return;
         }
 
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             SetButtonActive(spinButton, spinButtonPortrait, false);
             SetButtonActive(stopButton, stopButtonPortrait, false);
@@ -960,8 +1067,8 @@ public class UIManager : MonoBehaviour
     internal void SetSpinStopButtonStates(bool isSpinningState, bool isInteractable)
     {
         // Free games are automatic. Keep the familiar Spin button visible as a
-        // status indicator, but never allow the player to start/stop a free spin.
-        if (gameManager != null && gameManager.isInFreeSpins)
+        // status indicator, unless the Wheel Bonus is waiting for a spin click.
+        if (gameManager != null && gameManager.isInFreeSpins && !isWheelBonusActive)
         {
             SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
             SetButtonActive(stopButton, stopButtonPortrait, false);
@@ -970,7 +1077,7 @@ public class UIManager : MonoBehaviour
             return;
         }
 
-        if (gameManager.isAutoPlaying)
+        if (gameManager != null && gameManager.isAutoPlaying && !isWheelBonusActive)
         {
             SetButtonActive(spinButton, spinButtonPortrait, false);
             SetButtonActive(stopButton, stopButtonPortrait, false);
@@ -1011,6 +1118,11 @@ public class UIManager : MonoBehaviour
 
         UpdateBetButtonStates();
         UpdateGameRulesDynamicTexts();
+
+        if (wheelBonusController != null && gameManager.gameConfig.wheelBonusFeature?.wheelSlices != null)
+        {
+            wheelBonusController.PopulateBoard(gameManager.gameConfig.wheelBonusFeature.wheelSlices, totalPay);
+        }
     }
 
     private void UpdateBetButtonStates()
@@ -1415,10 +1527,16 @@ public class UIManager : MonoBehaviour
     {
         if (freeGamesFeaturePanel == null)
         {
-            ShowUniversalWinPopup(WinPopupType.FreeSpinTrigger, 0, spinsAwarded, () =>
-            {
-                StartFreeSpinsSequence(spinsAwarded);
-            });
+            freeGamesTriggerWin = System.Math.Max(0, triggeringGameWin);
+            freeGamesFeatureWin = 0;
+            freeGamesHeldBalance = gameManager != null && gameManager.playerData != null
+                ? gameManager.playerData.balance
+                : 0;
+            isFreeGamesFeatureActive = true;
+            isFreeGamesEndScreenActive = false;
+            isSpecialWinActive = true;
+            SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+            StartCoroutine(FreeGamesStartTransitionSequence(spinsAwarded, isRetrigger: false));
             return;
         }
 
@@ -1449,7 +1567,6 @@ public class UIManager : MonoBehaviour
         // During the three-second announcement, keep the familiar Spin visible
         // as a disabled status button. It is replaced by Start when Mid appears.
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         UpdateFreeGamesActionButtonsVisibility();
 
         UpdateFreeGamesRemainingSprite(spinsAwarded);
@@ -1461,10 +1578,9 @@ public class UIManager : MonoBehaviour
     {
         if (freeGamesFeaturePanel == null)
         {
-            ShowUniversalWinPopup(WinPopupType.FreeSpinTrigger, 0, spinsAwarded, () =>
-            {
-                gameManager.ContinueFreeSpinsAfterRetrigger();
-            });
+            isSpecialWinActive = true;
+            SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+            StartCoroutine(FreeGamesStartTransitionSequence(spinsAwarded, isRetrigger: true));
             return;
         }
 
@@ -1481,7 +1597,6 @@ public class UIManager : MonoBehaviour
 
         // Retriggers use the same disabled Spin during their announcement.
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         UpdateFreeGamesActionButtonsVisibility();
 
         // Do not reveal the server's increased remaining count yet. It is
@@ -1523,6 +1638,18 @@ public class UIManager : MonoBehaviour
 
     private void OnFreeGamesStartButtonClicked()
     {
+        if (freeGamesFeaturePanel == null)
+        {
+            if (!isFreeGamesFeatureActive || isFreeGamesEndScreenActive || !isFreeGamesAwaitingStartButton) return;
+            AudioManager.Instance?.PlayButton();
+            pendingFreeSpins = 0;
+            isFreeGamesAwaitingStartButton = false;
+            freeGamesStartClicked = true;
+            SetButtonActive(freeGamesStartButtonLandscape, freeGamesStartButtonPortrait, false);
+            if (freeGamesStartPopupButton != null) freeGamesStartPopupButton.interactable = false;
+            return;
+        }
+
         if (!isFreeGamesFeatureActive ||
             isFreeGamesEndScreenActive ||
             !isFreeGamesAwaitingStartButton ||
@@ -1535,7 +1662,6 @@ public class UIManager : MonoBehaviour
         isFreeGamesRetriggerStart = false;
         isFreeGamesAwaitingStartButton = false;
         SetButtonActive(freeGamesStartButtonLandscape, freeGamesStartButtonPortrait, false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
 
         if (resumeAfterRetrigger)
         {
@@ -1577,6 +1703,99 @@ public class UIManager : MonoBehaviour
         gameManager.ContinueFreeSpinsAfterRetrigger();
     }
 
+    private IEnumerator FreeGamesStartTransitionSequence(int spinsAwarded, bool isRetrigger)
+    {
+        pendingFreeSpins = spinsAwarded;
+        isFreeGamesAwaitingStartButton = true;
+        freeGamesStartClicked = false;
+
+        SetButtonActive(spinButton, spinButtonPortrait, false);
+        SetButtonActive(stopButton, stopButtonPortrait, false);
+        SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
+        UpdateFreeGamesActionButtonsVisibility();
+        if (freeGamesStartPopupButton != null) freeGamesStartPopupButton.interactable = true;
+
+        if (freeGamesStartPopup != null)
+        {
+            if (freeGamesStartCountText != null)
+            {
+                freeGamesStartCountText.text = freeGamesStartCountText.spriteAsset != null
+                    ? FormatSpriteInteger(spinsAwarded)
+                    : spinsAwarded.ToString(System.Globalization.CultureInfo.InvariantCulture);
+            }
+
+            if (freeGamesStartCanvasGroup != null)
+            {
+                freeGamesStartCanvasGroup.alpha = 0f;
+                freeGamesStartPopup.SetActive(true);
+                yield return freeGamesStartCanvasGroup.DOFade(1f, 0.35f).WaitForCompletion();
+            }
+            else
+            {
+                freeGamesStartPopup.SetActive(true);
+            }
+
+            if (freeGamesStartSpineAnim != null)
+            {
+                freeGamesStartSpineAnim.Stop();
+                freeGamesStartSpineAnim.Play(false);
+            }
+        }
+
+        yield return new WaitUntil(() => freeGamesStartClicked);
+
+        if (freeGamesStartPopup != null)
+        {
+            if (freeGamesStartCanvasGroup != null)
+            {
+                yield return freeGamesStartCanvasGroup.DOFade(0f, 0.3f).WaitForCompletion();
+            }
+            if (freeGamesStartSpineAnim != null)
+            {
+                freeGamesStartSpineAnim.Stop();
+            }
+            freeGamesStartPopup.SetActive(false);
+        }
+
+        if (!isRetrigger)
+        {
+            if (transitionBackFilm != null)
+            {
+                transitionBackFilm.gameObject.SetActive(true);
+                transitionBackFilm.alpha = 0f;
+                yield return transitionBackFilm.DOFade(1f, 0.4f).WaitForCompletion();
+                yield return new WaitForSeconds(0.15f);
+            }
+
+            if (freeGamesCounterRoot != null) freeGamesCounterRoot.SetActive(true);
+            totalFreeSpinsAwarded = spinsAwarded;
+            UpdateFreeSpinCount(0, spinsAwarded);
+            UpdateWinDisplay(freeGamesTriggerWin, GetWinDecimalPlaces(freeGamesTriggerWin));
+
+            if (transitionBackFilm != null)
+            {
+                yield return transitionBackFilm.DOFade(0f, 0.4f).WaitForCompletion();
+                transitionBackFilm.gameObject.SetActive(false);
+            }
+
+            isSpecialWinActive = false;
+            SetSpinStopButtonStates(isSpinningState: true, isInteractable: false);
+            gameManager.StartFirstFreeSpin();
+        }
+        else
+        {
+            UpdateFreeSpinCount(gameManager.freeSpinsUsed, totalFreeSpinsAwarded);
+            isSpecialWinActive = false;
+            SetSpinStopButtonStates(isSpinningState: true, isInteractable: false);
+            gameManager.ContinueFreeSpinsAfterRetrigger();
+        }
+    }
+
+    private void OnFreeGamesEndCollectClicked()
+    {
+        freeGamesEndCollectClicked = true;
+    }
+
     internal void OnFreeSpinsEnded(double serverTotalRoundWin, int serverTotalSpinsUsed)
     {
         initialFreeSpins = 0;
@@ -1584,14 +1803,122 @@ public class UIManager : MonoBehaviour
 
         if (freeGamesFeaturePanel == null)
         {
-            ShowUniversalWinPopup(WinPopupType.FreeSpinComplete, serverTotalRoundWin, 0, () =>
-            {
-                StartCoroutine(EndFreeSpinsTransitionSequence());
-            });
+            StartCoroutine(FreeGamesEndFixedPopupSequence(serverTotalRoundWin));
             return;
         }
 
         ShowFreeGamesEndScreen(serverTotalRoundWin);
+    }
+
+    private IEnumerator FreeGamesEndFixedPopupSequence(double serverTotalRoundWin)
+    {
+        if (transitionBackFilm != null)
+        {
+            transitionBackFilm.gameObject.SetActive(true);
+            transitionBackFilm.alpha = 0f;
+            yield return transitionBackFilm.DOFade(1f, 0.4f).WaitForCompletion();
+            yield return new WaitForSeconds(0.15f);
+        }
+
+        if (freeGamesBgObject != null)
+        {
+            freeGamesBgObject.GetComponent<SpineAnimController>()?.Stop();
+            freeGamesBgObject.SetActive(false);
+        }
+        if (freeGamesCounterRoot != null) freeGamesCounterRoot.SetActive(false);
+        AudioManager.Instance?.PlayMainBg();
+
+        if (transitionBackFilm != null)
+        {
+            yield return transitionBackFilm.DOFade(0f, 0.4f).WaitForCompletion();
+            transitionBackFilm.gameObject.SetActive(false);
+        }
+
+        double totalWin = System.Math.Max(0, serverTotalRoundWin);
+
+        if (freeGamesEndPopup != null)
+        {
+            isFreeGamesEndScreenActive = true;
+            isSpecialWinActive = true;
+            freeGamesEndCollectClicked = false;
+
+            AudioManager.Instance?.PlayFreeGameRewardsFinal();
+
+            SetButtonActive(spinButton, spinButtonPortrait, false);
+            SetButtonActive(stopButton, stopButtonPortrait, false);
+            SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
+            SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, true);
+            SetButtonInteractable(uwpTakeButton, uwpTakeButtonPortrait, true);
+            if (freeGamesEndCollectButton != null) freeGamesEndCollectButton.interactable = true;
+
+            if (freeGamesEndAmountText != null)
+            {
+                SetFormattedAmountText(freeGamesEndAmountText, 0);
+            }
+
+            if (freeGamesEndCanvasGroup != null)
+            {
+                freeGamesEndCanvasGroup.alpha = 0f;
+                freeGamesEndPopup.SetActive(true);
+                yield return freeGamesEndCanvasGroup.DOFade(1f, 0.35f).WaitForCompletion();
+            }
+            else
+            {
+                freeGamesEndPopup.SetActive(true);
+            }
+
+            if (freeGamesEndSpineAnim != null)
+            {
+                freeGamesEndSpineAnim.Stop();
+                freeGamesEndSpineAnim.Play(false);
+            }
+
+            if (freeGamesEndAmountText != null && totalWin > 0)
+            {
+                freeGamesEndAmountTween?.Kill();
+                float countDur = Mathf.Max(0.25f, freeGamesAmountCountDuration);
+                freeGamesEndAmountTween = DOVirtual.Float(0f, (float)totalWin, countDur, val =>
+                {
+                    if (freeGamesEndAmountText != null)
+                        SetFormattedAmountText(freeGamesEndAmountText, val);
+                }).SetEase(Ease.OutCubic).OnComplete(() =>
+                {
+                    if (freeGamesEndAmountText != null)
+                        SetFormattedAmountText(freeGamesEndAmountText, totalWin);
+                    freeGamesEndAmountTween = null;
+                });
+            }
+
+            yield return new WaitUntil(() => freeGamesEndCollectClicked);
+
+            AudioManager.Instance?.PlayTakeButton();
+            freeGamesEndAmountTween?.Kill();
+            freeGamesEndAmountTween = null;
+            if (freeGamesEndAmountText != null) SetFormattedAmountText(freeGamesEndAmountText, totalWin);
+
+            SetButtonInteractable(uwpTakeButton, uwpTakeButtonPortrait, false);
+            SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, false);
+            if (freeGamesEndCollectButton != null) freeGamesEndCollectButton.interactable = false;
+
+            if (freeGamesEndCanvasGroup != null)
+            {
+                yield return freeGamesEndCanvasGroup.DOFade(0f, 0.3f).WaitForCompletion();
+            }
+            if (freeGamesEndSpineAnim != null) freeGamesEndSpineAnim.Stop();
+            freeGamesEndPopup.SetActive(false);
+        }
+
+        isFreeGamesEndScreenActive = false;
+        isFreeGamesFeatureActive = false;
+        isSpecialWinActive = false;
+        freeGamesTriggerWin = 0;
+
+        if (gameManager != null && gameManager.playerData != null)
+        {
+            AnimateBalanceUpdate(gameManager.playerData.balance, freeGamesHeldBalance);
+        }
+
+        FinishFreeSpinsImmediately();
     }
 
     private void ShowFreeGamesEndScreen(double freeSpinWin)
@@ -1614,7 +1941,6 @@ public class UIManager : MonoBehaviour
         SetButtonActive(spinButton, spinButtonPortrait, false);
         SetButtonActive(stopButton, stopButtonPortrait, false);
         SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
 
         // Take is visible immediately so the state is obvious, but it cannot be
         // pressed until every sprite amount has reached its final value.
@@ -1780,10 +2106,25 @@ public class UIManager : MonoBehaviour
 
     private void UpdateFreeGamesRemainingSprite(int remaining)
     {
+        int clamped = Mathf.Max(0, remaining);
         if (freeGamesRemainingSpriteText)
         {
-            freeGamesRemainingSpriteText.text = FormatSpriteInteger(Mathf.Max(0, remaining));
+            freeGamesRemainingSpriteText.text = FormatSpriteInteger(clamped);
         }
+        if (freeGamesCounterText)
+        {
+            freeGamesCounterText.text = freeGamesCounterText.spriteAsset != null
+                ? FormatSpriteInteger(clamped)
+                : clamped.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        }
+    }
+
+    private void SetFormattedAmountText(TMP_Text targetText, double amount)
+    {
+        if (targetText == null) return;
+        targetText.text = targetText.spriteAsset != null
+            ? FormatSpriteAmount(amount)
+            : FormatAmount(amount);
     }
 
     private string FormatSpriteInteger(int value)
@@ -2154,81 +2495,117 @@ public class UIManager : MonoBehaviour
             return;
         }
 
+        wheelBonusCompletedForSpin = false;
         StartCoroutine(WheelBonusSequence(resultData, onComplete));
     }
 
+    private bool isWheelBonusActive = false;
     private bool wheelSpinTriggered = false;
-
-    private void OnWheelOrFreeGamesStartButtonClicked()
-    {
-        if (isFreeGamesFeatureActive && !isFreeGamesEndScreenActive && pendingFreeSpins > 0)
-        {
-            OnFreeGamesStartButtonClicked();
-            return;
-        }
-
-        OnWheelSpinClicked();
-    }
+    private bool wheelBonusCompletedForSpin = false;
+    private System.Action wheelRewardCollectCallback;
+    private Coroutine wheelRewardAnimCoroutine;
+    private Tween wheelRewardTextFloatTween;
+    private Tween wheelRewardAmountTween;
+    private double wheelRewardTargetAmount;
+    private Vector2 wheelRewardTextBasePos;
+    private bool wheelRewardTextBasePosCached;
+    private readonly WaitForSeconds wheelSlicePostDelay = new WaitForSeconds(0.35f);
+    private readonly WaitForSeconds wheelExitFilmDelay = new WaitForSeconds(0.25f);
 
     private void OnWheelSpinClicked()
     {
-        if (wheelSpinTriggered) return;
+        if (!isWheelBonusActive || wheelSpinTriggered) return;
         wheelSpinTriggered = true;
-        SetButtonInteractable(wheelSpinButton, wheelSpinButtonPortrait, false);
-        SetButtonInteractable(wheelSpinButton2, wheelSpinButtonPortrait2, false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
+        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
     }
 
     private IEnumerator WheelBonusSequence(WheelBonusResultData resultData, System.Action onComplete)
     {
-        if (wheelScreen == null)
+        isWheelBonusActive = true;
+        wheelSpinTriggered = false;
+
+        if (wheelBonusController == null)
         {
+            isWheelBonusActive = false;
             bool fallbackTakePressed = false;
-            ShowUniversalWinPopup(WinPopupType.WheelBonus, resultData.winInCash, 0, () =>
+            ShowWheelRewardPopup(resultData.winInCash, () =>
             {
                 fallbackTakePressed = true;
             });
             yield return new WaitUntil(() => fallbackTakePressed);
+            wheelBonusCompletedForSpin = true;
             onComplete?.Invoke();
             yield break;
         }
 
-        // 1. Fade in back film
+        wheelBonusController.ResetForNewBonus(resultData);
+
+        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+        SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
+
+        AudioManager.Instance?.PlayWheelBonusBg();
+
+        yield return StartCoroutine(wheelBonusController.PlayEntryTransition());
+
+        if (resultData.spins != null)
+        {
+            for (int i = 0; i < resultData.spins.Count; i++)
+            {
+                WheelSpinStepData step = resultData.spins[i];
+                if (step == null) continue;
+
+                wheelSpinTriggered = false;
+                SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
+
+                yield return new WaitUntil(() => wheelSpinTriggered);
+
+                yield return StartCoroutine(wheelBonusController.SpinToSlice(step.sliceIndex));
+                wheelBonusController.ApplySliceCollection(step);
+                yield return wheelSlicePostDelay;
+            }
+
+            if (resultData.spins.Count > 0)
+            {
+                int terminatingSliceIndex = wheelBonusController.GetRandomCollectedSliceIndex();
+                wheelSpinTriggered = false;
+                SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
+
+                yield return new WaitUntil(() => wheelSpinTriggered);
+
+                yield return StartCoroutine(wheelBonusController.SpinToSlice(terminatingSliceIndex));
+                yield return wheelSlicePostDelay;
+            }
+        }
+
+        isWheelBonusActive = false;
+
         if (transitionBackFilm != null)
         {
             transitionBackFilm.gameObject.SetActive(true);
             transitionBackFilm.alpha = 0f;
             yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
-            yield return new WaitForSeconds(0.5f);
+            yield return wheelExitFilmDelay;
         }
 
-        // 2. Open spin wheel screen
-        wheelSpinTriggered = false;
-        wheelScreen.SetActive(true);
-        StartWheelBonusEffects();
+        wheelBonusController.RestoreMainSlotAndHideWheel();
 
-        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
-        SetButtonActive(spinButton, spinButtonPortrait, false);
-        SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
-        SetButtonActive(wheelSpinButton, wheelSpinButtonPortrait, true);
-        SetButtonInteractable(wheelSpinButton, wheelSpinButtonPortrait, true);
-        UpdateNewWheelSpinButtonsVisibility();
-        SetButtonInteractable(wheelSpinButton2, wheelSpinButtonPortrait2, true);
+        if (gameManager != null && gameManager.isInFreeSpins)
+        {
+            AudioManager.Instance?.PlayFreeSpinBg();
+        }
+        else
+        {
+            AudioManager.Instance?.PlayMainBg();
+        }
 
-        // 3. Fade out back film
         if (transitionBackFilm != null)
         {
             yield return transitionBackFilm.DOFade(0f, 0.5f).WaitForCompletion();
             transitionBackFilm.gameObject.SetActive(false);
         }
 
-        // 4. Wait for user to click wheel spin
-        yield return new WaitUntil(() => wheelSpinTriggered);
-        yield return new WaitForSeconds(0.5f);
-
-        // 5. Show Wheel Bonus reward popup (sl-lno backend already includes winInCash in balance & totalWinCash)
         bool takePressed = false;
-        ShowUniversalWinPopup(WinPopupType.WheelBonus, resultData.winInCash, 0, () =>
+        ShowWheelRewardPopup(resultData.winInCash, () =>
         {
             takePressed = true;
         });
@@ -2238,30 +2615,13 @@ public class UIManager : MonoBehaviour
         {
             double targetWin = gameManager.isInFreeSpins
                 ? GetRunningFreeGamesWin()
-                : gameManager.lastResult.winAmount;
+                : (gameManager.lastResult.grandTotalWin > 0
+                    ? gameManager.lastResult.grandTotalWin
+                    : gameManager.lastResult.winAmount);
             AnimateWinUpdate(targetWin);
             UpdateBalanceDisplay();
         }
 
-        if (transitionBackFilm != null)
-        {
-            transitionBackFilm.gameObject.SetActive(true);
-            transitionBackFilm.alpha = 0f;
-            yield return transitionBackFilm.DOFade(1f, 0.5f).WaitForCompletion();
-            yield return new WaitForSeconds(0.5f);
-        }
-
-        StopWheelBonusEffects();
-        wheelScreen.SetActive(false);
-
-        if (transitionBackFilm != null)
-        {
-            yield return transitionBackFilm.DOFade(0f, 0.5f).WaitForCompletion();
-            transitionBackFilm.gameObject.SetActive(false);
-        }
-
-        SetButtonActive(wheelSpinButton, wheelSpinButtonPortrait, false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         if (gameManager == null || !gameManager.isInFreeSpins)
         {
             if (gameManager != null && gameManager.isAutoPlaying)
@@ -2270,7 +2630,7 @@ public class UIManager : MonoBehaviour
             }
             else
             {
-                SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
+                EnableControlsAfterWinAnimation();
             }
         }
         else
@@ -2278,7 +2638,154 @@ public class UIManager : MonoBehaviour
             SetSpinStopButtonStates(isSpinningState: true, isInteractable: false);
         }
 
+        wheelBonusCompletedForSpin = true;
         onComplete?.Invoke();
+    }
+
+    private void ShowWheelRewardPopup(double winAmount, System.Action onCollect)
+    {
+        if (wheelRewardPopup != null)
+        {
+            isSpecialWinActive = true;
+            wheelRewardCollectCallback = onCollect;
+
+            wheelRewardTargetAmount = System.Math.Max(0, winAmount);
+
+            if (wheelRewardAmountText != null)
+            {
+                wheelRewardAmountTween?.Kill();
+                SetFormattedAmountText(wheelRewardAmountText, 0);
+                if (wheelRewardTargetAmount > 0)
+                {
+                    wheelRewardAmountTween = DOVirtual.Float(0f, (float)wheelRewardTargetAmount, 1.0f, val =>
+                    {
+                        if (wheelRewardAmountText != null)
+                            SetFormattedAmountText(wheelRewardAmountText, val);
+                    }).SetEase(Ease.OutCubic).OnComplete(() =>
+                    {
+                        if (wheelRewardAmountText != null)
+                            SetFormattedAmountText(wheelRewardAmountText, wheelRewardTargetAmount);
+                        wheelRewardAmountTween = null;
+                    });
+                }
+
+                RectTransform textRect = wheelRewardAmountText.rectTransform;
+                if (!wheelRewardTextBasePosCached)
+                {
+                    wheelRewardTextBasePos = textRect.anchoredPosition;
+                    wheelRewardTextBasePosCached = true;
+                }
+                wheelRewardTextFloatTween?.Kill();
+                textRect.anchoredPosition = wheelRewardTextBasePos;
+                wheelRewardTextFloatTween = textRect
+                    .DOAnchorPosY(wheelRewardTextBasePos.y + 8f, 1.1f)
+                    .SetEase(Ease.InOutSine)
+                    .SetLoops(-1, LoopType.Yoyo);
+            }
+
+            // Show bottom-bar Take button instead of Spin/Stop while waiting for Collect/Take.
+            SetButtonActive(spinButton, spinButtonPortrait, false);
+            SetButtonActive(stopButton, stopButtonPortrait, false);
+            SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
+            SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, true);
+            SetButtonInteractable(uwpTakeButton, uwpTakeButtonPortrait, true);
+
+            if (wheelRewardCollectButton != null)
+            {
+                wheelRewardCollectButton.interactable = true;
+            }
+
+            wheelRewardPopup.SetActive(true);
+            AudioManager.Instance?.PlayWheelSliceLand();
+            if (wheelRewardAnimCoroutine != null)
+            {
+                StopCoroutine(wheelRewardAnimCoroutine);
+                wheelRewardAnimCoroutine = null;
+            }
+            if (wheelRewardSpineAnim != null)
+            {
+                wheelRewardSpineAnim.Stop();
+                wheelRewardSpineAnim.Play(false);
+                wheelRewardAnimCoroutine = StartCoroutine(HoldWheelRewardPopupOpen());
+            }
+            return;
+        }
+
+        if (universalWinPopup != null)
+        {
+            ShowUniversalWinPopup(WinPopupType.WheelBonus, winAmount, 0, onCollect);
+            return;
+        }
+
+        onCollect?.Invoke();
+    }
+
+    private IEnumerator HoldWheelRewardPopupOpen()
+    {
+        // The Spine "popup" clip scales out between 5.6667s and 6.0s.
+        // Loop the idle breathing segment (3.0s -> 5.6667s) so it stays open
+        // until the player explicitly presses Collect or Take.
+        const float loopStartTime = 3.0f;
+        const float loopEndTime = 5.65f;
+
+        while (wheelRewardPopup != null && wheelRewardPopup.activeSelf)
+        {
+            var sg = wheelRewardSpineAnim != null ? wheelRewardSpineAnim.SkeletonGraphic : null;
+            var entry = sg != null && sg.AnimationState != null ? sg.AnimationState.GetCurrent(0) : null;
+            if (entry != null && entry.TrackTime >= loopEndTime)
+            {
+                entry.TrackTime = loopStartTime;
+            }
+            yield return null;
+        }
+
+        wheelRewardAnimCoroutine = null;
+    }
+
+    private void OnWheelRewardCollectClicked()
+    {
+        if (wheelRewardPopup == null || !wheelRewardPopup.activeSelf) return;
+
+        AudioManager.Instance?.PlayTakeButton();
+
+        if (wheelRewardAnimCoroutine != null)
+        {
+            StopCoroutine(wheelRewardAnimCoroutine);
+            wheelRewardAnimCoroutine = null;
+        }
+
+        wheelRewardTextFloatTween?.Kill();
+        wheelRewardTextFloatTween = null;
+        wheelRewardAmountTween?.Kill();
+        wheelRewardAmountTween = null;
+        if (wheelRewardAmountText != null)
+        {
+            SetFormattedAmountText(wheelRewardAmountText, wheelRewardTargetAmount);
+            if (wheelRewardTextBasePosCached)
+            {
+                wheelRewardAmountText.rectTransform.anchoredPosition = wheelRewardTextBasePos;
+            }
+        }
+
+        if (wheelRewardCollectButton != null)
+        {
+            wheelRewardCollectButton.interactable = false;
+        }
+
+        SetButtonInteractable(uwpTakeButton, uwpTakeButtonPortrait, false);
+        SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, false);
+
+        if (wheelRewardSpineAnim != null)
+        {
+            wheelRewardSpineAnim.Stop();
+        }
+
+        wheelRewardPopup.SetActive(false);
+
+        isSpecialWinActive = false;
+        System.Action callback = wheelRewardCollectCallback;
+        wheelRewardCollectCallback = null;
+        callback?.Invoke();
     }
 
     #endregion
@@ -2443,7 +2950,18 @@ public class UIManager : MonoBehaviour
     {
         if (isFreeGamesEndScreenActive)
         {
+            if (freeGamesFeaturePanel == null)
+            {
+                freeGamesEndCollectClicked = true;
+                return;
+            }
             OnFreeGamesTakeButtonClicked();
+            return;
+        }
+
+        if (wheelRewardPopup != null && wheelRewardPopup.activeSelf)
+        {
+            OnWheelRewardCollectClicked();
             return;
         }
 
@@ -2504,105 +3022,4 @@ public class UIManager : MonoBehaviour
 
     #endregion
 
-    #region Bonus Wheel Effects
-
-    internal void StartWheelBonusEffects()
-    {
-        var oc = Object.FindFirstObjectByType<OrientationChange>();
-        
-        if (wheelCoinFountain != null)
-        {
-            wheelCoinFountain.PlayStarBurst();
-        }
-
-        if (wheelAnticlockwiseRotatingObject != null)
-        {
-            if (wheelAnticlockwiseRotationTween != null)
-            {
-                wheelAnticlockwiseRotationTween.Kill();
-                wheelAnticlockwiseRotationTween = null;
-            }
-
-            // Continuous anticlockwise rotation (positive Z rotation 0 to 360 degrees)
-            wheelAnticlockwiseRotationTween = wheelAnticlockwiseRotatingObject
-                .DORotate(new Vector3(0f, 0f, 360f), wheelRotationDuration, RotateMode.FastBeyond360)
-                .SetEase(Ease.Linear)
-                .SetLoops(-1, LoopType.Incremental);
-        }
-
-        // Title object popping loop animation (1 -> 1.2 -> 1 scale in loop)
-        List<Transform> titlesToAnimate = new List<Transform>();
-        if (wheelTitleTransform != null) titlesToAnimate.Add(wheelTitleTransform);
-        if (wheelTitleTransformPortrait != null) titlesToAnimate.Add(wheelTitleTransformPortrait);
-        if (wheelTitleObjects != null)
-        {
-            foreach (var t in wheelTitleObjects)
-            {
-                if (t != null && !titlesToAnimate.Contains(t)) titlesToAnimate.Add(t);
-            }
-        }
-
-        if (wheelTitleTweens == null) wheelTitleTweens = new List<Tween>();
-        else wheelTitleTweens.Clear();
-
-        if (wheelTitleInitialScales == null) wheelTitleInitialScales = new Dictionary<Transform, Vector3>();
-
-        foreach (var t in titlesToAnimate)
-        {
-            if (t == null) continue;
-            t.DOKill();
-            if (!wheelTitleInitialScales.ContainsKey(t))
-            {
-                wheelTitleInitialScales[t] = t.localScale;
-            }
-            Vector3 initScale = wheelTitleInitialScales[t];
-            t.localScale = initScale;
-
-            Tween titleTween = t.DOScale(initScale * 1.2f, 0.6f)
-                .SetEase(Ease.InOutSine)
-                .SetLoops(-1, LoopType.Yoyo);
-
-            wheelTitleTweens.Add(titleTween);
-        }
-    }
-
-    internal void StopWheelBonusEffects()
-    {
-        if (wheelCoinFountain != null)
-        {
-            wheelCoinFountain.StopStarBurst();
-        }
-
-        if (wheelAnticlockwiseRotationTween != null)
-        {
-            wheelAnticlockwiseRotationTween.Kill();
-            wheelAnticlockwiseRotationTween = null;
-        }
-
-        if (wheelTitleTweens != null)
-        {
-            foreach (var tween in wheelTitleTweens)
-            {
-                if (tween != null && tween.IsActive())
-                {
-                    tween.Kill();
-                }
-            }
-            wheelTitleTweens.Clear();
-        }
-
-        if (wheelTitleInitialScales != null)
-        {
-            foreach (var kvp in wheelTitleInitialScales)
-            {
-                if (kvp.Key != null)
-                {
-                    kvp.Key.DOKill();
-                    kvp.Key.localScale = kvp.Value;
-                }
-            }
-        }
-    }
-
-    #endregion
 }

@@ -9,6 +9,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] internal UIManager uiManager;
     [SerializeField] private PopupManager popupManager;
     [SerializeField] private SlotView slotView;
+    [SerializeField] private RichHitsHeaderBar richHitsHeaderBar;
+
+    internal RichHitsHeaderBar RichHitsHeaderBar => richHitsHeaderBar;
 
     [Header("Spin Settings")]
     [SerializeField] private float normalSpinDuration = 3.5f;
@@ -73,6 +76,10 @@ public class GameManager : MonoBehaviour
         currentState = GameState.Idle;
 
         uiManager.OnGameInitialized();
+        if (richHitsHeaderBar != null)
+        {
+            richHitsHeaderBar.ApplyServerConfig(config?.richHitsJackpotFeature, GetTotalPay());
+        }
     }
 
     #endregion
@@ -133,6 +140,10 @@ public class GameManager : MonoBehaviour
         UpdateBetAmount();
         uiManager.UpdateBetDisplay();
         if (slotView != null) slotView.OnBetChanged();
+        if (richHitsHeaderBar != null)
+        {
+            richHitsHeaderBar.OnBetChanged(GetTotalPay(), IsSpinning() || isInFreeSpins);
+        }
     }
 
     private void UpdateBetAmount()
@@ -190,6 +201,7 @@ public class GameManager : MonoBehaviour
         lastResult = null;
         currentState = GameState.Spinning;
         stopRequested = false;
+        waitingForSpecialWin = false;
 
         // Deduct total pay from balance on spin start (except in free spins)
         if (!isInFreeSpins)
@@ -199,6 +211,11 @@ public class GameManager : MonoBehaviour
         }
 
         uiManager.OnSpinStarted();
+
+        if (richHitsHeaderBar != null)
+        {
+            richHitsHeaderBar.OnSpinStarted();
+        }
 
         if (slotView != null)
         {
@@ -266,9 +283,21 @@ public class GameManager : MonoBehaviour
         }
 
         bool hasLineWins = lastResult != null && lastResult.winLines != null && lastResult.winLines.Count > 0;
-        bool hasRichHits = lastResult != null && lastResult.richHitsData != null && lastResult.richHitsData.triggered;
+        bool hasRichHits = lastResult != null && lastResult.richHitsData != null && lastResult.richHitsData.triggered && lastResult.richHitsData.count >= 3;
         bool hasWheelBonus = lastResult != null && lastResult.wheelBonusData != null && lastResult.wheelBonusData.triggered;
         bool hasVisualWin = hasLineWins || hasRichHits;
+
+        if (richHitsHeaderBar != null && lastResult != null)
+        {
+            int richHitsId = gameConfig != null ? gameConfig.richHitsSymbolId : 11;
+            int richWildId = gameConfig != null ? gameConfig.wildSymbolId : 1;
+            richHitsHeaderBar.OnReelsStopped(
+                lastResult.resultMatrix,
+                isInFreeSpins,
+                richHitsId,
+                richWildId,
+                lastResult.richHitsData);
+        }
 
         if (lastResult != null && (lastResult.winAmount > 0 || hasVisualWin))
         {
@@ -288,10 +317,17 @@ public class GameManager : MonoBehaviour
             }
             else
             {
-                // For normal wins, trigger UI update immediately and enable controls
+                // For normal wins, trigger UI update immediately; keep controls locked if a special feature is pending
                 uiManager.OnSpinStopping(lastResult);
-                uiManager.EnableControlsAfterWinAnimation();
-                uiManager.OnSpinCompleted(lastResult);
+                if (hasWheelBonus || isFreeSpinTrigger)
+                {
+                    uiManager.DisableControlsDuringWinAnimation();
+                }
+                else
+                {
+                    uiManager.EnableControlsAfterWinAnimation();
+                    uiManager.OnSpinCompleted(lastResult);
+                }
                 currentState = GameState.Idle;
                 if (!isFreeSpinTrigger && !hasWheelBonus)
                 {
@@ -371,11 +407,13 @@ public class GameManager : MonoBehaviour
 
         if (lastResult != null && lastResult.wheelBonusData != null && lastResult.wheelBonusData.triggered)
         {
+            AudioManager.Instance?.PlayWheelAppear();
             if (slotView != null)
             {
                 int wheelSymbolId = gameConfig != null ? gameConfig.wheelBonusSymbolId : 10;
                 slotView.AnimateSymbolsById(wheelSymbolId, 2);
-                yield return new WaitForSeconds(2f);
+                yield return new WaitForSeconds(slotView.WinSymbolLoopDuration * 2f);
+                slotView.StopWinSymbolAnimations();
             }
 
             bool wheelCompleted = false;
@@ -412,6 +450,7 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator DelayScatterTriggerResult()
     {
+        AudioManager.Instance?.PlayFreeGamesScatter();
         if (slotView != null)
         {
             slotView.AnimateAllScatters(2);
@@ -519,6 +558,8 @@ public class GameManager : MonoBehaviour
             return;
         }
 
+        bool isFreeGamesServerCompleted = lastResult.freeSpinData != null && lastResult.freeSpinData.isCompleted;
+
         if (isFreeSpinRetrigger)
         {
             // The server has already included the newly awarded games in the
@@ -567,8 +608,7 @@ public class GameManager : MonoBehaviour
         }
         else if (isInFreeSpins)
         {
-            bool isFreeGamesCompleted = freeSpinsRemaining <= 0 ||
-                (lastResult != null && lastResult.freeSpinData != null && lastResult.freeSpinData.isCompleted);
+            bool isFreeGamesCompleted = freeSpinsRemaining <= 0 || isFreeGamesServerCompleted;
             if (isFreeGamesCompleted)
             {
                 EndFreeSpins(totalFreeSpinWin, freeSpinsUsed);
@@ -673,6 +713,10 @@ public class GameManager : MonoBehaviour
         totalFreeSpinsAwarded = spins;
         totalFreeSpinWin = 0;
         waitingForFreeSpinStart = true;
+        if (richHitsHeaderBar != null)
+        {
+            richHitsHeaderBar.LockForFreeGames(GetTotalPay());
+        }
         AudioManager.Instance?.PlayFreeSpinBg();
 
         int prevTotal = autoPlayTotalRounds;
@@ -735,6 +779,10 @@ public class GameManager : MonoBehaviour
         isInFreeSpins = false;
         freeSpinsRemaining = 0;
         totalFreeSpinsAwarded = 0;
+        if (richHitsHeaderBar != null)
+        {
+            richHitsHeaderBar.UnlockAfterFreeGames(GetTotalPay());
+        }
         AudioManager.Instance?.PlayMainBg();
 
         uiManager.OnFreeSpinsEnded(totalRoundWin, totalSpinsUsed);
@@ -787,6 +835,7 @@ public class GameManager : MonoBehaviour
 
         if (result.richHitsData != null &&
             result.richHitsData.triggered &&
+            result.richHitsData.count >= 3 &&
             result.richHitsData.positions != null &&
             result.richHitsData.positions.Count > 0)
         {

@@ -31,15 +31,31 @@ public class SpineAnimController : MonoBehaviour
         if (skeletonGraphic == null)
             skeletonGraphic = GetComponent<SkeletonGraphic>();
 
-        if (skeletonGraphic != null && !string.IsNullOrEmpty(animName))
+        if (skeletonGraphic != null)
         {
-            if (!isPlaying)
+            if (!skeletonGraphic.IsValid)
             {
-                var track = skeletonGraphic.AnimationState.SetAnimation(0, animName, loop);
-                if (track != null)
+                skeletonGraphic.Initialize(false);
+            }
+
+            if (string.IsNullOrEmpty(animName) &&
+                skeletonGraphic.SkeletonData != null &&
+                skeletonGraphic.SkeletonData.Animations.Count > 0)
+            {
+                animName = skeletonGraphic.SkeletonData.Animations.Items[0].Name;
+            }
+
+            if (!string.IsNullOrEmpty(animName) && !isPlaying && skeletonGraphic.AnimationState != null)
+            {
+                skeletonGraphic.AnimationState.ClearTracks();
+                skeletonGraphic.Skeleton.SetToSetupPose();
+                var entry = skeletonGraphic.AnimationState.SetAnimation(0, animName, loop);
+                if (entry != null)
                 {
-                    track.TimeScale = 0.5f;
+                    entry.MixDuration = 0f;
                 }
+                skeletonGraphic.Update(0f);
+                skeletonGraphic.LateUpdate();
                 isPlaying = true;
             }
             skeletonGraphic.freeze = false;
@@ -84,14 +100,10 @@ public class SpineAnimController : MonoBehaviour
     // ⏹️ Stop (clears animation completely)
     internal void Stop()
     { 
-        if(isPlaying)
+        if (isPlaying && skeletonGraphic != null)
         {
-            var track = skeletonGraphic.AnimationState.GetCurrent(0);
-            if (track != null)
-            {
-                track.TrackTime = track.Animation.Duration; // jump to last frame
-                track.TimeScale = 0f;                       // freeze there
-            }
+            skeletonGraphic.AnimationState.ClearTracks();
+            skeletonGraphic.Skeleton.SetToSetupPose();
             isPlaying = false;
         }
     }
@@ -112,7 +124,7 @@ public class SpineAnimController : MonoBehaviour
                 var anim = skeletonGraphic.SkeletonData.FindAnimation(animName);
                 if (anim != null)
                 {
-                    return anim.Duration / 0.5f;
+                    return anim.Duration;
                 }
             }
         }
