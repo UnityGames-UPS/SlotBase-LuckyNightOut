@@ -1485,6 +1485,7 @@ public class SlotView : MonoBehaviour
         // PHASE 2: Keep one continuous winning-line sequence including line
         // artwork, payout text, and winline audio until the next spin.
         // ==========================================
+        int passIndex = 0;
         while (true)
         {
             for (int lineIndex = 0; lineIndex < displayWinLines.Count; lineIndex++)
@@ -1493,15 +1494,29 @@ public class SlotView : MonoBehaviour
                 HideAllWinLineTexts();
                 HideWinLinePresentation();
 
-                ShowWinLinePresentation(winLine);
-                AudioManager.Instance?.PlayWinline();
+                bool isRichHitsLine = winLine.lineId < 0;
+                if (!isRichHitsLine)
+                {
+                    ShowWinLinePresentation(winLine);
+                    AudioManager.Instance?.PlayWinline();
+                }
+                else if (passIndex == 0)
+                {
+                    ShowWinLinePresentation(winLine);
+                }
 
                 yield return AnimateWinPositions(
                     winLine.positions,
                     multipleWinLineLoopCount,
                     false,
                     null);
+
+                if (isRichHitsLine)
+                {
+                    HideWinLinePresentation();
+                }
             }
+            passIndex++;
         }
     }
 

@@ -140,7 +140,7 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 62
       m_Height: 119
-      m_HorizontalBearingX: -31
+      m_HorizontalBearingX: -35
       m_HorizontalBearingY: 59.5
       m_HorizontalAdvance: 62
     m_GlyphRect:

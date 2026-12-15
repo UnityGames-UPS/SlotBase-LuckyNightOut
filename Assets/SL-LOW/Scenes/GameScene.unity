@@ -8720,9 +8720,9 @@ MonoBehaviour:
   slotObjectCanvasGroup: {fileID: 260048366}
   topJackpotLandscapeCanvasGroup: {fileID: 782451472}
   topJackpotPortraitCanvasGroup: {fileID: 455666073}
-  topBarObject: {fileID: 0}
+  topBarObject: {fileID: 476762603}
   wheelSpinTarget: {fileID: 115375971}
-  sliceAngleOffset: 0
+  sliceAngleOffset: 0.5
   spinClockwise: 1
   fullSpinsPerTurn: 5
   spinDuration: 3.5
@@ -32909,7 +32909,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f521a04de7f494272a617b2719edd271, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SocketIOManager
-  testToken: d250c684c8e64984966ac98b98767d5d
+  testToken: 0176c53f46b94e0e88319cea14d41058
   gameManager: {fileID: 1206269883}
   uiManager: {fileID: 885496184}
   popupManager: {fileID: 1363796882}
@@ -38093,10 +38093,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 274675663}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1920, y: 1080}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &1462445609
 CanvasGroup:
@@ -38599,6 +38599,8 @@ MonoBehaviour:
   stopOvershootDuration: 0.12
   quickStopOvershoot: 15
   scatterAnticipationObjects:
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 1465324845}
   - {fileID: 2122652694}
   scatterAnticipationDuration: 2.1
