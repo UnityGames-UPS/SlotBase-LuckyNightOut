@@ -2,7 +2,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Text;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -37,6 +36,7 @@ public class WheelBonusController : MonoBehaviour
     [SerializeField] private CanvasGroup topJackpotLandscapeCanvasGroup;
     [SerializeField] private CanvasGroup topJackpotPortraitCanvasGroup;
     [SerializeField] private GameObject topBarObject;
+    [SerializeField] private CanvasGroup topBarCanvasGroup;
 
     [Header("Wheel Spin")]
     [SerializeField] private Transform wheelSpinTarget;
@@ -121,7 +121,7 @@ public class WheelBonusController : MonoBehaviour
                 if (isCredit)
                 {
                     double cashValue = cfg.value * betMultiplier;
-                    view.creditValueText.text = ToSpriteTags(FormatCurrencyValue(cashValue));
+                    view.creditValueText.text = SlotTextUtility.ToSpriteTags(SlotTextUtility.FormatCurrencyValue(cashValue));
                 }
             }
 
@@ -135,7 +135,7 @@ public class WheelBonusController : MonoBehaviour
                 view.richHitsValueText.gameObject.SetActive(!isCredit);
                 if (!isCredit)
                 {
-                    view.richHitsValueText.text = ToSpriteTags(cfg.count.ToString(CultureInfo.InvariantCulture));
+                    view.richHitsValueText.text = SlotTextUtility.ToSpriteTags(cfg.count.ToString(CultureInfo.InvariantCulture));
                 }
             }
         }
@@ -213,7 +213,6 @@ public class WheelBonusController : MonoBehaviour
             fadeSeq.Join(topJackpotPortraitCanvasGroup.DOFade(0f, slotFadeDuration).SetEase(Ease.OutQuad));
         }
 
-        CanvasGroup topBarCanvasGroup = topBarObject != null ? topBarObject.GetComponent<CanvasGroup>() : null;
         if (topBarCanvasGroup != null)
         {
             topBarCanvasGroup.alpha = 1f;
@@ -350,10 +349,9 @@ public class WheelBonusController : MonoBehaviour
         if (slotObjectCanvasGroup != null) slotObjectCanvasGroup.alpha = 1f;
         if (topJackpotLandscapeCanvasGroup != null) topJackpotLandscapeCanvasGroup.alpha = 1f;
         if (topJackpotPortraitCanvasGroup != null) topJackpotPortraitCanvasGroup.alpha = 1f;
+        if (topBarCanvasGroup != null) topBarCanvasGroup.alpha = 1f;
         if (topBarObject != null)
         {
-            CanvasGroup topBarCanvasGroup = topBarObject.GetComponent<CanvasGroup>();
-            if (topBarCanvasGroup != null) topBarCanvasGroup.alpha = 1f;
             topBarObject.SetActive(true);
         }
     }
@@ -362,7 +360,7 @@ public class WheelBonusController : MonoBehaviour
     {
         if (coinValueText != null)
         {
-            coinValueText.text = ToSpriteTags(FormatCurrencyValue(runningCoinTotal));
+            coinValueText.text = SlotTextUtility.ToSpriteTags(SlotTextUtility.FormatCurrencyValue(runningCoinTotal));
         }
     }
 
@@ -370,7 +368,7 @@ public class WheelBonusController : MonoBehaviour
     {
         if (richHitValueText != null)
         {
-            richHitValueText.text = ToSpriteTags(runningRichHitsTotal.ToString(CultureInfo.InvariantCulture));
+            richHitValueText.text = SlotTextUtility.ToSpriteTags(runningRichHitsTotal.ToString(CultureInfo.InvariantCulture));
         }
     }
 
@@ -407,32 +405,5 @@ public class WheelBonusController : MonoBehaviour
         angle %= 360f;
         if (angle < 0f) angle += 360f;
         return angle;
-    }
-
-    private static string FormatCurrencyValue(double value)
-    {
-        return value.ToString("#,##0.00", CultureInfo.InvariantCulture);
-    }
-
-    private static string ToSpriteTags(string text)
-    {
-        var sb = new StringBuilder(text.Length * 11);
-        for (int i = 0; i < text.Length; i++)
-        {
-            char c = text[i];
-            if (c >= '0' && c <= '9')
-            {
-                sb.Append("<sprite=").Append(c).Append('>');
-            }
-            else if (c == '.')
-            {
-                sb.Append("<sprite=10>");
-            }
-            else if (c == ',')
-            {
-                sb.Append("<sprite=11>");
-            }
-        }
-        return sb.ToString();
     }
 }

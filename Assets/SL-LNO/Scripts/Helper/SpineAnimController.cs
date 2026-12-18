@@ -4,33 +4,15 @@ using Spine.Unity;
 
 public class SpineAnimController : MonoBehaviour
 {
-    private SkeletonGraphic skeletonGraphic;
+    [SerializeField] private SkeletonGraphic skeletonGraphic;
     [SerializeField] private string animName;
     private bool isPlaying;
 
-    public SkeletonGraphic SkeletonGraphic
-    {
-        get
-        {
-            if (skeletonGraphic == null)
-                skeletonGraphic = GetComponent<SkeletonGraphic>();
-            return skeletonGraphic;
-        }
-    }
-
-
-
-    void Awake()
-    {
-        skeletonGraphic = GetComponent<SkeletonGraphic>();
-    }
+    internal SkeletonGraphic SkeletonGraphic => skeletonGraphic;
 
     // ▶️ Play
     internal void Play(bool loop)
     {
-        if (skeletonGraphic == null)
-            skeletonGraphic = GetComponent<SkeletonGraphic>();
-
         if (skeletonGraphic != null)
         {
             if (!skeletonGraphic.IsValid)
@@ -64,9 +46,6 @@ public class SpineAnimController : MonoBehaviour
 
     internal void Pause()
     {
-        if (skeletonGraphic == null)
-            skeletonGraphic = GetComponent<SkeletonGraphic>();
-
         if (skeletonGraphic != null)
         {
             if (skeletonGraphic.SkeletonData == null)
@@ -79,9 +58,6 @@ public class SpineAnimController : MonoBehaviour
 
     internal void Resume()
     {
-        if (skeletonGraphic == null)
-            skeletonGraphic = GetComponent<SkeletonGraphic>();
-
         if (skeletonGraphic != null)
         {
             if (skeletonGraphic.SkeletonData == null)
@@ -110,9 +86,6 @@ public class SpineAnimController : MonoBehaviour
 
     internal float GetAnimationDuration()
     {
-        if (skeletonGraphic == null)
-            skeletonGraphic = GetComponent<SkeletonGraphic>();
-
         if (skeletonGraphic != null)
         {
             if (skeletonGraphic.SkeletonData == null)
@@ -133,9 +106,6 @@ public class SpineAnimController : MonoBehaviour
 
     internal void SetSkeletonData(SkeletonDataAsset skeletonDataAsset, string overrideAnimName = null)
     {
-        if (skeletonGraphic == null)
-            skeletonGraphic = GetComponent<SkeletonGraphic>();
-
         if (skeletonGraphic != null)
         {
             string oldAnimName = animName;

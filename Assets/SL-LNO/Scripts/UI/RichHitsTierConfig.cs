@@ -34,5 +34,5 @@ public class RichHitsTierConfig : ScriptableObject
         new TierEntry { symbolCount = 3, multiplier = 1.0,    shownOnHeaderBar = false }
     };
 
-    public IReadOnlyList<TierEntry> Tiers => tiers;
+    internal IReadOnlyList<TierEntry> Tiers => tiers;
 }

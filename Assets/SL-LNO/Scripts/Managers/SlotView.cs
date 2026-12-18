@@ -35,6 +35,7 @@ public class SlotView : MonoBehaviour
 
     // Internal array built from named sprites
     private Sprite[] symbolSprites;
+    private readonly List<int> validSymbolIds = new List<int>(12);
 
     [Header("Spin Blur")]
     [SerializeField] private bool useSpinBlur = true;
@@ -140,6 +141,20 @@ public class SlotView : MonoBehaviour
     private readonly bool[] reelIsAnticipating = new bool[5];
     private Coroutine winAnimationCoroutine;
     private Coroutine loopingWinSymbolsCoroutine;
+    private readonly Dictionary<float, WaitForSeconds> cachedWaits = new Dictionary<float, WaitForSeconds>();
+    private readonly List<SpineAnimController> reusableSpineControllers = new List<SpineAnimController>(15);
+    private readonly List<Vector2Int> reusableSpinePositions = new List<Vector2Int>(15);
+    private readonly List<int> reusableSpineFlatIndices = new List<int>(15);
+
+    private WaitForSeconds GetCachedWait(float seconds)
+    {
+        if (!cachedWaits.TryGetValue(seconds, out WaitForSeconds wait))
+        {
+            wait = new WaitForSeconds(seconds);
+            cachedWaits[seconds] = wait;
+        }
+        return wait;
+    }
 
 
     internal List<List<int>> currentDisplayMatrix;
@@ -289,11 +304,16 @@ public class SlotView : MonoBehaviour
         symbolSprites[11] = spriteRichHits;
 
         // Validate sl-lno symbol IDs 1..11
+        validSymbolIds.Clear();
         for (int i = 1; i < symbolSprites.Length; i++)
         {
             if (symbolSprites[i] == null)
             {
                 Debug.LogError($"[SlotView] Symbol sprite at index {i} is not assigned in inspector!");
+            }
+            else
+            {
+                validSymbolIds.Add(i);
             }
         }
     }
@@ -432,17 +452,9 @@ public class SlotView : MonoBehaviour
         if (symbolSprites == null || symbolSprites.Length == 0)
             BuildSymbolSpriteArray();
 
-        if (symbolSprites == null) return null;
+        if (symbolSprites == null || validSymbolIds.Count == 0) return null;
 
-        List<int> validIds = new List<int>(symbolSprites.Length);
-        for (int i = 1; i < symbolSprites.Length; i++)
-        {
-            if (symbolSprites[i] != null)
-                validIds.Add(i);
-        }
-
-        if (validIds.Count == 0) return null;
-        int chosenId = validIds[Random.Range(0, validIds.Count)];
+        int chosenId = validSymbolIds[Random.Range(0, validSymbolIds.Count)];
         return useBlur ? GetBlurSprite(chosenId) : symbolSprites[chosenId];
     }
 
@@ -807,13 +819,7 @@ public class SlotView : MonoBehaviour
     {
         if (!isSpinning)
         {
-            currentDisplayMatrix = resultMatrix;
-            for (int col = 0; col < 5; col++)
-            {
-                SetResultSymbols(col, resultMatrix[col]);
-                SetAnimationColumnVisible(col, false);
-            }
-            onComplete?.Invoke();
+            ApplyImmediateStop(resultMatrix, resetPositions: false, onComplete);
             return;
         }
 
@@ -824,17 +830,47 @@ public class SlotView : MonoBehaviour
     {
         if (!isSpinning)
         {
-            currentDisplayMatrix = resultMatrix;
-            for (int col = 0; col < 5; col++)
-            {
-                SetResultSymbols(col, resultMatrix[col]);
-                SetAnimationColumnVisible(col, false);
-            }
-            onComplete?.Invoke();
+            ApplyImmediateStop(resultMatrix, resetPositions: false, onComplete);
             return;
         }
 
         StartCoroutine(StopSpinSequence(resultMatrix, onComplete, false, true));
+    }
+
+    private void ApplyImmediateStop(List<List<int>> resultMatrix, bool resetPositions, System.Action onComplete)
+    {
+        currentDisplayMatrix = resultMatrix;
+        for (int col = 0; col < 5; col++)
+        {
+            if (resetPositions && col < reelBlurring.Length)
+                reelBlurring[col] = false;
+
+            if (!resetPositions || col < reelTransforms.Length)
+            {
+                SetResultSymbols(col, resultMatrix[col]);
+                SetAnimationColumnVisible(col, false);
+            }
+
+            if (resetPositions && col < reelTransforms.Length)
+            {
+                RectTransform slotRect = GetReelRectTransform(col);
+                float restingY = GetReelRestingY(col);
+                if (slotRect != null)
+                {
+                    slotRect.anchoredPosition = new Vector2(slotRect.anchoredPosition.x, restingY);
+                }
+                else
+                {
+                    reelTransforms[col].localPosition = new Vector3(
+                        reelTransforms[col].localPosition.x,
+                        restingY,
+                        0
+                    );
+                }
+            }
+        }
+
+        onComplete?.Invoke();
     }
 
     private IEnumerator StopSpinSequence(
@@ -1266,32 +1302,7 @@ public class SlotView : MonoBehaviour
     {
         if (!isSpinning)
         {
-            currentDisplayMatrix = resultMatrix;
-            for (int col = 0; col < 5; col++)
-            {
-                if (col < reelBlurring.Length) reelBlurring[col] = false;
-                if (col < reelTransforms.Length)
-                {
-                    SetResultSymbols(col, resultMatrix[col]);
-                    SetAnimationColumnVisible(col, false);
-                    RectTransform slotRect = GetReelRectTransform(col);
-                    float restingY = GetReelRestingY(col);
-                    if (slotRect != null)
-                    {
-                        slotRect.anchoredPosition = new Vector2(slotRect.anchoredPosition.x, restingY);
-                    }
-                    else
-                    {
-                        reelTransforms[col].localPosition = new Vector3(
-                            reelTransforms[col].localPosition.x,
-                            restingY,
-                            0
-                        );
-                    }
-                }
-            }
-            
-            onComplete?.Invoke();
+            ApplyImmediateStop(resultMatrix, resetPositions: true, onComplete);
             return;
         }
 
@@ -1532,9 +1543,9 @@ public class SlotView : MonoBehaviour
         int rowLimit = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.rowCount : 3;
         loopCountTarget = Mathf.Max(1, loopCountTarget);
 
-        List<SpineAnimController> activeSpineControllers = new List<SpineAnimController>();
-        List<Vector2Int> spinePositions = new List<Vector2Int>();
-        List<int> spineFlatIndices = new List<int>();
+        reusableSpineControllers.Clear();
+        reusableSpinePositions.Clear();
+        reusableSpineFlatIndices.Clear();
 
         foreach (int flatIndex in flatPositions)
         {
@@ -1554,24 +1565,24 @@ public class SlotView : MonoBehaviour
             if (spineAsset != null && spineController != null)
             {
                 spineController.SetSkeletonData(spineAsset, GetSymbolSpineAnimName(symbolId));
-                activeSpineControllers.Add(spineController);
-                spinePositions.Add(new Vector2Int(col, row));
-                spineFlatIndices.Add(flatIndex);
+                reusableSpineControllers.Add(spineController);
+                reusableSpinePositions.Add(new Vector2Int(col, row));
+                reusableSpineFlatIndices.Add(flatIndex);
             }
         }
 
-        for (int index = 0; index < activeSpineControllers.Count; index++)
+        for (int index = 0; index < reusableSpineControllers.Count; index++)
         {
-            Vector2Int position = spinePositions[index];
+            Vector2Int position = reusableSpinePositions[index];
             SetNormalResultVisible(position.x, position.y, false);
-            activeSpineControllers[index].gameObject.SetActive(true);
-            activeSpineControllers[index].Play(true);
+            reusableSpineControllers[index].gameObject.SetActive(true);
+            reusableSpineControllers[index].Play(true);
         }
 
-        if (activeSpineControllers.Count > 0)
+        if (reusableSpineControllers.Count > 0)
         {
             float phaseDuration = winSymbolLoopDuration * loopCountTarget;
-            yield return new WaitForSeconds(phaseDuration);
+            yield return GetCachedWait(phaseDuration);
 
             onInitialLoopsComplete?.Invoke();
 
@@ -1583,21 +1594,21 @@ public class SlotView : MonoBehaviour
                 }
             }
 
-            for (int i = 0; i < activeSpineControllers.Count; i++)
+            for (int i = 0; i < reusableSpineControllers.Count; i++)
             {
-                if (positionsToKeepActive != null && positionsToKeepActive.Contains(spineFlatIndices[i]))
+                if (positionsToKeepActive != null && positionsToKeepActive.Contains(reusableSpineFlatIndices[i]))
                     continue;
 
-                activeSpineControllers[i].Stop();
-                activeSpineControllers[i].gameObject.SetActive(false);
+                reusableSpineControllers[i].Stop();
+                reusableSpineControllers[i].gameObject.SetActive(false);
 
-                Vector2Int position = spinePositions[i];
+                Vector2Int position = reusableSpinePositions[i];
                 SetNormalResultVisible(position.x, position.y, true);
             }
         }
         else
         {
-            yield return new WaitForSeconds(winSymbolLoopDuration * loopCountTarget);
+            yield return GetCachedWait(winSymbolLoopDuration * loopCountTarget);
             onInitialLoopsComplete?.Invoke();
         }
     }
@@ -1666,32 +1677,10 @@ public class SlotView : MonoBehaviour
                 "0.00",
                 System.Globalization.CultureInfo.InvariantCulture);
             amountText.text = amountText.spriteAsset != null
-                ? ToSpriteTags(formatted)
+                ? SlotTextUtility.ToSpriteTags(formatted)
                 : formatted;
             amountText.gameObject.SetActive(true);
         }
-    }
-
-    private static string ToSpriteTags(string text)
-    {
-        var sb = new System.Text.StringBuilder(text.Length * 11);
-        for (int i = 0; i < text.Length; i++)
-        {
-            char c = text[i];
-            if (c >= '0' && c <= '9')
-            {
-                sb.Append("<sprite=").Append(c).Append('>');
-            }
-            else if (c == '.')
-            {
-                sb.Append("<sprite=10>");
-            }
-            else if (c == ',')
-            {
-                sb.Append("<sprite=11>");
-            }
-        }
-        return sb.ToString();
     }
 
     private int GetWinAmountRow(WinLine winLine)

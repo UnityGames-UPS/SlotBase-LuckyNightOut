@@ -53,6 +53,17 @@ public class GameManager : MonoBehaviour
     private Coroutine spinCoroutine;
     private bool stopRequested;
     private bool waitingForSpecialWin;
+    private readonly Dictionary<float, WaitForSeconds> cachedWaits = new Dictionary<float, WaitForSeconds>();
+
+    private WaitForSeconds GetCachedWait(float seconds)
+    {
+        if (!cachedWaits.TryGetValue(seconds, out WaitForSeconds wait))
+        {
+            wait = new WaitForSeconds(seconds);
+            cachedWaits[seconds] = wait;
+        }
+        return wait;
+    }
 
     #region Initialization
 
@@ -364,7 +375,7 @@ public class GameManager : MonoBehaviour
 
         waitingForSpecialWin = true;
 
-        yield return new WaitForSeconds(delay);
+        yield return GetCachedWait(delay);
 
         if (lastResult == result && multiplier >= bigWinMultiplierThreshold)
         {
@@ -412,7 +423,7 @@ public class GameManager : MonoBehaviour
             {
                 int wheelSymbolId = gameConfig != null ? gameConfig.wheelBonusSymbolId : 10;
                 slotView.AnimateSymbolsById(wheelSymbolId, 2);
-                yield return new WaitForSeconds(slotView.WinSymbolLoopDuration * 2f);
+                yield return GetCachedWait(slotView.WinSymbolLoopDuration * 2f);
                 slotView.StopWinSymbolAnimations();
             }
 
@@ -456,14 +467,14 @@ public class GameManager : MonoBehaviour
             slotView.AnimateAllScatters(2);
         }
 
-        yield return new WaitForSeconds(2f);
+        yield return GetCachedWait(2f);
         ProcessSpinResult();
     }
 
     private IEnumerator DelayBeforeNextRound()
     {
         float delayTime = currentSpinSpeed == SpinSpeed.QuickSpin ? 0.3f : 0.5f;
-        yield return new WaitForSeconds(delayTime);
+        yield return GetCachedWait(delayTime);
 
         // Wait for special win popup using the flag and active state
         while (waitingForSpecialWin || uiManager.IsSpecialWinActive)
@@ -757,13 +768,13 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator DelayBeforeFirstFreeSpin()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return GetCachedWait(0.5f);
         RequestSpin();
     }
 
     private IEnumerator DelayBeforeNextFreeSpin()
     {
-        yield return new WaitForSeconds(0.3f);
+        yield return GetCachedWait(0.3f);
 
         // Wait for special win popup if it's still active or pending
         while (waitingForSpecialWin || uiManager.IsSpecialWinActive)

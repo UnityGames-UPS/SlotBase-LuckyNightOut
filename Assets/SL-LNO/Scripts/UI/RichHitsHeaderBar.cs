@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Text;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -90,7 +89,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// Applies server-sent Rich Hits payout multipliers if available, falling back to
     /// the local ScriptableObject or spec defaults.
     /// </summary>
-    public void ApplyServerConfig(RichHitsJackpotFeature serverFeature, double currentTotalBet)
+    internal void ApplyServerConfig(RichHitsJackpotFeature serverFeature, double currentTotalBet)
     {
         RebuildTierLookup(serverFeature);
         if (!isBetLocked)
@@ -103,7 +102,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// Updates all 5 header values when Total Bet changes in the Base Game.
     /// Ignored while locked (during an active spin or Free Games).
     /// </summary>
-    public void OnBetChanged(double totalBet, bool lockActive)
+    internal void OnBetChanged(double totalBet, bool lockActive)
     {
         if (lockActive || isBetLocked) return;
         RefreshBetValues(totalBet);
@@ -112,7 +111,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// <summary>
     /// Locks displayed values during Free Games to the triggering spin's Total Bet.
     /// </summary>
-    public void LockForFreeGames(double triggeringTotalBet)
+    internal void LockForFreeGames(double triggeringTotalBet)
     {
         RefreshBetValues(triggeringTotalBet);
         isBetLocked = true;
@@ -121,7 +120,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// <summary>
     /// Unlocks bet updates after Free Games end and restores the active Total Bet values.
     /// </summary>
-    public void UnlockAfterFreeGames(double currentTotalBet)
+    internal void UnlockAfterFreeGames(double currentTotalBet)
     {
         isBetLocked = false;
         RefreshBetValues(currentTotalBet);
@@ -130,7 +129,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// <summary>
     /// Clears any active win pulse when a new spin begins.
     /// </summary>
-    public void OnSpinStarted()
+    internal void OnSpinStarted()
     {
         ClearHighlight();
     }
@@ -140,7 +139,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// pulses the single highest achieved tier (5 to 9+).
     /// Returns the resolved payout amount for the achieved tier (0 if count &lt; 3).
     /// </summary>
-    public decimal OnReelsStopped(
+    internal decimal OnReelsStopped(
         List<List<int>> matrix,
         bool isFreeGames,
         int richHitsSymbolId,
@@ -169,7 +168,7 @@ public class RichHitsHeaderBar : MonoBehaviour
     /// <summary>
     /// Updates a progressive meter override for a tier configured with isProgressive = true.
     /// </summary>
-    public void SetProgressiveTierValue(int tierCount, decimal progressiveValue)
+    internal void SetProgressiveTierValue(int tierCount, decimal progressiveValue)
     {
         progressiveOverrides[tierCount] = progressiveValue;
         if (!isBetLocked)
@@ -178,7 +177,7 @@ public class RichHitsHeaderBar : MonoBehaviour
         }
     }
 
-    public void RefreshBetValues(double totalBet)
+    internal void RefreshBetValues(double totalBet)
     {
         InitializeSlots();
         currentDisplayedBet = Convert.ToDecimal(Math.Max(0.0, totalBet));
@@ -188,14 +187,14 @@ public class RichHitsHeaderBar : MonoBehaviour
             if (slot == null || slot.valueText == null) continue;
 
             decimal displayValue = GetTierPayout(slot.tierCount, currentDisplayedBet);
-            string formatted = FormatCurrencyValue(displayValue);
+            string formatted = SlotTextUtility.FormatCurrencyValue(displayValue);
             slot.valueText.text = (useSpriteFont && slot.valueText.spriteAsset != null)
-                ? ToSpriteTags(formatted)
+                ? SlotTextUtility.ToSpriteTags(formatted)
                 : formatted;
         }
     }
 
-    public decimal GetTierPayout(int tierCount, decimal totalBet)
+    internal decimal GetTierPayout(int tierCount, decimal totalBet)
     {
         int clampedTier = Mathf.Min(tierCount, 9);
         if (clampedTier < 3) return 0m;
@@ -319,7 +318,7 @@ public class RichHitsHeaderBar : MonoBehaviour
         }
     }
 
-    public void ClearHighlight()
+    internal void ClearHighlight()
     {
         KillActiveTweens();
 
@@ -342,32 +341,5 @@ public class RichHitsHeaderBar : MonoBehaviour
             }
         }
         activeTweens.Clear();
-    }
-
-    private static string FormatCurrencyValue(decimal value)
-    {
-        return value.ToString("#,##0.00", CultureInfo.InvariantCulture);
-    }
-
-    private static string ToSpriteTags(string text)
-    {
-        var sb = new StringBuilder(text.Length * 11);
-        for (int i = 0; i < text.Length; i++)
-        {
-            char c = text[i];
-            if (c >= '0' && c <= '9')
-            {
-                sb.Append("<sprite=").Append(c).Append('>');
-            }
-            else if (c == '.')
-            {
-                sb.Append("<sprite=10>");
-            }
-            else if (c == ',')
-            {
-                sb.Append("<sprite=11>");
-            }
-        }
-        return sb.ToString();
     }
 }
